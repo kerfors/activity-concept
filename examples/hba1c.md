@@ -178,6 +178,14 @@ HbA1c is the simple case: one blood draw, one result, one BC. Even so, the Activ
 | --- | --- | --- | --- | --- | --- |
 | One BC: HBA1CHGB (C111207) for % or mmol/mol; HBA1C (C64849) is the g/dL one that the name matches | not applicable | not applicable | none | LB only; the decisions it drives (entry, stratum, rescue medication) are recorded elsewhere, without the rule | none; the rules use the value (threshold for entry, stratum, rescue) |
 
+## Check notes (15 Dec 2026)
+
+- CDISC facts: checked against cdisc-for-all (SDTM CT 2026-09-25, COSMoS package 2026-11-02). All match.
+- Checked TRUE: ADA 2026 section 2 (thresholds, confirmatory testing) and section 6 (A1C below 7%, time in range above 70% with CGM); FDA draft May 2023 (6 months, 0.3% margin, central NGSP-certified lab, 12 weeks stable dosing, 12-month descriptive value, responders not primary, TIR not primary); RACGP (120 days, 50% in last 30 days); NIDDK (variants, liver failure); EMA covariates guideline (stratification factors in the model).
+- Corrected: "liver disease" to "liver failure"; ICH E9 replaced by the EMA guideline for the stratification point.
+- Removed: the fictional study example (made-up data).
+- Not rechecked: ADA 2021 abridged table; the general design reasoning (regression to the mean, rescue as intercurrent event) is not tied to one source.
+
 ## Sources
 
 - [ADA Standards of Care in Diabetes—2026, section 6: Glycemic Goals](https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178) – A1C goal below 7%, time in range above 70% with CGM
