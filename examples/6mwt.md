@@ -92,7 +92,7 @@ The instructions to the patient are part of the procedure. ATS 2002 warns agains
 | --- | --- |
 | USDM Procedure | a placeholder: a name, a type and a code |
 | SDTM CT | SIX MINUTE WALK (C115789) and SIX MINUTE WALK 2002 (C225098), as values of Category of Functional Test (FTCAT); no procedure term found |
-| COSMoS | an instrument BC for C115789 with Category, Test Occurrence, Not-Done Reason, Collection Date Time and Assistive Device; no Dataset Specialization for it |
+| COSMoS | an instrument BC for C115789 with Category, Test Occurrence, Not-Done Reason, Collection Date Time and Assistive Device; no SDTM Dataset Specialization for it, but a draft CDASH CRF specialization (SIXMW10, COSMoS draft of 31 Jul 2026) asks "Was the Six Minute Walk Test performed?", the date and the assistive device |
 | Missing | the course length, the encouragement script, the practice walk and selection rule, oxygen device and flow, SpO2 monitoring and stop criteria |
 
 The instrument BC is the closest CDISC comes to the walk itself: it says the walk was or was not done, when, why not, and with which walking aid. It does not say how it was run. As for other assessments, the burden on patient and site comes from the procedure (two walks, rest, course, trained staff, oxygen), not from the BCs. The Activity Concept – the procedures at the patient, the site and any central service, together with the set of BCs they yield – is the unit that would carry this.
@@ -110,7 +110,7 @@ The 6MWT is not a vital sign or a lab test. In SDTM it is a functional test, in 
 | SIXMW105 | C115804 | SIXMW1-Distance at 5 Minutes | – |
 | SIXMW106 | C115805 | SIXMW1-Distance at 6 Minutes | 64098-7 |
 
-Each test code is its own BC with its own Dataset Specialization (SIXMW101 to SIXMW106). All six BCs carry the same five Data Element Concepts: Category (SIX MINUTE WALK), Clinical or Research Assessment Answer (integer), Unit of Length (FTORRESU/FTSTRESU = m), Collection Date Time and Assistive Device (example "cane").
+Each test code is its own BC with its own Dataset Specialization (SIXMW101 to SIXMW106). All six BCs carry the same five Data Element Concepts: Category (SIX MINUTE WALK), Clinical or Research Assessment Answer (integer), Unit of Length (FTORRESU/FTSTRESU = m), Collection Date Time and Assistive Device (example "cane"). Assistive Device maps to FTASTDEV, flagged as a non-standard variable, so it goes to SUPPFT. The test code codelist is not extensible.
 
 ### Two versions of the instrument
 
@@ -119,7 +119,7 @@ Each test code is its own BC with its own Dataset Specialization (SIXMW101 to SI
 | SIX MINUTE WALK | C115789 | SIXMW1, Six Minute Walk 2008 | Goldman, Marrie, Cohen: six-minute walk in multiple sclerosis, Mult Scler 2008 | SIXMW101–106 |
 | SIX MINUTE WALK 2002 | C225098 | SIXMW2 | ATS statement: guidelines for the six-minute walk test, 2002 | none found |
 
-The per-minute distances come from the 2008 multiple sclerosis version. The 2002 ATS version, which PAH, COPD and heart failure trials cite, has a category term but no test codes, BCs or Dataset Specializations in cdisc-for-all. So a trial that follows ATS 2002 has a name for its instrument but no CDISC BC for its result.
+The per-minute distances come from the 2008 multiple sclerosis version; NCIt describes it as a test that "contains 6 items". NCIt describes the 2002 version as a "one-item measure" of the total distance. The 2002 ATS version, which PAH, COPD and heart failure trials cite, has a category term but no test codes in SDTM CT, and no BC or Dataset Specialization in COSMoS. So a trial that follows ATS 2002 has a name for its instrument but no CDISC BC for its result.
 
 ### The set and its BCs
 
@@ -149,7 +149,7 @@ Tamer Chowdhury's LinkedIn post (Dec 2026) asks the question, crediting Dave Ibe
 - **The same pattern exists elsewhere.** In spirometry, FEV1 before and after a bronchodilator is one BC, and the difference is carried as a timing label. Here the timing went into the BC instead.
 - **Our reading: the two answers model different things.** "Six BCs" is the instrument view: six fixed items on a form. "One BC six times" is the observation view: one quantity, distance walked, sampled at elapsed times within one walk. Either way, what holds the six values together is the walk itself, which is the Activity Concept, not a BC.
 
-Source: [cdisc-for-all](https://kerfors.github.io/cdisc-for-all/), which links SDTM CT, NCIt and COSMoS as each source publishes them.
+Source: [cdisc-for-all](https://kerfors.github.io/cdisc-for-all/), which links SDTM CT, NCIt and COSMoS as each source publishes them. Checked against CDISC's own sources on 15 Dec 2026: the \[COSMoS repository\](https://github.com/cdisc-org/COSMoS) exports (release of 2 Nov 2026, and the CRF draft of 31 Jul 2026) and \[NCI EVS Explore\](https://evsexplore.semantics.cancer.gov/evsexplore/subset/ncit/C115388) (NCIt 26.11E, 30 Nov 2026).
 
 ## Path 1 – decisions: who enters, and when someone has worsened
 
