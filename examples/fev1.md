@@ -75,7 +75,7 @@ Trials usually use a central spirometry vendor: standard equipment at every site
 | --- | --- |
 | USDM Procedure | a placeholder: a name, a type and a code |
 | SDTM CT | SPIROMETRY (C85397), but only in the Method codelist, as how a result was obtained |
-| COSMoS | Pulmonary Function Test (C38081) is a grouping node with no Data Element Concepts; no BC for the session or the bronchodilator challenge |
+| COSMoS | Pulmonary Function Test (C38081) is a grouping node with no Data Element Concepts; no BC for the session. The generic BC Agent Administration (C70962, package 2026-11-02) lists "Bronchodilator" as an example agent, but the only AG specializations are for glucose and meal tolerance |
 | Missing | the washout, the bronchodilator and its wait, the number of blows, the quality criteria, and which blow is kept |
 
 The standards define what is captured (BCs) and leave the procedure as a placeholder. But designing a study is more than working back from what to analyse to what to capture: patient burden, and the cost and capabilities needed at the site and centrally, are driven by the procedure (here, the medication washout, the bronchodilator with its wait, and the repeated maximal blows), not by the BCs, and they add up one participant at a time. An Activity Concept – the procedures at the patient, the site and central services, together with any BCs they yield – needs its own identity and definition, so it can be designed, reused and exchanged as one unit.
@@ -181,7 +181,7 @@ One spirometry session yields a set of BCs (FEV1, FVC, the ratio, % predicted, r
 
 ## Check notes (15 Dec 2026)
 
-- CDISC facts: checked against cdisc-for-all (SDTM CT 2026-09-25, COSMoS package 2026-11-02). All match; one BC name corrected (C111359).
+- CDISC facts: checked against cdisc-for-all (SDTM CT 2026-09-25, COSMoS package 2026-11-02). All match; one BC name corrected (C111359). New: Agent Administration BC C70962 (package 2026-11-02) names "Bronchodilator" as an example agent; no AG specialization for it.
 - Checked TRUE: ATS/ERS 2019 (3 acceptable blows, 150 mL repeatability, ±2.5%, largest FEV1 and FVC may come from different blows); ERS/ATS 2022 (GLI, >10% of predicted, 0.70 discouraged); FDA COPD draft 2007 (post-dose vs pre-dose FEV1, 3 and 6 months, surrogate quote, reversibility, slopes); Beasley (2005 and 2021 criteria); CPT 2019 table 3 (EMA co-primary).
 - Removed: "4 × 100 µg salbutamol, wait about 15 minutes" – not found in the cited standards (ATS/ERS 2019 leaves dose and wait to local protocol).
 - Not rechecked here (host not reachable from this session): GOLD 2025 (publications.ersnet.org) and the ClinicalTrials.gov protocols and SAPs (trough at 23 h 15 min and 23 h 45 min, covariates, carry-forward, 100 mL and 80 mL responders, 12% and 200 mL, retest, central spirometry, up to 8 blows), and the 2016 Federal Register notice.
