@@ -132,7 +132,7 @@ One walk yields a set. CDISC covers part of it; the rest sits in other domains o
 | Total distance (6MWD) | BC C115805 | FT, SIXMW106 |
 | SpO2 before, during (lowest), after | BC Oxygen Saturation Measurement (C60832) | VS, OXYSAT; nothing says it belongs to this walk |
 | Heart rate before and after | BC Heart Rate (C49677) | VS, HR; same |
-| Borg dyspnoea and fatigue, before and after | BORG CR10 (C113872) and BORG RPE SCALE (C122957) exist as CDISC questionnaire categories. NCIt links two CR10 questions to them (Dyspnea Right Now C122943, Leg Fatigue Right Now C122942) and score scales, but from NCI and caDSR, not CDISC: no SDTM test codes or BCs found | QS |
+| Borg dyspnoea and fatigue, before and after | BORG CR10 (C113872) and BORG RPE SCALE (C122957) exist as CDISC questionnaire categories. NCIt links two CR10 questions to them (Dyspnea Right Now C122943, Leg Fatigue Right Now C122942) and score scales, but from NCI and caDSR, not CDISC: BORG CR10 has one SDTM test code, BCR10101 "BCR101-Rating" (C113888, codelists C113846/C113845); BORG RPE SCALE has none; no BCs found for either | QS |
 | Oxygen device and flow | not found | – |
 | Number of stops, time stopped, reason for stopping early | not found | – |
 | Second walk and which one is kept | not found | – |
@@ -149,7 +149,7 @@ Tamer Chowdhury's LinkedIn post (Dec 2026) asks the question, crediting Dave Ibe
 - **The same pattern exists elsewhere.** In spirometry, FEV1 before and after a bronchodilator is one BC, and the difference is carried as a timing label. Here the timing went into the BC instead.
 - **Our reading: the two answers model different things.** "Six BCs" is the instrument view: six fixed items on a form. "One BC six times" is the observation view: one quantity, distance walked, sampled at elapsed times within one walk. Either way, what holds the six values together is the walk itself, which is the Activity Concept, not a BC.
 
-Source: [cdisc-for-all](https://kerfors.github.io/cdisc-for-all/), which links SDTM CT, NCIt and COSMoS as each source publishes them. Checked against CDISC's own sources on 15 Dec 2026: the \[COSMoS repository\](https://github.com/cdisc-org/COSMoS) exports (release of 2 Nov 2026, and the CRF draft of 31 Jul 2026) and \[NCI EVS Explore\](https://evsexplore.semantics.cancer.gov/evsexplore/subset/ncit/C115388) (NCIt 26.11E, 30 Nov 2026).
+Source: [cdisc-for-all](https://kerfors.github.io/cdisc-for-all/), which links SDTM CT, NCIt and COSMoS as each source publishes them. Checked against CDISC's own sources on 15 Dec 2026: the \[COSMoS repository\](https://github.com/cdisc-org/COSMoS) exports (release of 2 Nov 2026, and the CRF draft of 31 Jul 2026) and \[NCI EVS Explore\](https://evsexplore.semantics.cancer.gov/evsexplore/subset/ncit/C115388) (NCIt 26.11E, 30 Nov 2026). Rechecked the same day with the cdisc-for-all text search (release ct-2026-09-25_cosmos-r19.4, SDTM CT carried in full): Borg CR10 now shows a test code; the other "not found" rows hold.
 
 ## Path 1 – decisions: who enters, and when someone has worsened
 
