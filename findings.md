@@ -14,3 +14,4 @@ Columns:
 | Example | Set of BCs | Instrument BC | Versions | Timing in the BC | Links across domains | Selection rules |
 |---|---|---|---|---|---|---|
 | [6MWT](examples/6mwt.md) | Six distance BCs (C115800–C115805) plus instrument BC C115789; SpO2, heart rate and Borg outside the instrument; nothing ties them | C115789, no Dataset Specialization; distance BCs under C115409, no link to the instrument (BCD-91) | 2008 MS version (C115789) has test codes; ATS 2002 (C225098) has none | Minute coded in the test code and BC (SIXMW101–106) | FT, VS (OXYSAT, HR), QS (Borg categories) | Two walks, larger used (EMPERIAL); within 15% (STELLAR); not found in CDISC |
+| [HbA1c](examples/hba1c.md) | One BC: HBA1CHGB (C111207) for % or mmol/mol; HBA1C (C64849) is the g/dL one the name matches | not applicable | not applicable | none | LB only; the decisions it drives are recorded elsewhere, without the rule | none; rules use the value (entry, stratum, rescue) |

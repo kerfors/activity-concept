@@ -4,7 +4,7 @@ Status: `draft` (working draft elsewhere), `review` (in this repo, for review), 
 
 | Example | Kind | Status | Notes |
 |---|---|---|---|
-| HbA1c | very common | draft | working draft exists |
+| [HbA1c](hba1c.md) | very common | review | checked 15 Dec 2026 |
 | FEV1 | very common | draft | working draft exists |
 | OGTT | basic-looking, complex | draft | working draft exists |
 | Endoscopy | basic-looking, complex | draft | working draft exists |
