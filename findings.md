@@ -8,7 +8,7 @@ Each example has its own findings table, at the end of its document under "What 
 | HbA1c | [examples/hba1c.md](examples/hba1c.md#what-this-example-shows) |
 | FEV1 | [examples/fev1.md](examples/fev1.md#what-this-example-shows) |
 | OGTT | [examples/ogtt.md](examples/ogtt.md#what-this-example-shows) |
-| Endoscopy (Crohn's) | [examples/endoscopy-crohns.md](examples/endoscopy-crohns.md#what-this-example-shows) |
+| Lower GI endoscopy | [examples/lower-gi-endoscopy.md](examples/lower-gi-endoscopy.md#what-this-example-shows) |
 
 ## The rows
 

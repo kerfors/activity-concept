@@ -1,10 +1,10 @@
-# Endoscopy scoring in Crohn's disease – what it is and why clinical trials use it
+# Lower GI endoscopy – what it is and why clinical trials use it
 
 Status: review · 15 Dec 2026
 
 ## In one minute
 
-In Crohn's disease the gut lining becomes inflamed and ulcerated. Endoscopy lets a doctor look at it directly with a camera, and a scoring system turns what is seen into a number. In Crohn's trials the usual score is the **SES-CD** (Simple Endoscopic Score for Crohn's Disease). In a trial the score is used in two ways. It drives **decisions**: only people with enough visible inflammation may enter. And it is **evidence**: regulators expect an endoscopic endpoint next to a symptom endpoint, because symptoms alone do not show whether the gut is healing.
+In inflammatory bowel disease the gut lining becomes inflamed and ulcerated. Lower GI endoscopy – an ileocolonoscopy or a flexible sigmoidoscopy – lets a doctor look at it directly with a camera, and a scoring system turns what is seen into a number. The Activity is the same across diseases; the score is not. Crohn's disease trials use the **SES-CD** (Simple Endoscopic Score for Crohn's Disease); ulcerative colitis trials use the **Mayo endoscopic subscore**. In a trial the score is used in two ways. It drives **decisions**: only people with enough visible inflammation may enter. And it is **evidence**: regulators expect an endoscopic endpoint next to a symptom endpoint, because symptoms alone do not show whether the gut is healing.
 
 The score is not read by one person at the bedside. The procedure is video recorded, and independent readers score it centrally. How their scores are combined is part of the design.
 
@@ -21,9 +21,11 @@ The reader looks at five segments: the **ileum**, the **right colon**, the **tra
 
 **An analogy:** a building survey done room by room. Each room gets marks on a few fixed points (cracks, damp, damage), and the survey adds up all the marks. A high total can come from one badly damaged room or from many rooms with small problems.
 
-In ulcerative colitis, a related disease that affects only the colon, trials use a simpler score: the **Mayo endoscopic subscore**, a single 0–3 grade for the worst-looking area.
+In ulcerative colitis, a related disease that affects only the colon, trials use a simpler score: the **Mayo endoscopic subscore**, a single 0–3 grade for the worst-looking area. A **flexible sigmoidoscopy**, which looks only at the rectum and the lower colon, is often enough. In J1P-MC-KFAH (NCT04677179, in soa-tables-collections) "Flexible sigmoidoscopy is recommended, except for protocol-specified reasons when a colonoscopy should be performed."
 
 ## How to read the numbers
+
+### Crohn's disease: SES-CD
 
 Each of the four variables is scored 0–3 in each of the five segments, and the SES-CD is the sum of all of them:
 
@@ -45,6 +47,19 @@ Thresholds used in trials:
 | Endoscopic remission | varies, for example SES-CD 2 or less, or 4 or less with no subscore above 1 | protocol-specific |
 
 The definitions of response and remission are not fully settled. One protocol notes that endoscopic response "has not yet been validated" and may be defined as a 25% to 50% decrease. So every protocol must spell out its own definition, and data from different trials cannot be compared on the label alone.
+
+### Ulcerative colitis: Mayo endoscopic subscore
+
+J1P-MC-KFAH describes it as follows: "The ES is a physician-reported measure that reports the worst appearance of the mucosa on flexible sigmoidoscopy or colonoscopy, on a 4-point scale." It is one part of a composite: "Mayo Score = Stool Frequency + Rectal Bleeding + Endoscopic Subscore + Physician's Global Assessment". So in UC the endoscopy yields one item of a larger instrument; the other items come from a patient diary and the physician.
+
+Thresholds in J1P-MC-KFAH:
+
+| Use | As printed |
+| --- | --- |
+| Entry | "endoscopic subscore (ES) ≥2, with endoscopy performed within 14 days before baseline" |
+| Endoscopic remission | "Mayo ES = 0 or 1, excluding friability" |
+| Change from baseline | "A decrease in the Mayo ES of ≥1 point compared to baseline" |
+| Histologic remission | "Geboes score <2" (from biopsies taken at the same endoscopy) |
 
 ## The activity: what is done, and when
 
@@ -90,10 +105,11 @@ What the sources in cdisc-for-all hold:
 
 | What | Found |
 | --- | --- |
-| Category term for the instrument | SES-CD V1 (C176060) |
+| Category term for the instrument | SES-CD V1 (C176060) for Crohn's; for the Mayo endoscopic subscore, not found. RUTGEERTS SCORE (C191039), a Crohn's score after surgery, also has a category term |
 | Test codes for the 20 item scores, segment subtotals or total | none |
 | Biomedical Concepts for SES-CD or the Mayo endoscopic subscore | none |
-| BC for the procedure | none for ileocolonoscopy; Endoscopic Procedure (C16546) is only a grouping node (see below) |
+| BC for the procedure | none for ileocolonoscopy or sigmoidoscopy; Endoscopic Procedure (C16546) is only a grouping node (see below). In CT, COLONOSCOPY (C16450) is a Procedure term; a sigmoidoscopy term was not found |
+| Histology scores from the biopsies | test detail terms GHAS SCORE (C178033, Crohn's) and RHI SCORE (C178034, UC) in Microscopic Findings Test Details; Geboes score not found |
 
 What to watch for:
 
@@ -170,27 +186,27 @@ The endpoint depends on two derivations: first the final score from several read
 
 ## What this example shows
 
-One endoscopy yields a large set of scores: 4 variables × 5 segments, segment subtotals and a total, from each reader, plus biopsies for histology. Almost none of it is in the standards: a category term for SES-CD V1 and a biopsy BC, but no item or score BCs, and no BC for colonoscopy. The final score is a derivation over readers, fixed in a reading charter. Our reading: the Activity here spans three parties (patient, site, central readers), and the rule over the readers belongs to it, not to any score.
+One lower GI endoscopy is the same Activity in Crohn's disease and ulcerative colitis, but the disease decides the procedure (ileocolonoscopy or sigmoidoscopy) and the instrument (SES-CD or Mayo). In Crohn's it yields a large set: 4 variables × 5 segments, segment subtotals and a total, from each reader; in UC one item of the composite Mayo Score. Biopsies add histology in both. Almost none of it is in the standards: a category term for SES-CD V1, histology test detail terms and a biopsy BC, but no item or score BCs, nothing for the Mayo endoscopic subscore, and no BC for colonoscopy. The final score is a derivation over readers, fixed in a reading charter. Our reading: the Activity here spans three parties (patient, site, central readers), and the rule over the readers belongs to it, not to any score.
 
-| Finding | Endoscopy (Crohn's) |
+| Finding | Lower GI endoscopy |
 | --- | --- |
 | **The Activity** | |
 | In the SoA (45 protocols in soa-tables-collections) | 1 protocol (J1P-MC-KFAH, ulcerative colitis); sigmoidoscopy recommended, colonoscopy for protocol reasons |
-| Procedures and what they ask | bowel preparation, sedation, ileocolonoscopy with video and biopsies; central readers off site |
-| Procedure in the standards | COLONOSCOPY (C16450) in CT, no BC; Endoscopic Procedure (C16546) only a grouping node; Biopsy Procedure (C15189) |
+| Procedures and what they ask | bowel preparation, sedation, ileocolonoscopy (Crohn's) or flexible sigmoidoscopy (UC) with video and biopsies; central readers off site |
+| Procedure in the standards | COLONOSCOPY (C16450) in CT, no BC; no sigmoidoscopy term found; Endoscopic Procedure (C16546) only a grouping node; Biopsy Procedure (C15189) |
 | Missing in the standards | bowel preparation, sedation, video, readers and the rule over them, link to the scores |
 | **What is captured** | |
-| Set of BCs | item, subtotal and total scores per reader, plus histology; not found as BCs |
-| Instrument and versions | category term SES-CD V1 (C176060) only; Mayo endoscopic subscore for UC |
+| Set of BCs | Crohn's: item, subtotal and total scores per reader; UC: one item of the Mayo Score; histology in both; not found as BCs |
+| Instrument and versions | instrument depends on the disease: SES-CD V1 (C176060, category term only); Mayo endoscopic subscore not found; histology GHAS SCORE (C178033) and RHI SCORE (C178034) as test details, Geboes not found |
 | How it was done: timing and selection | final score over readers ("2 + 1": two agree, else median) |
 | Across domains | PR (biopsy), scores, histology |
 | **The two paths** | |
-| Path 1 – decisions | eligibility (SES-CD ≥6, or ≥4 ileal); which reader's score counts; treatment failure |
-| Path 2 – evidence | endoscopic response (≥50% decrease) and remission, co-primary with clinical remission |
+| Path 1 – decisions | eligibility (SES-CD ≥6, or ≥4 ileal; Mayo ES ≥2); which reader's score counts; treatment failure |
+| Path 2 – evidence | Crohn's: endoscopic response (≥50% decrease) and remission, co-primary with clinical remission; UC: Mayo ES 0 or 1, histologic-endoscopic remission |
 
 ## Check notes (15 Dec 2026)
 
-- CDISC facts: checked against cdisc-for-all (SDTM CT 2026-09-25, COSMoS package 2026-11-02). All match, including no SES-CD or Mayo endoscopic BCs in package 2026-11-02.
+- CDISC facts: checked against cdisc-for-all (SDTM CT 2026-09-25, COSMoS package 2026-11-02). All match, including no SES-CD or Mayo endoscopic BCs in package 2026-11-02. Added with the reframe: no CT term for the Mayo endoscopic subscore, sigmoidoscopy or Geboes; RUTGEERTS SCORE (C191039), GHAS SCORE (C178033), RHI SCORE (C178034) found.
 - soa-tables-collections: J1P-MC-KFAH (NCT04677179) schedule (screening ≤14 days before randomisation, weeks 12, 26, 52, ETV), entry rule, video and central reading, pregnancy at ETV and medicine windows confirmed; quotes added. New: sigmoidoscopy recommended over colonoscopy.
 - Checked TRUE: FDA Crohn's draft April 2022 (co-primary endpoints, SES-CD ≥6 or ≥4 ileal, CDAI ≥220); SES-CD table PMC10726957 (item definitions, severity bands); 2 + 1 paradigm PMC4760065; reading paradigms PMC10821708 (site plus central or two central readers, effect on reliability and effect size, blinding to visit); PMC7815632 (more than one reader is current practice).
 - Corrected: "both discourage the CDAI alone" replaced by FDA's own words; "readers may know which video is from screening" removed (not in the sources).
