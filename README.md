@@ -42,6 +42,7 @@ See [examples/](examples/) for the list and status, and [findings.md](findings.m
 
 ## Related work
 
+- [Activity Concept and Analysis Concepts](related/analysis-concepts.md): how this work relates to the CDISC Analysis Concepts (AC/DC) work.
 - [soa-tables-collections](https://github.com/kerfors/soa-tables-collections): SoA Activities and their details, from public protocols.
 - [cdisc-for-all](https://github.com/kerfors/cdisc-for-all): CDISC and NCIt content as published, linked.
 
