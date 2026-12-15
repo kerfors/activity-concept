@@ -1,0 +1,22 @@
+# Examples
+
+Status: `draft` (working draft elsewhere), `review` (in this repo, for review), `done`.
+
+| Example | Kind | Status | Notes |
+|---|---|---|---|
+| HbA1c | very common | draft | working draft exists |
+| FEV1 | very common | draft | working draft exists |
+| OGTT | basic-looking, complex | draft | working draft exists |
+| Endoscopy | basic-looking, complex | draft | working draft exists |
+| 6-minute walk test (6MWT) | basic-looking, complex | draft | stand-alone document; may be published separately |
+| Blood pressure | very common | candidate | checked, see [sources](../sources/candidate-check-2026-12-15.md) |
+| Weight and height | very common | candidate | checked |
+| Urinalysis, dipstick vs lab | basic-looking, complex | candidate | checked |
+| 12-lead ECG, triplicate | basic-looking, complex | candidate | checked |
+| PK sampling | very common | candidate | checked; no BC found in COSMoS |
+| RECIST tumour imaging | real but rarer | candidate | checked |
+| ADAS-Cog | real but rarer | candidate | checked; one protocol (CDISC_Pilot) |
+
+Kind and selection are proposals, to be decided.
+
+Each example uses [_template.md](_template.md).

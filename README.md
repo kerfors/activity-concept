@@ -1,0 +1,37 @@
+# Activity Concept
+
+Why a clinical trial Activity needs its own identity and definition, shown through a collection of worked examples.
+
+## The idea
+
+A Schedule of Activities (SoA) row names an Activity: "Vital signs", "12-lead ECG (triplicate)", "PK sample", "ADAS-Cog". In the standards, what is captured is defined as Biomedical Concepts (BCs), each standing alone. What the Activity itself is, is not defined.
+
+The Activity Concept is that unit: what is done with the patient, at the site and by central services, together with the set of BCs it yields. It needs its own identity and definition, so it can be designed, reused and exchanged as one unit.
+
+This repository does not propose a model. It collects the context and the reasoning for the need, one example at a time.
+
+## The examples
+
+10 to 15 examples, of three kinds:
+
+- **Very common**: in almost every protocol (for example blood pressure, weight and height).
+- **Basic-looking, but complex**: simple in the SoA, complex when examined (for example the 6-minute walk test, 12-lead ECG in triplicate).
+- **Real but rarer**: used in fewer studies, but showing something the common ones do not (for example ADAS-Cog).
+
+See [examples/](examples/) for the list and status, and [findings.md](findings.md) for what the examples show across each other.
+
+## Sources and rules
+
+- Protocol examples come only from [soa-tables-collections](https://kerfors.github.io/soa-tables-collections/).
+- CDISC facts come only from [cdisc-for-all](https://kerfors.github.io/cdisc-for-all/) or from CDISC. Where something is not there, the document says "not found".
+- Only real, public data. Nothing is simulated or made up.
+- Source checks with commits and dates are kept in [sources/](sources/).
+
+## Related work
+
+- [soa-tables-collections](https://github.com/kerfors/soa-tables-collections): SoA Activities and their details, from public protocols.
+- [cdisc-for-all](https://github.com/kerfors/cdisc-for-all): CDISC and NCIt content as published, linked.
+
+## License
+
+Content: CC-BY-4.0 ([LICENSE-CONTENT](LICENSE-CONTENT)). Code: MIT ([LICENSE](LICENSE)).
