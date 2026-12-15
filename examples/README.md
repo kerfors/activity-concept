@@ -5,9 +5,9 @@ Status: `draft` (working draft elsewhere), `review` (in this repo, for review), 
 | Example | Kind | Status | Notes |
 |---|---|---|---|
 | [HbA1c](hba1c.md) | very common | review | checked 15 Dec 2026 |
-| [FEV1](fev1.md) | very common | review | checked 15 Dec 2026; ClinicalTrials.gov and GOLD not rechecked |
+| [FEV1](fev1.md) | very common | review | checked 15 Dec 2026 |
 | [OGTT](ogtt.md) | basic-looking, complex | review | checked 15 Dec 2026 |
-| [Endoscopy in Crohn's disease](endoscopy-crohns.md) | basic-looking, complex | review | checked 15 Dec 2026; ClinicalTrials.gov and EMA not rechecked |
+| [Endoscopy in Crohn's disease](endoscopy-crohns.md) | basic-looking, complex | review | checked 15 Dec 2026; EMA not rechecked |
 | [6-minute walk test (6MWT)](6mwt.md) | basic-looking, complex | review | stand-alone document; facts checked against sources 15 Dec |
 | Blood pressure | very common | candidate | checked, see [sources](../sources/candidate-check-2026-12-15.md) |
 | Weight and height | very common | candidate | checked |

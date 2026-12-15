@@ -63,7 +63,7 @@ Unlike a blood draw, spirometry depends on the person's effort. The result is on
 | --- | --- | --- |
 | Before | Withhold listed inhaled medicines (washout) | Check the withholding was kept; calibrate the spirometer |
 | The blows | Sit upright, deep breath in, maximal blast out until empty; at least 3 acceptable blows, up to 8 | Coach each blow; check acceptability and repeatability: the two largest FEV1 within 150 mL |
-| Bronchodilator | Inhale it (dose and wait as set in the protocol), blow again | Give the dose, time the wait, repeat the session |
+| Bronchodilator | Inhale it (for example "400µg" salbutamol, spirometry "approximately 10 to 15 minutes" later, NCT02555683), blow again | Give the dose, time the wait, repeat the session |
 | Result | – | Record the highest FEV1 from acceptable blows; it may come from a different blow than the highest FVC |
 | Across visits | Same time of day, same position | Same spirometer and, where possible, same operator |
 
@@ -160,8 +160,8 @@ For disease progression, FDA prefers repeated FEV1 over time, with slopes that d
 
 - **Timing against the dose.** Trough and post-dose FEV1 measure different things. The protocol must fix the times, and the data must keep the actual time against the dose, not only a nominal label.
 - **Missing values.** Protocols set rules in advance: for example, carry forward the latest earlier trough value, or use the screening pre-bronchodilator value as baseline when the baseline is missing. These are estimand choices, not data cleaning.
-- **Covariates.** The analysis often adjusts for baseline FEV1, FEV1 before and after the short-acting bronchodilator at screening, smoking status and use of inhaled corticosteroids. So these screening values are needed again at analysis.
-- **Responders.** "Share of participants improving trough FEV1 by at least 100 mL" (or 80 mL) is easy to read, and is used as a secondary endpoint.
+- **Covariates.** The analysis often adjusts for baseline FEV1 and FEV1 before and after the short-acting bronchodilator, with smoking status and use of inhaled corticosteroids as fixed effects (NCT01604278). So these pre-treatment values are needed again at analysis.
+- **Responders.** A threshold on trough FEV1 is easy to read: "Proportion of subjects achieving an increase in FEV1 of ≥100mL above baseline in trough FEV1" (NCT02184611, an "other" endpoint), or an "80 mL response, defined as at least an 80 mL improvement in trough FEV1 on Day 85" (NCT05165485, a secondary endpoint).
 - **Consistency.** Same spirometer, same position, same reference equation, and where possible the same operator through the trial. A change in any of them moves the numbers.
 
 ## What FEV1 does not tell you
@@ -183,8 +183,10 @@ One spirometry session yields a set of BCs (FEV1, FVC, the ratio, % predicted, r
 
 - CDISC facts: checked against cdisc-for-all (SDTM CT 2026-09-25, COSMoS package 2026-11-02). All match; one BC name corrected (C111359). New: Agent Administration BC C70962 (package 2026-11-02) names "Bronchodilator" as an example agent; no AG specialization for it.
 - Checked TRUE: ATS/ERS 2019 (3 acceptable blows, 150 mL repeatability, ±2.5%, largest FEV1 and FVC may come from different blows); ERS/ATS 2022 (GLI, >10% of predicted, 0.70 discouraged); FDA COPD draft 2007 (post-dose vs pre-dose FEV1, 3 and 6 months, surrogate quote, reversibility, slopes); Beasley (2005 and 2021 criteria); CPT 2019 table 3 (EMA co-primary).
-- Removed: "4 × 100 µg salbutamol, wait about 15 minutes" – not found in the cited standards (ATS/ERS 2019 leaves dose and wait to local protocol).
-- Not rechecked here (host not reachable from this session): GOLD 2025 (publications.ersnet.org) and the ClinicalTrials.gov protocols and SAPs (trough at 23 h 15 min and 23 h 45 min, covariates, carry-forward, 100 mL and 80 mL responders, 12% and 200 mL, retest, central spirometry, up to 8 blows), and the 2016 Federal Register notice.
+- Corrected: "4 × 100 µg salbutamol, wait about 15 minutes" – not found in any cited source; replaced by NCT02555683 ("400µg", "approximately 10 to 15 minutes").
+- ClinicalTrials.gov, checked 15 Dec 2026 (full text on Kerstin's machine): NCT00929110 trough at "23 hours 15 minutes and 23 hours 45 minutes post-dose"; NCT01604278 covariates and carry-forward (smoking and ICS are fixed effects, corrected); NCT03022097 SAP trough FEV1 at week 24 is one of three primary variables, screening pre-bronchodilator value as baseline when both baseline values are missing; NCT02184611 ≥100 mL and rescue-free days, puffs/day ("other" endpoints, wording corrected); NCT02555683 "at least 12% (and 200 ml)"; NCT02563067 150 mL repeatability, one retest or rescreen, withheld medicines (PDF cover prints NCT03215758, protocol number CQAW039A2314 matches NCT02563067); NCT05046795 central over-read, "up to 8 attempts"; NCT05165485 80 mL response, secondary.
+- GOLD 2025: checked TRUE in the open-access copy (PMC11799884): post-bronchodilator FEV1/FVC <0.7, volume responders.
+- Not rechecked: the 2016 Federal Register notice.
 
 ## Sources
 
