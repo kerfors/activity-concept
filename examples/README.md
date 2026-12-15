@@ -8,7 +8,7 @@ Status: `draft` (working draft elsewhere), `review` (in this repo, for review), 
 | FEV1 | very common | draft | working draft exists |
 | OGTT | basic-looking, complex | draft | working draft exists |
 | Endoscopy | basic-looking, complex | draft | working draft exists |
-| 6-minute walk test (6MWT) | basic-looking, complex | draft | stand-alone document; may be published separately |
+| [6-minute walk test (6MWT)](6mwt.md) | basic-looking, complex | review | stand-alone document; facts checked against sources 15 Dec |
 | Blood pressure | very common | candidate | checked, see [sources](../sources/candidate-check-2026-12-15.md) |
 | Weight and height | very common | candidate | checked |
 | Urinalysis, dipstick vs lab | basic-looking, complex | candidate | checked |
