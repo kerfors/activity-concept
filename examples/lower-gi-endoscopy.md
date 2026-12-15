@@ -107,7 +107,7 @@ What the sources in cdisc-for-all hold:
 | What | Found |
 | --- | --- |
 | Category term for the instrument | SES-CD V1 (C176060) for Crohn's; for the Mayo endoscopic subscore, not found. RUTGEERTS SCORE (C191039), a Crohn's score after surgery, also has a category term |
-| Test codes for the 20 item scores, segment subtotals or total | none |
+| Test codes for the 20 item scores, segment subtotals or total | 31 test codes SES0101–SES0131 in SES-CD V1 Test Code (C176051) and Test Name (C176050): per segment "Explored" and the 4 item scores, 5 segment subtotals, and the total (SES0131) |
 | Biomedical Concepts for SES-CD or the Mayo endoscopic subscore | none |
 | BC for the procedure | none for ileocolonoscopy or sigmoidoscopy; Endoscopic Procedure (C16546) is only a grouping node (see below). In CT, COLONOSCOPY (C16450) is a Procedure term; a sigmoidoscopy term was not found |
 | Histology scores from the biopsies | test detail terms GHAS SCORE (C178033, Crohn's) and RHI SCORE (C178034, UC) in Microscopic Findings Test Details; Geboes score not found |
@@ -198,7 +198,7 @@ One lower GI endoscopy is the same Activity in Crohn's disease and ulcerative co
 | Missing in the standards | bowel preparation, sedation, video, readers and the rule over them, link to the scores |
 | **What is captured** | |
 | Set of BCs | Crohn's: item, subtotal and total scores per reader; UC: one item of the Mayo Score; histology in both; not found as BCs |
-| Instrument and versions | instrument depends on the disease: SES-CD V1 (C176060, category term only); Mayo endoscopic subscore not found; histology GHAS SCORE (C178033) and RHI SCORE (C178034) as test details, Geboes not found |
+| Instrument and versions | instrument depends on the disease: SES-CD V1 (C176060, category term and 31 test codes, no BC); Mayo endoscopic subscore not found; histology GHAS SCORE (C178033) and RHI SCORE (C178034) as test details, Geboes not found |
 | How it was done: timing and selection | final score over readers ("2 + 1": two agree, else median) |
 | Across domains | PR (biopsy), scores, histology |
 | **The two paths** | |
@@ -208,6 +208,7 @@ One lower GI endoscopy is the same Activity in Crohn's disease and ulcerative co
 ## Check notes (15 Dec 2026)
 
 - CDISC facts: checked against cdisc-for-all (SDTM CT 2026-09-25, COSMoS package 2026-11-02). All match, including no SES-CD or Mayo endoscopic BCs in package 2026-11-02. Added with the reframe: no CT term for the Mayo endoscopic subscore, sigmoidoscopy or Geboes; RUTGEERTS SCORE (C191039), GHAS SCORE (C178033), RHI SCORE (C178034) found.
+- Rechecked 15 Dec 2026 with the cdisc-for-all text search (release ct-2026-09-25_cosmos-r19.4, SDTM CT carried in full): SES-CD V1 has 31 test codes (C176051); before, only the category term was in scope. Still no BC for SES-CD; Mayo endoscopic subscore, sigmoidoscopy, ileocolonoscopy and Geboes still not found. Rutgeerts has a BC (C191153) and an RS Dataset Specialization (RUTG0101).
 - Reframe facts double-checked 15 Dec 2026: CT terms and codelists (SES-CD V1 and RUTGEERTS SCORE in Category of Clinical Classification C118971; GHAS SCORE and RHI SCORE in Microscopic Findings Test Details C125922); NCIt definition of RUTGEERTS SCORE ("postoperative disease recurrence in patients that have undergone ileocecal resection"); no Mayo, sigmoidoscopy or Geboes term (Geboes appears only as an author name in citations). J1P-MC-KFAH quotes checked against the page image of section 8.1; "Endoscopic response" and "mucosal healing" labels corrected; the sigmoidoscopy footnote is on the colon biopsy row.
 - soa-tables-collections: J1P-MC-KFAH (NCT04677179) schedule (screening ≤14 days before randomisation, weeks 12, 26, 52, ETV), entry rule, video and central reading, pregnancy at ETV and medicine windows confirmed; quotes added. New: sigmoidoscopy recommended over colonoscopy.
 - Checked TRUE: FDA Crohn's draft April 2022 (co-primary endpoints, SES-CD ≥6 or ≥4 ileal, CDAI ≥220); SES-CD table PMC10726957 (item definitions, severity bands); 2 + 1 paradigm PMC4760065; reading paradigms PMC10821708 (site plus central or two central readers, effect on reliability and effect size, blinding to visit); PMC7815632 (more than one reader is current practice).
