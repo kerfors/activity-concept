@@ -1,41 +1,55 @@
-# <Example> – what it is and why clinical trials do it
+# <Example> – what it is and why clinical trials <measure / do> it
 
-> Proposal: one template for every example, from the sections the working drafts share. To be decided.
+Status: review · <date>
+
+> Template v2 (proposal, 15 Dec 2026): the sections the HbA1c and 6MWT documents share, plus "What this example shows". Sections that do not apply can be left out.
 
 ## In one minute
 
-What the Activity is, in plain words, and why trials do it.
+What the Activity is, in plain words, and why trials do it: the decisions it drives and the evidence it gives.
 
-## What it is
+## What <example> is
 
-Background, enough to follow the rest.
+Background, enough to follow the rest. Related tests or variants as a sub-section.
 
-## The Activity: what is done, and when
+## How to read the number
 
-How the Activity appears in SoA rows. Protocol examples from soa-tables-collections only, with protocol id and the row text as printed.
+Units, ranges, what a change means. Leave out when there is no single number.
 
-## What it asks of patient, site and central services
+## The activity: what is done, and when
 
-What the Activity takes: preparation, steps, equipment, repeats, timing, shipping, central reading.
+How the Activity appears in SoA rows and at which visits. Protocol examples from soa-tables-collections, with protocol id and the row text as printed. Say "not found" where none of its protocols has the Activity.
 
-## What is captured: in CDISC standards
+## The procedure: what it asks of patient and site
 
-SDTM CT terms, COSMoS BCs and Dataset Specializations, from cdisc-for-all. Say "not found" where something is missing.
+What the Activity takes at the patient, the site and central services.
 
-## The set of BCs
+### Procedure in the standards
 
-Which BCs the Activity yields, and what links them (or does not).
+Table: USDM Procedure, SDTM CT, COSMoS, Missing.
 
-## Decisions and evidence
+## What is captured: <example> in CDISC standards
 
-Where results drive decisions about a participant (eligibility, stratification, rescue, safety stopping), and where they are evidence (endpoints).
+SDTM CT terms, COSMoS BCs and Dataset Specializations, from cdisc-for-all or CDISC. Say "not found" where something is missing.
+
+### The set and its BCs
+
+Table: member of the set, in CDISC, where.
+
+## Path 1 – decisions
+
+Eligibility, stratification, rescue, worsening, safety stop: where a result decides something about a participant.
+
+## Path 2 – evidence
+
+The Activity as endpoint.
 
 ## Other design considerations
 
-## What it does not tell you
+## What <example> does not tell you
 
 ## What this example shows
 
-The findings for the Activity Concept, in the columns of [findings.md](../findings.md).
+One short paragraph, then the row for [findings.md](../findings.md): set of BCs, instrument BC, versions, timing in the BC, links across domains, selection rules. Mark our reading as ours.
 
 ## Sources

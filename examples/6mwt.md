@@ -220,6 +220,14 @@ The 6MWT is not one fixed thing. A protocol has to choose, and the data has to k
 - **It does not travel across conditions.** Distances from a 10 m course, a treadmill or a different oxygen setting are not comparable with a standard 30 m walk.
 - **It does not separate the disease from the body.** Age, height, weight, sex, leg pain and walking aids all change the distance, which is why % predicted exists, and why the reference equation must be named.
 
+## What this example shows
+
+The 6MWT looks like one SoA cell and one number. Examined, it is one walk, often done twice with a selection rule, that yields a set of BCs across three domains, and the standards hold no link from those BCs to the walk or to each other. Our reading: what holds the set together is the Activity, not any BC.
+
+| Set of BCs | Instrument BC | Versions | Timing in the BC | Links across domains | Selection rules |
+| --- | --- | --- | --- | --- | --- |
+| Six distance BCs (C115800–C115805) plus instrument BC C115789; SpO2, heart rate and Borg outside the instrument; nothing ties them | C115789, no Dataset Specialization; distance BCs sit under C115409, with no link to the instrument (BCD-91) | SIX MINUTE WALK (C115789, 2008 MS version) has test codes; SIX MINUTE WALK 2002 (C225098, ATS) has none | Minute coded in the test code and BC (SIXMW101–106) | FT (distances), VS (OXYSAT, HR), QS (Borg categories) | Two walks, larger distance used (EMPERIAL); two walks within 15% (STELLAR); not found in CDISC |
+
 ## Sources
 
 - [ATS statement: guidelines for the six-minute walk test (2002)](https://thoracic.org/statements/resources/pfet/sixminute.pdf) – course, encouragement script, practice walk, stop criteria, oxygen, reporting, meaningful change
