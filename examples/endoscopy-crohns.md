@@ -1,0 +1,197 @@
+# Endoscopy scoring in Crohn's disease – what it is and why clinical trials use it
+
+Status: review · 15 Dec 2026
+
+## In one minute
+
+In Crohn's disease the gut lining becomes inflamed and ulcerated. Endoscopy lets a doctor look at it directly with a camera, and a scoring system turns what is seen into a number. In Crohn's trials the usual score is the **SES-CD** (Simple Endoscopic Score for Crohn's Disease). In a trial the score is used in two ways. It drives **decisions**: only people with enough visible inflammation may enter. And it is **evidence**: regulators expect an endoscopic endpoint next to a symptom endpoint, because symptoms alone do not show whether the gut is healing.
+
+The score is not read by one person at the bedside. The procedure is video recorded, and independent readers score it centrally. How their scores are combined is part of the design.
+
+## What it is
+
+An **ileocolonoscopy** passes a flexible camera through the whole large bowel (the colon) and into the last part of the small bowel (the terminal ileum), where Crohn's disease is often found. The bowel must be emptied beforehand with a laxative preparation, so the lining can be seen.
+
+The reader looks at five segments: the **ileum**, the **right colon**, the **transverse colon**, the **left colon** and the **rectum**. In each segment the reader judges four things:
+
+- **Ulcers:** are there any, and how large?
+- **Ulcerated surface:** how much of the lining is ulcerated?
+- **Affected surface:** how much of the lining shows any disease?
+- **Narrowing:** is the bowel narrowed, and can the camera pass?
+
+**An analogy:** a building survey done room by room. Each room gets marks on a few fixed points (cracks, damp, damage), and the survey adds up all the marks. A high total can come from one badly damaged room or from many rooms with small problems.
+
+In ulcerative colitis, a related disease that affects only the colon, trials use a simpler score: the **Mayo endoscopic subscore**, a single 0–3 grade for the worst-looking area.
+
+## How to read the numbers
+
+Each of the four variables is scored 0–3 in each of the five segments, and the SES-CD is the sum of all of them:
+
+| Variable | 0 | 1 | 2 | 3 |
+| --- | --- | --- | --- | --- |
+| Ulcer size | none | 0.1–0.5 cm | 0.5–2 cm | over 2 cm |
+| Ulcerated surface | none | under 10% | 10–30% | over 30% |
+| Affected surface | none | under 50% | 50–75% | over 75% |
+| Narrowing | none | single, passable | multiple, passable | cannot be passed |
+
+The total ranges from 0 to 56; the narrowing part can add at most 11. Higher means more severe. Commonly used bands are inactive 0–2, mild 3–6, moderate 7–15 and severe above 16 (as published, leaving 16 itself unassigned).
+
+Thresholds used in trials:
+
+| Use | Threshold | Source |
+| --- | --- | --- |
+| Entry | SES-CD 6 or more (4 or more if only the ileum is affected) | FDA draft guidance, 2022 |
+| Endoscopic response | a drop of 50% or more from baseline | common trial definition |
+| Endoscopic remission | varies, for example SES-CD 2 or less, or 4 or less with no subscore above 1 | protocol-specific |
+
+The definitions of response and remission are not fully settled. One protocol notes that endoscopic response "has not yet been validated" and may be defined as a 25% to 50% decrease. So every protocol must spell out its own definition, and data from different trials cannot be compared on the label alone.
+
+## The activity: what is done, and when
+
+Endoscopy is a heavy procedure, so it is scheduled only a few times:
+
+- **Screening:** before randomisation, to confirm active disease and give the baseline score. Results must come back from central reading before the participant can be randomised.
+- **End of induction:** for example week 12, the first efficacy point.
+- **End of maintenance:** for example week 52, or at early discontinuation.
+- **Unscheduled:** some protocols allow an extra endoscopy to confirm treatment failure.
+
+One protocol in soa-tables-collections has endoscopy in its Schedule of Activities: an ulcerative colitis trial, J1P-MC-KFAH (NCT04677179). It schedules an endoscopy at screening (within 14 days before randomisation), weeks 12, 26 and 52, and early termination. It is the same kind of activity, scored with the Mayo endoscopic subscore instead of the SES-CD, and often a different procedure: a footnote says "Flexible sigmoidoscopy is recommended, except for protocol-specified reasons when a colonoscopy should be performed." So one SoA row "Endoscopy" can stand for two procedures.
+
+## The procedure: what it asks of patient, site and readers
+
+Endoscopy has three parties, not two. The scoring is done away from the site.
+
+|  | Patient | Site | Central readers |
+| --- | --- | --- | --- |
+| Before | Bowel preparation: a laxative drink, a liquid diet; often a day of disruption | Book an endoscopy suite and endoscopist; set up video recording | – |
+| The procedure | Ileocolonoscopy, usually with sedation; biopsies are often taken | Reach and film every segment, including the terminal ileum; annotate a narrowing the scope cannot pass; take biopsies | – |
+| After | Recovery from sedation | Remove identifying details and send the video to the reading centre | Score the video, blinded to treatment and visit |
+
+The central reading exists to reduce bias and variability. As one protocol puts it, blinded central reading is used "to reduce the potential for bias or variability in endoscopy scoring". It only works if the site records the whole bowel: a segment that was not filmed cannot be scored.
+
+In J1P-MC-KFAH "All endoscopic procedures will be video recorded using a storage medium provided by the sponsor or designee. The video images will be sent for independent central reading." The score is "The Mayo ES, as determined by the Image Review charter", and the activity details name the raters as "site reader and blinded central readers".
+
+### Procedure in the standards
+
+| Where | What it holds for the ileocolonoscopy |
+| --- | --- |
+| USDM Procedure | a placeholder: a name, a type and a code |
+| SDTM CT | COLONOSCOPY (C16450) in the Procedure codelist; ENDOSCOPY (C16546) in the Method codelist |
+| COSMoS | no BC for colonoscopy; Endoscopic Procedure (C16546) is only a grouping node. Biopsy Procedure (C15189) is a full BC in the PR domain, but records only that a biopsy was done |
+| Missing | the bowel preparation, sedation, video recording, the readers and the rule over them, and the link from procedure to the scores it yields |
+
+The standards define what is captured (BCs) and leave the procedure as a placeholder. But designing a study is more than working back from what to analyse to what to capture: patient burden, and the cost and capabilities needed at the site and centrally, are driven by the procedure (here, the bowel preparation, the sedation, the video recording and the central readers), not by the score BCs, and they add up one participant at a time. An Activity Concept – the procedures at the patient, the site and central services, together with any BCs they yield – needs its own identity and definition, so it can be designed, reused and exchanged as one unit.
+
+## What is captured: endoscopy scores in CDISC standards
+
+The SES-CD is not a lab test or a vital sign. In CDISC it is a **clinical classification**, one of the QRS instruments (questionnaires, ratings and scales), with its own category term: SES-CD V1 (C176060, codelist Category of Clinical Classification). CDISC also has a Crohn's Disease Therapeutic Area User Guide (v1.0).
+
+What the sources in cdisc-for-all hold:
+
+| What | Found |
+| --- | --- |
+| Category term for the instrument | SES-CD V1 (C176060) |
+| Test codes for the 20 item scores, segment subtotals or total | none |
+| Biomedical Concepts for SES-CD or the Mayo endoscopic subscore | none |
+| BC for the procedure | none for ileocolonoscopy; Endoscopic Procedure (C16546) is only a grouping node (see below) |
+
+What to watch for:
+
+- **The score is a set, not a value.** One endoscopy yields 4 variables × 5 segments = 20 item scores, segment subtotals and a total. They belong together because one procedure produced them, not because of a shared category. This is the same membership question as for instruments in [BCD-91](https://jira.cdisc.org/browse/BCD-91): which item and score BCs belong to which instrument, and which one is the score that feeds the endpoint.
+- **The reader is part of the result.** Each reader produces a full set of scores for the same video. The final score is then a derivation over readers, and the rule for that derivation (agreement, adjudication, consensus) is not part of the score itself.
+- **The procedure leaves no trace in the BC layer.** Bowel preparation, sedation, whether the ileum was reached and whether the video was good enough to read all decide whether a score exists at all, but there is nowhere in the BC to say so.
+- **Missing segments change the total.** A segment that could not be reached is not the same as a segment scored 0. The difference must be kept, because the total and the response both depend on it.
+
+### The set and its BCs
+
+One endoscopy yields a set: the SES-CD item scores from each reader, the total, and a histology score from the biopsies. CDISC has no explicit BC for the set, and here searching shows that the members are missing too. What a search around this activity finds:
+
+| BC or term | Code | What it is |
+| --- | --- | --- |
+| Endoscopic Procedure (BC) | C16546 | a top-level grouping node: no Data Element Concepts, no Dataset Specialization. Its only child BC is Variceal Banding (C126289), an oesophageal procedure |
+| COLONOSCOPY (CT term, Procedure codelist) | C16450 | the procedure name exists in CT, but there is no BC for it |
+| Biopsy Procedure (BC) | C15189 | a full BC with 11 Data Element Concepts and a PR Dataset Specialization (BIOPSY). It records that a biopsy was done, not its result. Its location value list is LIVER, LUNG, BREAST – colon is not among them |
+| HBI item BCs (12) and HBI - Total Score | C191044–C191056 | the Harvey-Bradshaw Index, a Crohn's symptom index often used next to endoscopy |
+| Ulcer Indicator (BC) | C154881 | a generic yes/no under Symptom Indicator, not the SES-CD ulcer item |
+
+So the procedures are only partly there (a biopsy BC, but no colonoscopy BC), the endoscopic score is missing, and the clinical index has BCs. In the HBI, the total score sits among the items as a sibling under "Harvey-Bradshaw Index Clinical Classification Question" (C190943), with nothing marking it as the score: the pattern described in BCD-91.
+
+Source: [cdisc-for-all](https://kerfors.github.io/cdisc-for-all/), which links SDTM CT, NCIt and COSMoS as each source publishes them. QRS supplements published elsewhere by CDISC were not checked.
+
+## Path 1 – decisions: who enters, and which score counts
+
+In this path an endoscopy score does not end up in the trial's main result. It feeds a rule, and the rule decides something.
+
+### Eligibility
+
+Only people with enough visible inflammation may enter, so there is room to show healing. The FDA draft guidance (2022) suggests an SES-CD of 6 or more at baseline, or 4 or more with isolated ileal disease, together with a CDAI (Crohn's Disease Activity Index) of at least 220. The decision is usually made on the central reading: in one protocol, investigators decide eligibility "based on the results of central review" during screening. In J1P-MC-KFAH the entry rule is a Mayo endoscopic subscore of 2 or more, with the endoscopy done within 14 days before baseline.
+
+### Which reader's score counts
+
+When more than one reader scores the same video, a rule decides the final score. Current practice uses more than one reader: a site reader plus a central reader, or at least two central readers. One common design, the "2 + 1" paradigm (described for ulcerative colitis):
+
+1. The local endoscopist and a central reader score independently.
+2. If they agree, that is the final score.
+3. If they disagree, a second central reader, blinded to both, scores the video.
+4. "the score with which two readers agree will be reported as the final overall MCS endoscopic subscore." If no two agree, the median of the three reads is used.
+
+Other designs use two central readers with a consensus step, or still images instead of video. The choice matters: one study is titled "Alternative Endoscopy Reading Paradigms Determine Score Reliability and Effect Size in Ulcerative Colitis". So it is a design decision made before the trial starts.
+
+### Treatment failure
+
+Some protocols allow an unscheduled endoscopy to confirm treatment failure. Its score decides whether the participant leaves the treatment, and the reading must then be fast enough to act on.
+
+## Path 2 – evidence: endoscopic response and remission
+
+Symptoms in Crohn's disease do not always follow the state of the gut. So regulators ask for two kinds of evidence at once. The FDA draft guidance (April 2022) recommends **co-primary endpoints**: clinical remission (signs and symptoms) and an endoscopic endpoint (mucosal inflammation). FDA notes that the CDAI "has been shown to be poorly associated with intestinal inflammation". EMA's 2018 guideline takes the same direction.
+
+In practice:
+
+- **Endoscopic response:** a drop in SES-CD of 50% or more from baseline, at the end of induction (for example week 12) and of maintenance (for example week 52).
+- **Endoscopic remission:** a low SES-CD, defined per protocol.
+- **Histology:** biopsies taken at the same endoscopy are scored by a blinded central pathologist, for histological endpoints. In J1P-MC-KFAH, histologic-endoscopic remission combines a histology score with endoscopic remission.
+
+The endpoint depends on two derivations: first the final score from several readers, then the change from baseline. Both rules must be fixed in advance.
+
+## Other design considerations
+
+- **The reading charter.** How many readers, whether the site reader takes part, independent votes or a consensus panel, video or still images, and how far readers are blinded: these are set in an imaging charter before the trial starts, and they change the result.
+- **Blinding of readers.** Central readers are blinded to treatment, and in some designs to whether a video is from baseline or a later visit; the local endoscopist is not blinded.
+- **Quality of the recording.** The best reading process cannot make up for a poor endoscopy. The site must reach the ileum and film every segment; a narrowing the scope cannot pass must be noted.
+- **Medicine stability before screening.** J1P-MC-KFAH sets many windows for medicines before the screening endoscopy, from 2 weeks to 3 months depending on the medicine (for example "stable for at least 2 weeks before the screening endoscopy", "within 12 weeks prior to screening endoscopy", "at least 3 months prior to screening endoscopy"). The screening endoscopy is the reference point for these rules.
+- **Burden.** Bowel preparation, sedation and a hospital procedure make endoscopy one of the heaviest assessments for participants. This limits it to a few visits, and pregnant participants may skip it: in J1P-MC-KFAH "Pregnant patients will not undergo an endoscopy at the ETV."
+
+## What endoscopy scoring does not tell you
+
+- **It is not how the person feels.** Symptoms are measured separately, which is why the endpoint pairs endoscopy with clinical remission.
+- **It sees only the surface it reaches.** Crohn's disease can affect the full thickness of the bowel wall and parts of the small bowel a colonoscope cannot reach. Imaging such as MRI is needed for those.
+- **It is a judgement, not a measurement.** Two trained readers can score the same video differently, which is why trials use several readers and a rule to combine them.
+- **It does not cover complications well.** Fistulas and strictures are only partly captured, and many trials exclude people with those forms of the disease.
+
+## What this example shows
+
+One endoscopy yields a large set of scores: 4 variables × 5 segments, segment subtotals and a total, from each reader, plus biopsies for histology. Almost none of it is in the standards: a category term for SES-CD V1 and a biopsy BC, but no item or score BCs, and no BC for colonoscopy. The final score is a derivation over readers, fixed in a reading charter. Our reading: the Activity here spans three parties (patient, site, central readers), and the rule over the readers belongs to it, not to any score.
+
+| Set of BCs | Instrument BC | Versions | Timing in the BC | Links across domains | Selection rules |
+| --- | --- | --- | --- | --- | --- |
+| 20 item scores, segment subtotals and total per reader, plus biopsy and histology; not found as BCs (only Biopsy Procedure C15189) | none; category term SES-CD V1 (C176060) only | SES-CD (Crohn's) vs Mayo endoscopic subscore (UC); colonoscopy vs flexible sigmoidoscopy in one SoA row | none | PR (biopsy), QRS-type scores, histology elsewhere | final score over readers ("2 + 1": two agree, else median); response and remission defined per protocol |
+
+## Check notes (15 Dec 2026)
+
+- CDISC facts: checked against cdisc-for-all (SDTM CT 2026-09-25, COSMoS package 2026-11-02). All match, including no SES-CD or Mayo endoscopic BCs in package 2026-11-02.
+- soa-tables-collections: J1P-MC-KFAH (NCT04677179) schedule (screening ≤14 days before randomisation, weeks 12, 26, 52, ETV), entry rule, video and central reading, pregnancy at ETV and medicine windows confirmed; quotes added. New: sigmoidoscopy recommended over colonoscopy.
+- Checked TRUE: FDA Crohn's draft April 2022 (co-primary endpoints, SES-CD ≥6 or ≥4 ileal, CDAI ≥220); SES-CD table PMC10726957 (item definitions, severity bands); 2 + 1 paradigm PMC4760065; reading paradigms PMC10821708 (site plus central or two central readers, effect on reliability and effect size, blinding to visit); PMC7815632 (more than one reader is current practice).
+- Corrected: "both discourage the CDAI alone" replaced by FDA's own words; "readers may know which video is from screening" removed (not in the sources).
+- Not rechecked: EMA 2018 guideline, the Nat Rev Gastroenterol Hepatol supplement, the ClinicalTrials.gov protocols and SAPs (0–56 range, narrowing cap 11, response "has not yet been validated", eligibility by central review, local + central + adjudicator), and the CDISC Crohn's Disease TAUG.
+
+## Sources
+
+- [FDA draft guidance: Crohn's Disease – Developing Drugs for Treatment (April 2022)](https://fda.gov/media/158001/download) and [RAPS summary](https://www.raps.org/resource/fda-offers-guidance-on-drug-development-for-ulcera.html) – co-primary endpoints
+- [Regulatory trial populations for CD and UC (Nat Rev Gastroenterol Hepatol 2024, supplementary table 1)](https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41575-024-00989-y/MediaObjects/41575_2024_989_MOESM1_ESM.pdf) – CDAI ≥220 and SES-CD ≥6 (≥4 isolated ileal)
+- [SES-CD table (PMC10726957)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10726957/table/t0002) – components, severity bands
+- Protocols on ClinicalTrials.gov: [NCT02891226 SAP](https://cdn.clinicaltrials.gov/large-docs/26/NCT02891226/SAP_001.pdf) (SES-CD algorithm), [NCT03627091](https://cdn.clinicaltrials.gov/large-docs/91/NCT03627091/Prot_000.pdf) (0–56 range, unscheduled endoscopy), [NCT03559517](https://cdn.clinicaltrials.gov/large-docs/17/NCT03559517/Prot_000.pdf) (narrowing cap 11, central reading), [NCT03926130](https://cdn.clinicaltrials.gov/large-docs/30/NCT03926130/Prot_001.pdf) (50% response as co-primary), [NCT05470985](https://cdn.clinicaltrials.gov/large-docs/85/NCT05470985/Prot_SAP_000.pdf) (remission definition), [NCT03464097](https://cdn.clinicaltrials.gov/large-docs/97/NCT03464097/Prot_SAP_000.pdf) (response not validated), [NCT02240121](https://cdn.clinicaltrials.gov/large-docs/21/NCT02240121/Prot_001.pdf) (blinded central reading), [NCT03733314](https://cdn.clinicaltrials.gov/large-docs/14/NCT03733314/Prot_000.pdf) (video, eligibility by central review), [NCT02394028](https://cdn.clinicaltrials.gov/large-docs/28/NCT02394028/Prot_000.pdf) (FDA and EMA on CDAI), [NCT02407236 SAP](https://cdn.clinicaltrials.gov/large-docs/36/NCT02407236/SAP_001.pdf) (local + central + adjudicator)
+- [Endoscopy and central reading in IBD trials (PMC7815632)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7815632) and [Alternative reading paradigms in UC (PMC10821708)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10821708/) – reader paradigms, effect on reliability
+- [The 2 + 1 paradigm for central reading (PMC4760065)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4760065) – consensus and still-image approaches
+- [cdisc-for-all](https://kerfors.github.io/cdisc-for-all/) – SES-CD V1 category term, Endoscopic Procedure BC
+- [CDISC Jira BCD-91](https://jira.cdisc.org/browse/BCD-91) – instrument membership
+- [soa-tables-collections](https://kerfors.github.io/soa-tables-collections/) – J1P-MC-KFAH (NCT04677179), ulcerative colitis: endoscopy schedule and activity details
