@@ -21,7 +21,7 @@ The reader looks at five segments: the **ileum**, the **right colon**, the **tra
 
 **An analogy:** a building survey done room by room. Each room gets marks on a few fixed points (cracks, damp, damage), and the survey adds up all the marks. A high total can come from one badly damaged room or from many rooms with small problems.
 
-In ulcerative colitis, a related disease that affects only the colon, trials use a simpler score: the **Mayo endoscopic subscore**, a single 0–3 grade for the worst-looking area. A **flexible sigmoidoscopy**, which looks only at the rectum and the lower colon, is often enough. In J1P-MC-KFAH (NCT04677179, in soa-tables-collections) "Flexible sigmoidoscopy is recommended, except for protocol-specified reasons when a colonoscopy should be performed."
+In ulcerative colitis, a related disease that affects only the colon, trials use a simpler score: the **Mayo endoscopic subscore**, a single 0–3 grade for the worst-looking area. J1P-MC-KFAH notes that "Adequate bowel preparation and an endoscopy with adequate visualization of the mucosa will enable calculation of the Mayo ES." A **flexible sigmoidoscopy**, which looks only at the rectum and the lower colon, is often enough. In J1P-MC-KFAH (NCT04677179, in soa-tables-collections) the SoA footnote on the colon biopsy row says "Flexible sigmoidoscopy is recommended, except for protocol-specified reasons when a colonoscopy should be performed."
 
 ## How to read the numbers
 
@@ -52,14 +52,15 @@ The definitions of response and remission are not fully settled. One protocol no
 
 J1P-MC-KFAH describes it as follows: "The ES is a physician-reported measure that reports the worst appearance of the mucosa on flexible sigmoidoscopy or colonoscopy, on a 4-point scale." It is one part of a composite: "Mayo Score = Stool Frequency + Rectal Bleeding + Endoscopic Subscore + Physician's Global Assessment". So in UC the endoscopy yields one item of a larger instrument; the other items come from a patient diary and the physician.
 
-Thresholds in J1P-MC-KFAH:
+Thresholds in J1P-MC-KFAH (inclusion criteria, PDF page 58; endpoint table in section 8.1, PDF page 82, printed page 81):
 
 | Use | As printed |
 | --- | --- |
 | Entry | "endoscopic subscore (ES) ≥2, with endoscopy performed within 14 days before baseline" |
 | Endoscopic remission | "Mayo ES = 0 or 1, excluding friability" |
-| Change from baseline | "A decrease in the Mayo ES of ≥1 point compared to baseline" |
-| Histologic remission | "Geboes score <2" (from biopsies taken at the same endoscopy) |
+| Endoscopic response | "A decrease in the Mayo ES of ≥1 point compared to baseline" |
+| Histologic remission | "Geboes score <2 or Geboes subscores = 0 for Grade 2a, 2b, 3, 4, and 5 (equivalent definitions)" (from biopsies taken at the same endoscopy) |
+| Histologic-endoscopic mucosal healing | "Geboes score <2 AND endoscopic remission" |
 
 ## The activity: what is done, and when
 
@@ -70,7 +71,7 @@ Endoscopy is a heavy procedure, so it is scheduled only a few times:
 - **End of maintenance:** for example week 52, or at early discontinuation.
 - **Unscheduled:** some protocols allow an extra endoscopy to confirm treatment failure.
 
-One protocol in soa-tables-collections has endoscopy in its Schedule of Activities: an ulcerative colitis trial, J1P-MC-KFAH (NCT04677179). It schedules an endoscopy at screening (within 14 days before randomisation), weeks 12, 26 and 52, and early termination. It is the same kind of activity, scored with the Mayo endoscopic subscore instead of the SES-CD, and often a different procedure: a footnote says "Flexible sigmoidoscopy is recommended, except for protocol-specified reasons when a colonoscopy should be performed." So one SoA row "Endoscopy" can stand for two procedures.
+One protocol in soa-tables-collections has endoscopy in its Schedule of Activities: an ulcerative colitis trial, J1P-MC-KFAH (NCT04677179). It schedules an endoscopy at screening (within 14 days before randomisation), weeks 12, 26 and 52, and early termination. It is the same kind of activity, scored with the Mayo endoscopic subscore instead of the SES-CD, and often a different procedure: the footnote on its colon biopsy row says "Flexible sigmoidoscopy is recommended, except for protocol-specified reasons when a colonoscopy should be performed." So the one SoA row "Endoscopy" can stand for two procedures.
 
 ## The procedure: what it asks of patient, site and readers
 
@@ -165,7 +166,7 @@ In practice:
 
 - **Endoscopic response:** a drop in SES-CD of 50% or more from baseline, at the end of induction (for example week 12) and of maintenance (for example week 52).
 - **Endoscopic remission:** a low SES-CD, defined per protocol.
-- **Histology:** biopsies taken at the same endoscopy are scored by a blinded central pathologist, for histological endpoints. In J1P-MC-KFAH, histologic-endoscopic remission combines a histology score with endoscopic remission.
+- **Histology:** biopsies taken at the same endoscopy are scored by a blinded central pathologist, for histological endpoints. In J1P-MC-KFAH, "Histologic-endoscopic mucosal healing" is "Geboes score <2 AND endoscopic remission".
 
 The endpoint depends on two derivations: first the final score from several readers, then the change from baseline. Both rules must be fixed in advance.
 
@@ -202,11 +203,12 @@ One lower GI endoscopy is the same Activity in Crohn's disease and ulcerative co
 | Across domains | PR (biopsy), scores, histology |
 | **The two paths** | |
 | Path 1 – decisions | eligibility (SES-CD ≥6, or ≥4 ileal; Mayo ES ≥2); which reader's score counts; treatment failure |
-| Path 2 – evidence | Crohn's: endoscopic response (≥50% decrease) and remission, co-primary with clinical remission; UC: Mayo ES 0 or 1, histologic-endoscopic remission |
+| Path 2 – evidence | Crohn's: endoscopic response (≥50% decrease) and remission, co-primary with clinical remission; UC: endoscopic remission (Mayo ES 0 or 1, excluding friability), endoscopic response (decrease ≥1), histologic-endoscopic mucosal healing |
 
 ## Check notes (15 Dec 2026)
 
 - CDISC facts: checked against cdisc-for-all (SDTM CT 2026-09-25, COSMoS package 2026-11-02). All match, including no SES-CD or Mayo endoscopic BCs in package 2026-11-02. Added with the reframe: no CT term for the Mayo endoscopic subscore, sigmoidoscopy or Geboes; RUTGEERTS SCORE (C191039), GHAS SCORE (C178033), RHI SCORE (C178034) found.
+- Reframe facts double-checked 15 Dec 2026: CT terms and codelists (SES-CD V1 and RUTGEERTS SCORE in Category of Clinical Classification C118971; GHAS SCORE and RHI SCORE in Microscopic Findings Test Details C125922); NCIt definition of RUTGEERTS SCORE ("postoperative disease recurrence in patients that have undergone ileocecal resection"); no Mayo, sigmoidoscopy or Geboes term (Geboes appears only as an author name in citations). J1P-MC-KFAH quotes checked against the page image of section 8.1; "Endoscopic response" and "mucosal healing" labels corrected; the sigmoidoscopy footnote is on the colon biopsy row.
 - soa-tables-collections: J1P-MC-KFAH (NCT04677179) schedule (screening ≤14 days before randomisation, weeks 12, 26, 52, ETV), entry rule, video and central reading, pregnancy at ETV and medicine windows confirmed; quotes added. New: sigmoidoscopy recommended over colonoscopy.
 - Checked TRUE: FDA Crohn's draft April 2022 (co-primary endpoints, SES-CD ≥6 or ≥4 ileal, CDAI ≥220); SES-CD table PMC10726957 (item definitions, severity bands); 2 + 1 paradigm PMC4760065; reading paradigms PMC10821708 (site plus central or two central readers, effect on reliability and effect size, blinding to visit); PMC7815632 (more than one reader is current practice).
 - Corrected: "both discourage the CDAI alone" replaced by FDA's own words; "readers may know which video is from screening" removed (not in the sources).
