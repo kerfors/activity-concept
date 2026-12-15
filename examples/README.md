@@ -5,7 +5,7 @@ Status: `draft` (working draft elsewhere), `review` (in this repo, for review), 
 | Example | Kind | Status | Notes |
 |---|---|---|---|
 | [HbA1c](hba1c.md) | very common | review | checked 15 Dec 2026 |
-| FEV1 | very common | draft | working draft exists |
+| [FEV1](fev1.md) | very common | review | checked 15 Dec 2026; ClinicalTrials.gov and GOLD not rechecked |
 | OGTT | basic-looking, complex | draft | working draft exists |
 | Endoscopy | basic-looking, complex | draft | working draft exists |
 | [6-minute walk test (6MWT)](6mwt.md) | basic-looking, complex | review | stand-alone document; facts checked against sources 15 Dec |
