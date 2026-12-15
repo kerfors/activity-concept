@@ -224,9 +224,21 @@ The 6MWT is not one fixed thing. A protocol has to choose, and the data has to k
 
 The 6MWT looks like one SoA cell and one number. Examined, it is one walk, often done twice with a selection rule, that yields a set of BCs across three domains, and the standards hold no link from those BCs to the walk or to each other. Our reading: what holds the set together is the Activity, not any BC.
 
-| Set of BCs | Instrument BC | Versions | Timing in the BC | Links across domains | Selection rules |
-| --- | --- | --- | --- | --- | --- |
-| Six distance BCs (C115800–C115805) plus instrument BC C115789; SpO2, heart rate and Borg outside the instrument; nothing ties them | C115789, no Dataset Specialization; distance BCs sit under C115409, with no link to the instrument (BCD-91) | SIX MINUTE WALK (C115789, 2008 MS version) has test codes; SIX MINUTE WALK 2002 (C225098, ATS) has none | Minute coded in the test code and BC (SIXMW101–106) | FT (distances), VS (OXYSAT, HR), QS (Borg categories) | Two walks, larger distance used (EMPERIAL); two walks within 15% (STELLAR); not found in CDISC |
+| Finding | 6MWT |
+| --- | --- |
+| **The Activity** | |
+| In the SoA (45 protocols in soa-tables-collections) | not found; examples from ClinicalTrials.gov |
+| Procedures and what they ask | often two walks with rest; 30 m course, standard phrases, SpO2 monitoring, oxygen kept the same; trained staff |
+| Procedure in the standards | FTCAT values only; no procedure term found; instrument BC C115789 without Dataset Specialization |
+| Missing in the standards | course length, script, practice walk and selection rule, oxygen, SpO2, stop criteria |
+| **What is captured** | |
+| Set of BCs | six distance BCs (C115800–C115805) plus instrument BC; SpO2, heart rate, Borg outside the instrument; nothing ties them |
+| Instrument and versions | C115789 (2008 MS version) has test codes; ATS 2002 (C225098) has none; distance BCs not linked to the instrument (BCD-91) |
+| How it was done: timing and selection | minute coded in the BC (SIXMW101–106); two walks, larger kept or within 15% |
+| Across domains | FT, VS, QS |
+| **The two paths** | |
+| Path 1 – decisions | eligibility range and stable repeat; worsening (fall of at least 15%, confirmed by two walks); safety stop; cannot walk |
+| Path 2 – evidence | change in 6MWD (PAH, heart failure, DMD); member of composite responder rules |
 
 ## Sources
 

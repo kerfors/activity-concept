@@ -174,9 +174,21 @@ Because HbA1c is slow, stable and easy to push down, a trial built on it needs a
 
 HbA1c is the simple case: one blood draw, one result, one BC. Even so, the Activity carries more than the BC: the central laboratory, the wait for the result before randomisation, and the rules that use the value (eligibility, stratification, rescue). And the right BC is not the one the name matches. Our reading: the Activity is where the rule and the timing live; the BC only defines the value.
 
-| Set of BCs | Instrument BC | Versions | Timing in the BC | Links across domains | Selection rules |
-| --- | --- | --- | --- | --- | --- |
-| One BC: HBA1CHGB (C111207) for % or mmol/mol; HBA1C (C64849) is the g/dL one that the name matches | not applicable | not applicable | none | LB only; the decisions it drives (entry, stratum, rescue medication) are recorded elsewhere, without the rule | none; the rules use the value (threshold for entry, stratum, rescue) |
+| Finding | HbA1c |
+| --- | --- |
+| **The Activity** | |
+| In the SoA (45 protocols in soa-tables-collections) | 21 protocols ("HbA1c", "Hemoglobin A1c") |
+| Procedures and what they ask | one blood draw; shipping to central lab; result back before randomisation |
+| Procedure in the standards | PHLEBOTOMY (C28221); no BC for the draw |
+| Missing in the standards | sample handling, shipping, wait before randomisation |
+| **What is captured** | |
+| Set of BCs | one BC: HBA1CHGB (C111207) for % or mmol/mol; HBA1C (C64849) is the g/dL one the name matches |
+| Instrument and versions | not applicable |
+| How it was done: timing and selection | none |
+| Across domains | LB only |
+| **The two paths** | |
+| Path 1 – decisions | eligibility; stratum; rescue |
+| Path 2 – evidence | change in HbA1c at 6 months (FDA); secondary in obesity trials |
 
 ## Check notes (15 Dec 2026)
 

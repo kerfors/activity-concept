@@ -172,9 +172,21 @@ The endpoint depends on two derivations: first the final score from several read
 
 One endoscopy yields a large set of scores: 4 variables × 5 segments, segment subtotals and a total, from each reader, plus biopsies for histology. Almost none of it is in the standards: a category term for SES-CD V1 and a biopsy BC, but no item or score BCs, and no BC for colonoscopy. The final score is a derivation over readers, fixed in a reading charter. Our reading: the Activity here spans three parties (patient, site, central readers), and the rule over the readers belongs to it, not to any score.
 
-| Set of BCs | Instrument BC | Versions | Timing in the BC | Links across domains | Selection rules |
-| --- | --- | --- | --- | --- | --- |
-| 20 item scores, segment subtotals and total per reader, plus biopsy and histology; not found as BCs (only Biopsy Procedure C15189) | none; category term SES-CD V1 (C176060) only | SES-CD (Crohn's) vs Mayo endoscopic subscore (UC); colonoscopy vs flexible sigmoidoscopy in one SoA row | none | PR (biopsy), QRS-type scores, histology elsewhere | final score over readers ("2 + 1": two agree, else median); response and remission defined per protocol |
+| Finding | Endoscopy (Crohn's) |
+| --- | --- |
+| **The Activity** | |
+| In the SoA (45 protocols in soa-tables-collections) | 1 protocol (J1P-MC-KFAH, ulcerative colitis); sigmoidoscopy recommended, colonoscopy for protocol reasons |
+| Procedures and what they ask | bowel preparation, sedation, ileocolonoscopy with video and biopsies; central readers off site |
+| Procedure in the standards | COLONOSCOPY (C16450) in CT, no BC; Endoscopic Procedure (C16546) only a grouping node; Biopsy Procedure (C15189) |
+| Missing in the standards | bowel preparation, sedation, video, readers and the rule over them, link to the scores |
+| **What is captured** | |
+| Set of BCs | item, subtotal and total scores per reader, plus histology; not found as BCs |
+| Instrument and versions | category term SES-CD V1 (C176060) only; Mayo endoscopic subscore for UC |
+| How it was done: timing and selection | final score over readers ("2 + 1": two agree, else median) |
+| Across domains | PR (biopsy), scores, histology |
+| **The two paths** | |
+| Path 1 – decisions | eligibility (SES-CD ≥6, or ≥4 ileal); which reader's score counts; treatment failure |
+| Path 2 – evidence | endoscopic response (≥50% decrease) and remission, co-primary with clinical remission |
 
 ## Check notes (15 Dec 2026)
 

@@ -50,6 +50,6 @@ The Activity as endpoint.
 
 ## What this example shows
 
-One short paragraph, then the row for [findings.md](../findings.md): set of BCs, instrument BC, versions, timing in the BC, links across domains, selection rules. Mark our reading as ours.
+One short paragraph, then the findings table, with the rows listed in [findings.md](../findings.md): In the SoA; Procedures and what they ask; Procedure in the standards; Missing in the standards; Set of BCs; Instrument and versions; How it was done: timing and selection; Across domains; Path 1 – decisions; Path 2 – evidence. Mark our reading as ours.
 
 ## Sources

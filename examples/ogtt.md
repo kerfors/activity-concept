@@ -162,9 +162,21 @@ In SURMOUNT-1, the change in fasting glucose and fasting insulin are secondary e
 
 The OGTT is one Activity that yields one set: a glucose drink and glucose, insulin and C-peptide at five timepoints, after days of preparation. The standards define each piece – the drink in AG, each analyte in LB – but no OGTT as a whole, and nothing connects the drink (time zero) to the timed samples. A protocol rule can also change the schedule itself: in SURMOUNT-1 the OGTT is omitted after a diabetes diagnosis. Our reading: the Activity is what ties the drink, the samples and the timepoints together.
 
-| Set of BCs | Instrument BC | Versions | Timing in the BC | Links across domains | Selection rules |
-| --- | --- | --- | --- | --- | --- |
-| Glucose (C105585), insulin (C74788), C-peptide (C74736) at each timepoint, plus Agent Administration (C70962) for the drink; three different branches | none for the OGTT | meal tolerance vs glucose tolerance: LB challenge context only for meal tolerance | none; 0 and 120 min are timepoints, nothing marks 120 min as the diagnostic value | LB (samples) and AG (glucose drink), no defined link between them | fasting and 120-minute values for glucose classification (SURMOUNT-1); OGTT omitted after a protocol-defined diabetes diagnosis |
+| Finding | OGTT |
+| --- | --- |
+| **The Activity** | |
+| In the SoA (45 protocols in soa-tables-collections) | 1 protocol (SURMOUNT-1), one row with glucose, insulin, C-peptide at each timepoint |
+| Procedures and what they ask | 3 days of diet, overnight fast; 75 g glucose drink; cannula and five draws over 2 hours |
+| Procedure in the standards | no CT term; AG_GLUCOSETOLERANCE (C70962) for the drink; nothing links drink to draws |
+| Missing in the standards | preparation, link from drink (AG) to samples (LB), cannula, sampling plan |
+| **What is captured** | |
+| Set of BCs | glucose, insulin, C-peptide per timepoint, plus Agent Administration for the drink; three branches |
+| Instrument and versions | LB challenge context only for meal tolerance, not for OGTT |
+| How it was done: timing and selection | 0 to 120 min are timepoints; nothing marks 120 min as the diagnostic value |
+| Across domains | LB and AG, no defined link |
+| **The two paths** | |
+| Path 1 – decisions | eligibility; glucose status at baseline; diagnosis during the trial, then OGTT omitted |
+| Path 2 – evidence | change in glucose status; glucose and insulin response; type 1 diabetes prediagnostic measures |
 
 ## Check notes (15 Dec 2026)
 

@@ -175,9 +175,21 @@ For disease progression, FDA prefers repeated FEV1 over time, with slopes that d
 
 One spirometry session yields a set of BCs (FEV1, FVC, the ratio, % predicted, reversibility), before and after a bronchodilator. Each BC is defined; the session is not. Pre- or post-bronchodilator, trough or post-dose, and "the best blow" are not in any test code or BC, so they must travel as labels or derivations outside the BC. Our reading: these belong to the Activity – the session, its bronchodilator step and its selection rule – not to the BCs.
 
-| Set of BCs | Instrument BC | Versions | Timing in the BC | Links across domains | Selection rules |
-| --- | --- | --- | --- | --- | --- |
-| FEV1, FVC, FEV1/FVC, FEV1PP, FVCPP, FEV1REV (C38084, C111361, C111359, C112376, C112381, C112285); parent C38081 is a classification, not the session | none for the session; SPIROMETRY (C85397) only as a Method term | the reversibility criterion changed (2005: 12% and 200 mL; 2022: >10% of predicted) under one code FEV1REV, which has no unit | none: pre/post bronchodilator and trough/post-dose are not in the BC | RE only | highest FEV1 from acceptable, repeatable blows (two largest within 150 mL); trough as mean of two pre-dose values in protocols; not in CDISC |
+| Finding | FEV1 |
+| --- | --- |
+| **The Activity** | |
+| In the SoA (45 protocols in soa-tables-collections) | not found; examples from ClinicalTrials.gov |
+| Procedures and what they ask | washout; at least 3 acceptable blows (up to 8); bronchodilator and wait; repeat blows; central over-read |
+| Procedure in the standards | SPIROMETRY (C85397) only as Method; no BC for the session; Agent Administration (C70962) names "Bronchodilator" as example, no AG specialization |
+| Missing in the standards | washout, bronchodilator and wait, number of blows, quality criteria, which blow is kept |
+| **What is captured** | |
+| Set of BCs | FEV1, FVC, FEV1/FVC, FEV1PP, FVCPP, FEV1REV; parent C38081 is a classification, not the session |
+| Instrument and versions | reversibility criterion changed (2005 vs 2022) under one code FEV1REV, no unit |
+| How it was done: timing and selection | pre/post bronchodilator and trough/post-dose not in the BC; best FEV1 from acceptable blows; trough as mean of two |
+| Across domains | RE only |
+| **The two paths** | |
+| Path 1 – decisions | eligibility (FEV1/FVC, % predicted); reversibility; retest; rescue medication |
+| Path 2 – evidence | change in trough or post-dose FEV1; responders (≥100 mL, 80 mL) |
 
 ## Check notes (15 Dec 2026)
 

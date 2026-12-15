@@ -1,20 +1,29 @@
-# Findings across examples
+# Findings
 
-> Proposal: one row per example, filled in when its document is in review. To be decided.
+Each example has its own findings table, at the end of its document under "What this example shows". All tables use the same rows, in the order of the [template](examples/_template.md). How to bring them together across examples is decided later, when there are more examples.
 
-Columns:
+| Example | Findings |
+| --- | --- |
+| 6MWT | [examples/6mwt.md](examples/6mwt.md#what-this-example-shows) |
+| HbA1c | [examples/hba1c.md](examples/hba1c.md#what-this-example-shows) |
+| FEV1 | [examples/fev1.md](examples/fev1.md#what-this-example-shows) |
+| OGTT | [examples/ogtt.md](examples/ogtt.md#what-this-example-shows) |
+| Endoscopy (Crohn's) | [examples/endoscopy-crohns.md](examples/endoscopy-crohns.md#what-this-example-shows) |
 
-- **Set of BCs**: how many BCs the Activity yields, and whether anything in the standards ties them together.
-- **Instrument BC**: whether a BC stands for the whole instrument or test, and how question or score BCs link to it.
-- **Versions**: more than one version of the instrument or method, and how the standards tell them apart.
-- **Timing in the BC**: timing or repetition built into the BC itself (for example "Aggregate" vs "Single Beat").
-- **Links across domains**: the Activity yields data in more than one SDTM domain.
-- **Selection rules**: rules such as best of two, mean of three, triplicate average.
+## The rows
 
-| Example | Set of BCs | Instrument BC | Versions | Timing in the BC | Links across domains | Selection rules |
-|---|---|---|---|---|---|---|
-| [6MWT](examples/6mwt.md) | Six distance BCs (C115800–C115805) plus instrument BC C115789; SpO2, heart rate and Borg outside the instrument; nothing ties them | C115789, no Dataset Specialization; distance BCs under C115409, no link to the instrument (BCD-91) | 2008 MS version (C115789) has test codes; ATS 2002 (C225098) has none | Minute coded in the test code and BC (SIXMW101–106) | FT, VS (OXYSAT, HR), QS (Borg categories) | Two walks, larger used (EMPERIAL); within 15% (STELLAR); not found in CDISC |
-| [HbA1c](examples/hba1c.md) | One BC: HBA1CHGB (C111207) for % or mmol/mol; HBA1C (C64849) is the g/dL one the name matches | not applicable | not applicable | none | LB only; the decisions it drives are recorded elsewhere, without the rule | none; rules use the value (entry, stratum, rescue) |
-| [FEV1](examples/fev1.md) | FEV1, FVC, FEV1/FVC, FEV1PP, FVCPP, FEV1REV; parent C38081 is a classification, not the session | none for the session; SPIROMETRY (C85397) only as a Method term | reversibility criterion changed (2005 vs 2022) under one code FEV1REV, no unit | none: pre/post bronchodilator and trough/post-dose not in the BC | RE only | best FEV1 from acceptable, repeatable blows; trough as mean of two pre-dose values; not in CDISC |
-| [OGTT](examples/ogtt.md) | Glucose, insulin, C-peptide at each timepoint plus Agent Administration (C70962) for the drink; three branches | none for the OGTT | LB challenge context only for meal tolerance | none; nothing marks 120 min as the diagnostic value | LB and AG, no defined link | fasting and 120-min values for classification; OGTT omitted after diabetes diagnosis (SURMOUNT-1) |
-| [Endoscopy (Crohn's)](examples/endoscopy-crohns.md) | 20 item scores, subtotals and total per reader, plus biopsy and histology; not found as BCs (only Biopsy Procedure C15189) | none; category term SES-CD V1 (C176060) only | SES-CD vs Mayo endoscopic subscore; colonoscopy vs sigmoidoscopy in one SoA row | none | PR (biopsy), scores, histology | final score over readers ("2 + 1"); response and remission per protocol |
+**The Activity**
+- **In the SoA**: whether and how the Activity is printed in the 45 protocols of soa-tables-collections.
+- **Procedures and what they ask**: the procedures inside the Activity, and what each asks of patient, site and central services.
+- **Procedure in the standards**: what SDTM CT and COSMoS hold for them.
+- **Missing in the standards**: what the Activity needs that is not found there.
+
+**What is captured**
+- **Set of BCs**: the BCs the Activity yields, and whether anything in the standards ties them together.
+- **Instrument and versions**: a BC for the whole instrument or test, how question or score BCs link to it, and versions.
+- **How it was done: timing and selection**: timing or repetition built into the BC, and rules such as best of two, mean of three, or a rule over readers.
+- **Across domains**: the SDTM domains the Activity's data land in.
+
+**The two paths**
+- **Path 1 – decisions**: rules that use the result to decide something about a participant.
+- **Path 2 – evidence**: the endpoints the result serves.
