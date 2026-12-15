@@ -132,7 +132,7 @@ One walk yields a set. CDISC covers part of it; the rest sits in other domains o
 | Total distance (6MWD) | BC C115805 | FT, SIXMW106 |
 | SpO2 before, during (lowest), after | BC Oxygen Saturation Measurement (C60832) | VS, OXYSAT; nothing says it belongs to this walk |
 | Heart rate before and after | BC Heart Rate (C49677) | VS, HR; same |
-| Borg dyspnoea and fatigue, before and after | BORG CR10 (C113872) and BORG RPE SCALE (C122957) exist as questionnaire categories; no test codes or BCs found | QS |
+| Borg dyspnoea and fatigue, before and after | BORG CR10 (C113872) and BORG RPE SCALE (C122957) exist as CDISC questionnaire categories. NCIt links two CR10 questions to them (Dyspnea Right Now C122943, Leg Fatigue Right Now C122942) and score scales, but from NCI and caDSR, not CDISC: no SDTM test codes or BCs found | QS |
 | Oxygen device and flow | not found | – |
 | Number of stops, time stopped, reason for stopping early | not found | – |
 | Second walk and which one is kept | not found | – |
