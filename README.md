@@ -8,7 +8,20 @@ A Schedule of Activities (SoA) row names an Activity: "Vital signs", "12-lead EC
 
 The Activity Concept is that unit: what is done with the patient, at the site and by central services, together with the set of BCs it yields. It needs its own identity and definition, so it can be designed, reused and exchanged as one unit.
 
+### Two paths from one Activity
+
+A result from an Activity is used in two ways, and each example follows both:
+
+- **Path 1 – decisions:** the result feeds a rule that decides something about a participant: who may enter, which stratum, when to rescue, when someone has worsened, when to stop. The decision is recorded; the rule and the values behind it often are not.
+- **Path 2 – evidence:** the result becomes an endpoint, the evidence the trial is run for.
+
+Both paths start from the same Activity, and both depend on how it was done: the timing, the repeats, the selection rule (best of two, mean of three), the readers. These belong to the Activity, not to the BCs it yields.
+
 This repository does not propose a model. It collects the context and the reasoning for the need, one example at a time.
+
+### How each example is written
+
+Each example follows the same [template](examples/_template.md): what the Activity is and when it is done, what it asks of patient, site and central services, what is captured in CDISC standards and the set of BCs, then Path 1 and Path 2, and at the end what the example shows, as one row in [findings.md](findings.md), and check notes on the sources.
 
 ## The examples
 
