@@ -8,16 +8,16 @@ A mixed meal tolerance test (MMTT) shows how much insulin the body still makes i
 
 ## What an MMTT is
 
-The protocols read for this example all use the same meal, a nutrition drink (Boost), 6 mL per kg body weight up to 360 mL. The test has these steps:
+The three trial protocols read for this example use the same dose rule for the meal: a Boost nutrition drink, 6 mL per kg body weight up to 360 mL (Boost Hi-Protein in the two ViaCyte protocols). The test has these steps:
 
-1. **Preparation:** an overnight fast. In type 1 diabetes, short-acting insulin is held before the test; basal insulin continues.
+1. **Preparation:** a fast (overnight, or at least 8 hours). In type 1 diabetes, short-acting insulin is held before the test; basal insulin continues.
 2. **Access:** a venous cannula, placed before the first sample.
 3. **Baseline:** a blood sample just before the meal.
 4. **The challenge:** the person drinks the meal. The start of the meal is time zero.
 5. **Timed samples:** blood at set times after the meal, for two or four hours.
 6. **Derivation:** the area under the C-peptide curve (AUC), and sometimes other values.
 
-The analytes are glucose and C-peptide. The CDISC Diabetes user guide says: "Measurement of glucose is standard and measurement of insulin and C-peptide are optional and would be defined in the protocol." None of the four sources read for this example measures insulin in the MMTT. Our reading: insulin says little when the person also gets insulin as treatment.
+The analytes are glucose and C-peptide. The CDISC Diabetes user guide says: "Measurement of glucose is standard and measurement of insulin and C-peptide are optional and would be defined in the protocol." None of the three trial protocols read for this example measures insulin in the MMTT. Our reading: insulin says little when the person also gets insulin as treatment.
 
 ### Related tests
 
@@ -26,13 +26,14 @@ The analytes are glucose and C-peptide. The CDISC Diabetes user guide says: "Mea
 
 ### No standard test
 
-Paglialunga et al. say that "there is no operational standard regarding sampling interval, assay duration, or test meal composition." Their own test is in healthy men, with a different meal (Boost plus a PowerBar, after a 12-hour fast), and they point to the FNIH protocol as a move towards a standard. The sources read here confirm the variation:
+Paglialunga et al. say that "there is no operational standard regarding sampling interval, assay duration, or test meal composition." Their own test is in healthy and overweight men, with a different meal (one Boost drink and one PowerBar, after a 12-hour fast) and samples up to 240 minutes, performed as in the FNIH Biomarkers Consortium study (Shankar et al.), which they name as a move to standardise the method. The sources read here confirm the variation:
 
 | Source | Meal | Samples (min from meal start) | Analytes |
 | --- | --- | --- | --- |
 | CLOuD (NCT02871089) | Boost, 6 mL/kg, max 360 mL | −10, 0, 15, 30, 60, 90, 120 | C-peptide, glucose |
 | NCT03163511, 2-hour | Boost Hi-Protein, 6 mL/kg, max 360 mL, within 15 min | 0, 30, 60, 90, 120 | C-peptide, glucose |
 | NCT03163511, 4-hour | the same | the same, plus 180 and 240 | C-peptide, glucose |
+| NCT02239354, 2-hour | the same | a baseline about 5 minutes before the meal, then 30, 60, 90, 120 | C-peptide, glucose |
 | NCT02239354, 4-hour | the same | a baseline before the meal, then 30, 60, 90, 120, 180, 240 | C-peptide, glucose |
 | CDISC ADaM supplement, worked example | not stated | 0, 30, 60, 120, 180 | glucose |
 
@@ -46,9 +47,9 @@ The result is a curve, and studies reduce it to one number in different ways:
 | --- | --- | --- |
 | NCT03163511, NCT02239354 | C-peptide AUC0-4h, and AUC0-2h | ng·h/mL |
 | CLOuD | "2-hour AUC-mean", analysed as "ln(mean C-peptide + 1)" | log scale |
-| CDISC ADaM supplement | total and incremental glucose AUC, trapezoidal rule, time in hours | mmol·h/L |
+| CDISC ADaM supplement | total and incremental glucose AUC, trapezoidal rule, time in hours | no unit given (implied mmol/L × h) |
 
-AUC-mean is the AUC divided by the duration; the ADaM supplement's AUC is not divided. In both ViaCyte protocols, AUC0-2h is an endpoint at visits with the 4-hour test too; how it is taken from that test is not stated.
+AUC-mean is the AUC divided by the duration; the ADaM supplement's AUC is not divided. In NCT02239354, AUC0-2h is an endpoint at weeks 26, 52 and 104 too, where the 4-hour test is done; how it is taken from that test is not stated.
 
 ## The activity: what is done, and when
 
@@ -117,7 +118,7 @@ What to watch for:
 - **Two time zeros.** In the user guide example the meal itself is timed from the study drug (AGTPTREF "STUDY DRUG ADMINISTRATION"), and the samples are timed from the meal.
 - **The meal dose is text.** AG_MEALTOLERANCE has AGDOSTXT, used in the user guide for the portion eaten ("100% of meal consumed"). The glucose drink, AG_GLUCOSETOLERANCE, has AGDOSE and AGDOSU. The meal's content goes in a sponsor-defined trial summary parameter (SDMLDESC); the guide notes that CT "does not currently include a parameter for this information".
 - **The meal tolerance glucose units look wrong.** GLUCSERPLMT lists pmol/L, nmol/L, ng/dL and ug/L, the same list as CPEPTIDESERPLMT. See [ogtt.md](ogtt.md).
-- **Fasting is a yes/no flag.** LBFAST records whether the person was fasting; the length of the fast and the insulin hold are not captured. A meal not given is AGOCCUR N, with the reason, for example "Subject was not fasting", in the user guide example.
+- **Fasting is a yes/no flag.** LBFAST records whether the person was fasting; the length of the fast and the insulin hold are not captured. A meal not given is AGOCCUR N; in the user guide example the reason is a supplemental qualifier (SUPPAG AGREASOC "Subject was not fasting").
 - **The derivation does not use the time-zero context.** The ADaM supplement to the Diabetes user guide (2015) defines glucose AUC, incremental AUC and excursions, with time from the LBTPT labels. It does not use LBTPTREF, LBELTM, LBRFTDTC or AG. For C-peptide it only says the same "could" be derived.
 
 ### The set and its BCs
@@ -149,7 +150,7 @@ The MMTT C-peptide result decides several things in the ViaCyte protocols:
 The MMTT is the primary endpoint in all three studies:
 
 - NCT03163511, Cohort 2: "Change from baseline to Week 26 in C-peptide AUC0-4h following an MMTT", analysed by ANCOVA with baseline AUC0-4h as covariate. Secondary: AUC0-2h or AUC0-4h at later weeks, time to onset of a C-peptide response, and the percentage with stimulated C-peptide >0.2 ng/mL.
-- NCT02239354, Cohort 2: "Change from baseline in C-peptide AUC0-4h following an MMTT at Week 26." Secondary: AUC0-2h at weeks 8 to 104. For participants whose C-peptide stays immeasurable, "the AUC of the respective 2-hour MMTT will be set to 0."
+- NCT02239354, Cohort 2: "Change from baseline in C-peptide AUC0-4h following an MMTT at Week 26." Secondary: AUC0-4h at weeks 52 and 104, and AUC0-2h at weeks 8 to 104. For participants whose C-peptide stays immeasurable, "the AUC of the respective 2-hour MMTT will be set to 0."
 - CLOuD: "the between-group difference in mean stimulated C-peptide AUC of the 12-month MMTT."
 
 This matches the wider finding in [ogtt.md](ogtt.md): for type 1 diabetes trials that try to preserve insulin production, the usual primary endpoint is C-peptide AUC from an MMTT, not an OGTT.
