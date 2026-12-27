@@ -6,7 +6,7 @@ Status: review · 28 Dec 2026
 
 After a fast, the person drinks a standard liquid meal, and blood is taken over two to four hours. The measure that matters is C-peptide, released together with the body's own insulin. In type 1 diabetes trials that try to keep or restore insulin production, C-peptide AUC from the MMTT is the usual primary endpoint (**evidence**). The same result also drives **decisions**: who may enter, the dose for the next cohort, and which version of the test is done later.
 
-**Why this example:** COSMoS package 2026-11-02 is the first with Procedure Agents (AG) specializations, AG_MEALTOLERANCE and AG_GLUCOSETOLERANCE, and the first where any specialization carries time-point variables: only the three meal tolerance lab specializations, out of 1,641. Before that, a specialization varied a BC by specimen, method or unit. These vary it by the Activity it is done in. Our reading: CDISC has started to build the pieces of an Activity, without the Activity itself.
+**Why this example:** COSMoS package 2026-11-02 is the first with Procedure Agents (AG) specializations, AG_MEALTOLERANCE and AG_GLUCOSETOLERANCE, and the first where any specialization carries planned time-point variables (--TPT, --TPTNUM, --ELTM, --TPTREF, --RFTDTC): only the three meal tolerance lab specializations, out of 1,641 in that package. Our reading: earlier specializations vary a BC by specimen, method, category or unit; these vary it by the Activity it is done in. CDISC has started to build the pieces of an Activity, without the Activity itself.
 
 ## What an MMTT is
 
@@ -30,7 +30,7 @@ None of the 45 protocols in [soa-tables-collections](https://kerfors.github.io/s
 | --- | --- | --- | --- | --- |
 | NCT03163511 (ViaCyte VC02-101) | adults with type 1 diabetes and hypoglycaemia unawareness | weeks −4, 26, 52, 78, 104 | weeks 8, 12, 16, 20, 39, 65, 91 | fixed |
 | NCT02239354 (ViaCyte VC01-101) | adults with type 1 diabetes (Cohort 2) | weeks −3, 26, 52, 104 | weeks 8, 12, 16, 20, 39, 78 | 2-hour "only if the subject's stimulated C-peptide levels is measurable (>0.1 ng/mL) since implant" |
-| CLOuD (NCT02871089) | 10–16 years, newly diagnosed | – | baseline, 6, 12 and 24 months | fixed |
+| CLOuD (NCT02871089) | 10–16.9 years, newly diagnosed | – | baseline, 6, 12 and 24 months | fixed |
 
 ## The procedure: what it asks of patient and site
 
@@ -48,7 +48,7 @@ From the ViaCyte protocols: fast at least 8 hours (NCT03163511) or overnight (NC
 
 ## What is captured: MMTT in CDISC standards
 
-**The meal goes in AG, by its role.** SDTM CT defines AG as "agents administered to the subject as part of a procedure or assessment". The Diabetes user guide: "Meals given as part of a meal tolerance test are treated as procedure agents and reported in the AG domain." Food given to treat a hypoglycaemic event goes in CM, and ordinary meals in ML. The same food lands in three domains depending on its role in the Activity.
+**The meal goes in AG, by its role.** SDTM CT defines AG as "agents administered to the subject as part of a procedure or assessment". The Diabetes user guide: "Meals given as part of a meal tolerance test are treated as procedure agents and reported in the AG domain." Food and drink used to treat a hypoglycaemic event go in CM, and meals in the normal course of events, reported in relation to a hypoglycaemic event, in ML. The same food lands in three domains depending on its role.
 
 **The samples go in LB**, with three specializations: GLUCSERPLMT (C105585), INSULINSERPLMT (C74788), CPEPTIDESERPLMT (C74736). Each has six variables more than the ordinary serum or plasma specialization, all about the test and its timing: LBSCAT "MEAL TOLERANCE", LBTPT, LBTPTNUM, LBELTM, LBTPTREF "MEAL ADMINISTRATION" and LBRFTDTC. Five of the six have no linking phrase in COSMoS.
 
@@ -106,7 +106,7 @@ The MMTT is an Activity with seven steps, of which only the meal and the samples
 | Missing in the standards | preparation, start gate, sampling plan, variants and the rule that chooses them |
 | **What is captured** | |
 | Set of BCs | glucose, C-peptide (insulin optional) per sample, plus Agent Administration; studies pick two of three analytes |
-| Instrument and versions | no BC for the test; first COSMoS specializations defined by Activity context (package 2026-11-02); 2-hour and 4-hour variants; three names |
+| Instrument and versions | no BC for the test; first COSMoS specializations with planned time points (package 2026-11-02), our reading: defined by Activity context; 2-hour and 4-hour variants; three names |
 | How it was done: timing and selection | time zero only in the LB specializations, without linking phrase; AUC conventions differ by study |
 | Across domains | AG and LB; the same food is AG, CM or ML by its role |
 | **The two paths** | |
