@@ -8,6 +8,8 @@ A Schedule of Activities (SoA) row names an Activity: "Vital signs", "12-lead EC
 
 The Activity Concept is that unit: what is done with the patient, at the site and by central services, together with the set of BCs it yields. It needs its own identity and definition, so it can be designed, reused and exchanged as one unit.
 
+Not the same as the OpenStudyBuilder "Activity Concept", which is their name for a library of activities at the level of single observations (Biomedical Concepts). See [the comparison](related/openstudybuilder.md).
+
 ### Two paths from one Activity
 
 A result from an Activity is used in two ways, and each example follows both:
