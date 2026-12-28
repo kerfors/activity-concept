@@ -166,9 +166,10 @@ The OGTT is one Activity that yields one set: a glucose drink and glucose, insul
 | --- | --- |
 | **The Activity** | |
 | In the SoA (45 protocols in soa-tables-collections) | 1 protocol (SURMOUNT-1), one row with glucose, insulin, C-peptide at each timepoint |
-| Procedures and what they ask | 3 days of diet, overnight fast; 75 g glucose drink; cannula and five draws over 2 hours |
+| Steps, what they ask and what they yield | 3 days of diet, overnight fast; 75 g glucose drink; cannula and five draws over 2 hours; only the drink and the draws yield BCs, the preparation only the flag LBFAST |
 | Procedure in the standards | no CT term; AG_GLUCOSETOLERANCE (C70962) for the drink; nothing links drink to draws |
 | Missing in the standards | preparation, link from drink (AG) to samples (LB), cannula, sampling plan |
+| Fixed, and set by the study | common (ADA 2026): 75 g glucose after an overnight fast, 2-hour value; set by the study: analytes, sampling times; inner rule: 2-hour OGTT omitted after a diabetes diagnosis (SURMOUNT-1) |
 | **What is captured** | |
 | Set of BCs | glucose, insulin, C-peptide per timepoint, plus Agent Administration for the drink; three branches |
 | Instrument and versions | LB challenge context only for meal tolerance, not for OGTT |

@@ -193,9 +193,10 @@ One lower GI endoscopy is the same Activity in Crohn's disease and ulcerative co
 | --- | --- |
 | **The Activity** | |
 | In the SoA (45 protocols in soa-tables-collections) | 1 protocol (J1P-MC-KFAH, ulcerative colitis); sigmoidoscopy recommended, colonoscopy for protocol reasons |
-| Procedures and what they ask | bowel preparation, sedation, ileocolonoscopy (Crohn's) or flexible sigmoidoscopy (UC) with video and biopsies; central readers off site |
+| Steps, what they ask and what they yield | bowel preparation, sedation, ileocolonoscopy (Crohn's) or flexible sigmoidoscopy (UC) with video and biopsies; central readers off site; the scores come from the readers, not from the procedure |
 | Procedure in the standards | COLONOSCOPY (C16450) in CT, no BC; no sigmoidoscopy term found; Endoscopic Procedure (C16546) only a grouping node; Biopsy Procedure (C15189) |
 | Missing in the standards | bowel preparation, sedation, video, readers and the rule over them, link to the scores |
+| Fixed, and set by the study | common: bowel preparation, video, blinded central reading; set by the study (imaging charter): procedure (colonoscopy or sigmoidoscopy), readers and whether the site reader takes part; inner rule: final score over readers |
 | **What is captured** | |
 | Set of BCs | Crohn's: item, subtotal and total scores per reader; UC: one item of the Mayo Score; histology in both; not found as BCs |
 | Instrument and versions | instrument depends on the disease: SES-CD V1 (C176060, category term and 31 test codes, no BC); Mayo endoscopic subscore not found; histology GHAS SCORE (C178033) and RHI SCORE (C178034) as test details, Geboes not found |

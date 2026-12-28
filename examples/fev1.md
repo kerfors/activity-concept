@@ -179,9 +179,10 @@ One spirometry session yields a set of BCs (FEV1, FVC, the ratio, % predicted, r
 | --- | --- |
 | **The Activity** | |
 | In the SoA (45 protocols in soa-tables-collections) | not found; examples from ClinicalTrials.gov |
-| Procedures and what they ask | washout; at least 3 acceptable blows (up to 8); bronchodilator and wait; repeat blows; central over-read |
+| Steps, what they ask and what they yield | washout; at least 3 acceptable blows (up to 8); bronchodilator and wait; repeat blows; central over-read; only the blows yield BCs, washout and wait none |
 | Procedure in the standards | SPIROMETRY (C85397) only as Method; no BC for the session; Agent Administration (C70962) names "Bronchodilator" as example, no AG specialization |
 | Missing in the standards | washout, bronchodilator and wait, number of blows, quality criteria, which blow is kept |
+| Fixed, and set by the study | common: at least 3 acceptable blows, two largest FEV1 within 150 mL, highest FEV1 kept, spirometer to ATS/ERS 2019; set by the study: washout, bronchodilator dose and wait, trough and serial times (trough as mean of two); inner rule: repeat blows until acceptable, up to 8 |
 | **What is captured** | |
 | Set of BCs | FEV1, FVC, FEV1/FVC, FEV1PP, FVCPP, FEV1REV; parent C38081 is a classification, not the session |
 | Instrument and versions | reversibility criterion changed (2005 vs 2022) under one code FEV1REV, no unit |

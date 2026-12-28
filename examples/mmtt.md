@@ -101,9 +101,10 @@ The MMTT is an Activity with seven steps, of which only the meal and the samples
 | --- | --- |
 | **The Activity** | |
 | In the SoA (45 protocols in soa-tables-collections) | not found; examples from ClinicalTrials.gov (NCT03163511, NCT02239354) and CLOuD (NCT02871089) |
-| Procedures and what they ask | fast and insulin hold; glucose start gate; cannula; meal within 15 min; 2 or 4 hours of samples |
+| Steps, what they ask and what they yield | fast and insulin hold; glucose start gate; cannula; meal within 15 min; 2 or 4 hours of samples; only the meal and the samples yield BCs |
 | Procedure in the standards | no NCIt concept or CT term; AG_MEALTOLERANCE (C70962); RELREC link only in a user guide example |
 | Missing in the standards | preparation, start gate, sampling plan, variants and the rule that chooses them |
+| Fixed, and set by the study | common: a fast, a mixed liquid meal (Boost, 6 mL/kg, max 360 mL), samples before and after, C-peptide AUC; set by the study: fast length, insulin hold, glucose start range, sampling times, analytes, AUC convention; inner rule: 2-hour variant only once C-peptide is measurable (NCT02239354) |
 | **What is captured** | |
 | Set of BCs | glucose, C-peptide (insulin optional) per sample, plus Agent Administration; studies pick two of three analytes |
 | Instrument and versions | no BC for the test; first COSMoS specializations with planned time points (package 2026-11-02), our reading: defined by Activity context; 2-hour and 4-hour variants; three names |

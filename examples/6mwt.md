@@ -228,9 +228,10 @@ The 6MWT looks like one SoA cell and one number. Examined, it is one walk, often
 | --- | --- |
 | **The Activity** | |
 | In the SoA (45 protocols in soa-tables-collections) | not found; examples from ClinicalTrials.gov |
-| Procedures and what they ask | often two walks with rest; 30 m course, standard phrases, SpO2 monitoring, oxygen kept the same; trained staff |
+| Steps, what they ask and what they yield | often two walks with rest; 30 m course, standard phrases, SpO2 monitoring, oxygen kept the same; trained staff; the walk yields the distance BCs; rest and after yield SpO2, heart rate, Borg |
 | Procedure in the standards | FTCAT values only; no procedure term found; instrument BC C115789 without Dataset Specialization |
 | Missing in the standards | course length, script, practice walk and selection rule, oxygen, SpO2, stop criteria |
+| Fixed, and set by the study | common (ATS 2002, ERS/ATS 2014): course of 30 m or more, standard phrases, same oxygen, same time of day; set by the study: version (SIXMW1 or SIXMW2), which walk counts (best of two, mean of two, within 15% or 20%), timing to study drug; inner rule: second walk and selection rule |
 | **What is captured** | |
 | Set of BCs | six distance BCs (C115800–C115805) plus instrument BC; SpO2, heart rate, Borg outside the instrument; nothing ties them |
 | Instrument and versions | C115789 (2008 MS version) has test codes; ATS 2002 (C225098) has none; distance BCs not linked to the instrument (BCD-91) |

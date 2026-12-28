@@ -178,9 +178,10 @@ HbA1c is the simple case: one blood draw, one result, one BC. Even so, the Activ
 | --- | --- |
 | **The Activity** | |
 | In the SoA (45 protocols in soa-tables-collections) | 21 protocols ("HbA1c", "Hemoglobin A1c") |
-| Procedures and what they ask | one blood draw; shipping to central lab; result back before randomisation |
+| Steps, what they ask and what they yield | one blood draw; shipping to central lab; result back before randomisation; only the draw yields a BC |
 | Procedure in the standards | PHLEBOTOMY (C28221); no BC for the draw |
 | Missing in the standards | sample handling, shipping, wait before randomisation |
+| Fixed, and set by the study | common: one venous draw, no fasting; set by the study: central laboratory, visit spacing (about 12 weeks), entry range; inner rule: none found |
 | **What is captured** | |
 | Set of BCs | one BC: HBA1CHGB (C111207) for % or mmol/mol; HBA1C (C64849) is the g/dL one the name matches |
 | Instrument and versions | not applicable |

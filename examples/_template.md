@@ -1,24 +1,32 @@
-# <Example> – what it is and why clinical trials <measure / do> it
+# <Example> – what it is and why clinical trials <measure / do / use> it
 
 Status: review · <date>
 
-> Template v2 (proposal, 15 Dec 2026): the sections the HbA1c and 6MWT documents share, plus "What this example shows". Sections that do not apply can be left out.
+> Template v3 (28 Dec 2026), from the lessons of the MMTT example. Changes against v2: a steps table, variants and the rule that picks them, "What is fixed, and what each study sets", a "Why this example" line, user guides in the standards table, and two findings rows. Sections marked optional can be left out. Aim for about 2,000 words.
 
 ## In one minute
 
 What the Activity is, in plain words, and why trials do it: the decisions it drives and the evidence it gives.
 
+**Why this example:** one or two sentences, leading with the finding.
+
 ## What <example> is
 
-Background, enough to follow the rest. Related tests or variants as a sub-section.
+| Step | What is done | Yields |
+| --- | --- | --- |
+| 1. … | | BCs, a flag, or none |
+
+Leave the table out for a single-step Activity. Then short background, enough to follow the rest.
 
 ## How to read the number
 
-Units, ranges, what a change means. Leave out when there is no single number.
+Optional. Units, ranges, what a change means.
 
 ## The activity: what is done, and when
 
-How the Activity appears in SoA rows and at which visits. Protocol examples from soa-tables-collections, with protocol id and the row text as printed. Say "not found" where none of its protocols has the Activity.
+How the Activity appears in SoA rows and at which visits. Protocol examples from soa-tables-collections first, with protocol id and the row text as printed. Say "not found" where none of its protocols has the Activity, then use public protocols read in full.
+
+Variants and the rule that picks them: a study table when studies differ (study, variant, when, rule). An inner rule of the Activity goes here, not under Path 1.
 
 ## The procedure: what it asks of patient and site
 
@@ -26,15 +34,15 @@ What the Activity takes at the patient, the site and central services.
 
 ### Procedure in the standards
 
-Table: USDM Procedure, SDTM CT, COSMoS, Missing.
+Table: NCIt, SDTM CT, COSMoS, CDISC user guide, Missing.
 
 ## What is captured: <example> in CDISC standards
 
-SDTM CT terms, COSMoS BCs and Dataset Specializations, from cdisc-for-all or CDISC. Say "not found" where something is missing.
+SDTM CT terms, COSMoS BCs and Dataset Specializations, from cdisc-for-all or CDISC. Say "not found" where something is missing. "What to watch for" as bullets.
 
 ### The set and its BCs
 
-Table: member of the set, in CDISC, where.
+Member of the set, in CDISC, where, and which step it comes from.
 
 ## Path 1 – decisions
 
@@ -44,12 +52,22 @@ Eligibility, stratification, rescue, worsening, safety stop: where a result deci
 
 The Activity as endpoint.
 
+## What is fixed, and what each study sets
+
+Our reading. Table: step or aspect | common to the sources (guideline or common practice, with its version) | set by each study.
+
 ## Other design considerations
+
+Optional.
 
 ## What <example> does not tell you
 
+Optional.
+
 ## What this example shows
 
-One short paragraph, then the findings table, with the rows listed in [findings.md](../findings.md): In the SoA; Procedures and what they ask; Procedure in the standards; Missing in the standards; Set of BCs; Instrument and versions; How it was done: timing and selection; Across domains; Path 1 – decisions; Path 2 – evidence. Mark our reading as ours.
+One short paragraph, then the findings table, with the rows listed in [findings.md](../findings.md): In the SoA; Steps, what they ask and what they yield; Procedure in the standards; Missing in the standards; Fixed, and set by the study; Set of BCs; Instrument and versions; How it was done: timing and selection; Across domains; Path 1 – decisions; Path 2 – evidence. Mark our reading as ours.
+
+## Check notes (<date>)
 
 ## Sources
