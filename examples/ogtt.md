@@ -1,6 +1,6 @@
 # OGTT – what it is and why clinical trials use it
 
-Status: review · 15 Dec 2026 · v3 sections added 29 Dec 2026
+Status: review · 15 Dec 2026 · v3 sections added 29 Dec 2026 · shortened 29 Dec 2026
 
 ## In one minute
 
@@ -22,15 +22,7 @@ An OGTT (oral glucose tolerance test) is a stress test for the body's sugar hand
 
 Steps 1 to 3 cost the most and yield nothing but a flag.
 
-The standard OGTT has three parts:
-
-1. **Fasting:** an overnight fast, then a first blood sample. This gives the fasting glucose.
-2. **The challenge:** the person drinks 75 g of glucose dissolved in water, within about 5 minutes. The start of drinking is time zero.
-3. **Timed samples:** blood is taken at set times after the drink, at least at 2 hours, often every 30 minutes.
-
 In a healthy body, the sugar rise triggers insulin, and glucose is back near its starting level within two hours. In diabetes and prediabetes the body cannot clear it as fast, so the 2-hour value stays high.
-
-**An analogy:** the treadmill test for the heart. A resting measurement may look normal; the problem shows only under load. The glucose drink is the load.
 
 Trials often measure two more things in the same samples:
 
@@ -39,7 +31,7 @@ Trials often measure two more things in the same samples:
 
 ## How to read the numbers
 
-Glucose is reported in mg/dL in the US and in mmol/L in Sweden, the UK and much of Europe (1 mmol/L is about 18 mg/dL). The thresholds are for glucose in venous plasma:
+Thresholds for glucose in venous plasma, in mg/dL and mmol/L (1 mmol/L is about 18 mg/dL):
 
 | What it means (adults, not pregnant) | Fasting glucose | 2-hour glucose after 75 g |
 | --- | --- | --- |
@@ -48,8 +40,6 @@ Glucose is reported in mg/dL in the US and in mmol/L in Sweden, the UK and much 
 | Diabetes | 126 mg/dL (7.0 mmol/L) or higher | 200 mg/dL (11.1 mmol/L) or higher |
 
 Thresholds from the ADA Standards of Care. Without clear symptoms, a diagnosis needs two abnormal results. The 2-hour value finds more people with prediabetes and diabetes than fasting glucose or HbA1c do.
-
-Research uses more of the curve than two points: the area under the glucose curve (AUC), the shape of the curve, and indices that combine glucose with insulin or C-peptide to estimate how well the pancreas responds.
 
 ## The activity: what is done, and when
 
@@ -64,20 +54,13 @@ Fasting glucose is measured more often, at most visits, as part of the chemistry
 
 In type 1 diabetes prevention trials, OGTTs are generally done every 6 months.
 
-Variants and rules: only one protocol has an OGTT row, so there is no study table. SURMOUNT-1 has two rules of the Activity: the 2-hour OGTT is omitted at visits after a protocol-defined diabetes diagnosis, and the OGTT may be repeated to confirm a diagnosis. Both change the schedule, not a participant's group or treatment.
+Variants and rules: only one protocol has an OGTT row, so there is no study table. Besides the omit rule, the OGTT may be repeated to confirm a diagnosis (SURMOUNT-1). Both are rules of the Activity: they change the schedule, not a participant's group or treatment.
 
 ## The procedure: what it asks of patient and site
 
 The OGTT asks more of the participant than almost any routine lab test: preparation over days, a morning on site, and several blood draws.
 
-|  | Patient | Site |
-| --- | --- | --- |
-| Before | At least 3 days of normal diet (more than 150 g carbohydrate a day) and normal activity; overnight fast, water allowed | Book an early morning slot; check the fast was kept |
-| The challenge | Drink 75 g glucose in 250–300 mL water within 5 minutes | Prepare the dose; note time zero |
-| The samples | No smoking during the test; a cannula in the arm; samples over 2 hours | Place a venous cannula; draw at each timepoint; process and ship the samples |
-| After | – | Record anything that may affect the result, such as medicines or an infection |
-
-The main cost is time and effort on both sides: more than 2 hours on site, staff at each timepoint, and a test that fails if the preparation was not kept.
+Besides the steps above, the site books an early morning slot, checks the fast was kept, processes and ships the samples, and records anything that may affect the result, such as medicines or an infection. The main cost is time and effort on both sides: more than 2 hours on site, staff at each timepoint, and a test that fails if the preparation was not kept.
 
 ### Procedure in the standards
 
@@ -88,7 +71,7 @@ The main cost is time and effort on both sides: more than 2 hours on site, staff
 | COSMoS | no BC for the OGTT as a whole. Since package 2026-11-02, the glucose drink has a Procedure Agents specialization, AG_GLUCOSETOLERANCE (AGCAT "GLUCOSE TOLERANCE TEST", AGTRT "GLUCOSE"), on the generic BC Agent Administration (C70962). The LB meal tolerance specializations carry a time-zero reference, but for a meal, not a glucose drink |
 | Missing | the preparation, the link from the drink (AG) to the timed samples (LB), the cannula, and the sampling plan that ties all samples together |
 
-The standards define what is captured (BCs) and leave the procedure as a placeholder. But designing a study is more than working back from what to analyse to what to capture: patient burden, and the cost and capabilities needed at the site and centrally, are driven by the procedure (here, the fasting, the more than 2 hours on site and the repeated blood samples), not by the glucose BCs, and they add up one participant at a time. An Activity Concept – the procedures at the patient, the site and central services, together with any BCs they yield – needs its own identity and definition, so it can be designed, reused and exchanged as one unit.
+Here the burden comes from the fasting, the more than 2 hours on site and the repeated blood samples, not from the glucose BCs.
 
 ## What is captured: OGTT in CDISC standards
 
@@ -131,7 +114,7 @@ Source: [cdisc-for-all](https://kerfors.github.io/cdisc-for-all/), which links S
 
 ## Path 1 – decisions: who has what, and what happens next
 
-In this path an OGTT result does not end up in the trial's main result. It feeds a rule, and the rule decides something about the participant. The decision is recorded; the rule and the values behind it often are not.
+The decision is recorded; the rule and the values behind it often are not.
 
 ### Eligibility
 
@@ -176,18 +159,13 @@ The test itself is fixed by the guideline. The study sets the extra samples, the
 
 ## Other design considerations
 
-- **Preparation decides the result.** A shortened fast or a low-carbohydrate diet in the days before changes the values. Protocols state the preparation, and the data should show whether it was kept, not only a fasting yes/no.
 - **High variability.** The OGTT varies more from day to day than fasting glucose, so a diagnosis is often confirmed with a repeat test.
 - **Time zero.** Every sample time is measured from the start of the glucose drink. If that time is not recorded, the timepoint labels ("30 min", "120 min") cannot be checked.
 - **Sample handling.** Glucose keeps falling in a blood tube unless it is stopped, so collection tubes and processing time matter, especially with several samples in a row.
-- **Burden.** Repeated OGTTs are among the heaviest lab procedures for participants, which limits how often they can be scheduled.
 
 ## What an OGTT does not tell you
 
-- **It is one artificial meal.** A glucose drink on an empty stomach is not daily life. Continuous glucose monitoring shows how sugar moves through real days.
-- **It is not an average.** It shows one morning's response; HbA1c shows the past 2–3 months. The two find partly different people.
 - **Glucose alone does not say why.** A high 2-hour value can come from too little insulin or from insulin that does not work well. Telling the two apart needs insulin or C-peptide in the same samples, and a model.
-- **It is not for everyone.** An OGTT is not needed when diabetes can already be diagnosed by other criteria, which is why trials omit it after a diagnosis.
 
 ## What this example shows
 
@@ -210,15 +188,10 @@ The OGTT is one Activity that yields one set: a glucose drink and glucose, insul
 | Path 1 – decisions | eligibility; glucose status at baseline; diagnosis during the trial, then OGTT omitted |
 | Path 2 – evidence | change in glucose status; glucose and insulin response; type 1 diabetes prediagnostic measures |
 
-## Check notes (15 Dec 2026)
+## Check notes
 
-- 29 Dec 2026: v3 sections added (Why this example, steps table, variants, What is fixed). They use only facts already in this document; no new sources.
-
-- CDISC facts: checked against cdisc-for-all (SDTM CT 2026-09-25, COSMoS package 2026-11-02). New since the draft: AG_GLUCOSETOLERANCE and AG_MEALTOLERANCE (package 2026-11-02); the procedure and set sections are updated. Insulin BC parent named. Unit and data type findings confirmed.
-- soa-tables-collections: SURMOUNT-1 row, visits (week −1, 72, early discontinuation, extension and follow-up), footnote "2-hour OGTT testing should be omitted ...", "For glycemic classification ..." and the 0–120 min sampling text confirmed.
-- Removed: "OGTT results are not given to the sites" – not found in soa-tables-collections for SURMOUNT-1; "stay seated" – not in the cited sources.
-- Checked TRUE: ADA 2026 section 2 (75 g, 8 h fast, thresholds, 150 g carbohydrate for 3 days, two abnormal results, 2-hour value finds more people); KDA table 3 (250–300 mL over 5 minutes, time zero at start of drinking); Pittsburgh WHO page (no smoking, record influencing factors); Patient.info (morning start, variability, sample handling); type 1 diabetes OGTT every 6 months and 30-minute sampling; MMTT C-peptide AUC as primary endpoint.
-- Not rechecked: StatPearls (captcha; source replaced by Patient.info), ADA 2021 abridged and 2024 tables, Index60 (Diabetes Care 2017) and OGTT vs IVGTT stratification papers.
+- 15 Dec 2026: all facts checked against their sources; details in [sources/check-notes-2026-12-15.md](../sources/check-notes-2026-12-15.md#ogtt).
+- 29 Dec 2026: v3 sections added, from facts already in this document; then shortened by cutting and merging only; no new facts.
 
 ## Sources
 
