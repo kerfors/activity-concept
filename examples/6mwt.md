@@ -1,6 +1,6 @@
 # 6MWT – what it is and why clinical trials measure it
 
-Status: review · 15 Dec 2026 · v3 sections added 29 Dec 2026
+Status: review · 15 Dec 2026 · v3 sections added 29 Dec 2026 · shortened 29 Dec 2026
 
 ## In one minute
 
@@ -9,8 +9,6 @@ The six-minute walk test (6MWT) measures how far a person can walk at their own 
 The 6MWT is a harder case than a single lab test. One walk yields one distance, but CDISC models it as an instrument with six per-minute distances, and SDTM CT names two versions of which only one has test codes, and the test is surrounded by other measures (Borg ratings, SpO2, heart rate, oxygen flow, stops) that are not part of it in the standard. This is where "one BC observed six times" and "six BCs" meet.
 
 **Why this example:** a test that looks like one SoA cell and one number, but is often two walks with a selection rule that differs between protocols, under two guideline versions (ATS 2002 and ERS/ATS 2014), while the version most trials cite has no test codes in SDTM CT.
-
-The document follows four layers: the activity (what is done, and when), the procedure (what it asks of patient and site), what is captured in CDISC standards, and the study frame (the decisions and the evidence the result feeds).
 
 ## What the 6MWT is
 
@@ -30,35 +28,13 @@ The person walks back and forth between two cones on a flat, indoor 30 m course,
 
 - **6MWD** – the total distance walked in six minutes, in metres, counted as 60 m laps plus the last partial lap.
 
-Around it, the ATS 2002 guideline asks for more: Borg dyspnoea and fatigue before and after, heart rate and blood pressure, optionally pulse oximetry, the number and reason of stops, and the oxygen used. The ERS/ATS 2014 standard makes continuous SpO2 monitoring part of the test, because the lowest SpO2 often does not come at the end.
+Around it, ATS 2002 asks for Borg ratings, heart rate and blood pressure, optionally pulse oximetry, stops and the oxygen used; ERS/ATS 2014 makes continuous SpO2 monitoring part of the test, because the lowest SpO2 often does not come at the end.
 
-**An analogy:** not a sprint, but how far you get on an ordinary walk in a fixed time, when you set the pace yourself. That is why it reflects daily life better than a maximal treadmill test, and also why it depends on motivation and on how the test is run.
-
-### Related walk tests
-
-The 6MWT is one of a family. They answer different questions and are not interchangeable:
-
-| Test | How it works | Main result | Source |
-| --- | --- | --- | --- |
-| 6MWT | self-paced, 30 m course, 6 minutes | distance (m) | ATS 2002, ERS/ATS 2014 |
-| Incremental shuttle walk test (ISWT) | 10 m course, paced by beeps, speed rises every minute until the person cannot keep up | distance (m), in 10 m steps, max 1020 m | ERS/ATS 2014 |
-| Endurance shuttle walk test (ESWT) | 10 m course, constant speed set from the ISWT peak, after a warm-up | time (s), with the speed | ERS/ATS 2014 |
-| Treadmill walk | externally paced | distance, 13–20% lower than in a corridor | ERS/ATS 2014: externally paced treadmill testing not recommended |
-
-SDTM CT has other walk-related functional tests in the same Category of Functional Test codelist: Timed 25-Foot Walk (T25FW, C115794), 10-Meter Walk/Run (C141686), Rockport One Mile Walk Test V1.0 (C166279), Timed Up and Go (C115795) and the Short Physical Performance Battery (C170646). No ISWT or ESWT was found in SDTM CT.
+Related tests: SDTM CT has other walk-related functional tests in the same Category of Functional Test codelist: Timed 25-Foot Walk (T25FW, C115794), 10-Meter Walk/Run (C141686), Rockport One Mile Walk Test V1.0 (C166279), Timed Up and Go (C115795) and the Short Physical Performance Battery (C170646). The incremental and endurance shuttle walk tests (ISWT, ESWT, both in ERS/ATS 2014) were not found in SDTM CT.
 
 ## How to read the number
 
-A distance on its own says little, because age, height, weight and sex all affect how far a healthy person walks. So 6MWD is read in several forms:
-
-| Form | What it is | Unit |
-| --- | --- | --- |
-| Absolute | total distance walked in 6 minutes | m |
-| Change | difference from the participant's own baseline; ATS 2002 asks to report it as an absolute value ("walked 50 m farther") | m |
-| % change | change relative to baseline, used in some worsening rules | % |
-| % predicted | measured distance divided by the distance predicted for a healthy person of the same age, sex, height and weight | % |
-
-ATS 2002 said optimal reference equations from healthy population samples were "not yet available". As with spirometry, the equation changes % predicted for the same person, so a protocol must name it.
+6MWD is read as absolute distance, change from baseline (m or %), or % predicted. ATS 2002 said optimal reference equations from healthy population samples were "not yet available". The equation changes % predicted for the same person, so a protocol must name it.
 
 How big a change matters:
 
@@ -96,17 +72,7 @@ The number of walks and the selection rule are rules of the Activity: they decid
 
 ## The procedure: what it asks of patient and site
 
-The 6MWT looks simple, but the result depends on the course, the words the technician says, the oxygen and the patient's effort. ATS 2002 and ERS/ATS 2014 fix most of this:
-
-|  | Patient | Site |
-| --- | --- | --- |
-| Before | Usual medicines, walking aid, comfortable shoes; no vigorous exercise within 2 hours; rest seated at least 10 minutes | Check contraindications (unstable angina or MI in the last month; resting heart rate above 120, blood pressure above 180/100 are relative); measure heart rate and blood pressure; Borg dyspnoea and fatigue at rest |
-| Course | – | Flat indoor corridor, 30 m or more, marked every 3 m, cones at the turns; ERS/ATS 2014 reports about 50 m more on a 30 m course than on a 10 m course |
-| The walk | Walk as far as possible in 6 minutes at own pace; may slow, stop or lean, clock keeps running | Say only the standard phrases, once a minute ("You are doing well. You have 5 minutes to go" and so on); every 30 s while the patient is stopped; count laps |
-| Safety | – | Monitor SpO2 continuously (ERS/ATS 2014); stop for chest pain, intolerable dyspnoea, leg cramps, staggering, or SpO2 below 80% |
-| Oxygen | Same device and flow at every walk | Record device and flow; do not titrate oxygen during a distance test |
-| After | Rate Borg dyspnoea and fatigue again; say what stopped them walking further | Record laps plus partial lap, stops and stopped time, lowest SpO2, end heart rate |
-| Across visits | Same time of day | Same course, same phrases, where possible same staff |
+The 6MWT looks simple, but the result depends on the course, the words the technician says, the oxygen and the patient's effort. ATS 2002 and ERS/ATS 2014 fix most of this (see the steps table and "What is fixed"). Besides those: cones at the turns; ERS/ATS 2014 reports about 50 m more on a 30 m course than on a 10 m course; the standard phrases ("You are doing well. You have 5 minutes to go" and so on) every 30 s while the patient is stopped; the site records oxygen device and flow, stops and stopped time; across visits the same course, phrases and, where possible, staff.
 
 The instructions to the patient are part of the procedure. ATS 2002 warns against "walk as fast as possible" phrasing, and any other encouragement changes the distance. This is why protocols ask for qualified, experienced staff, where possible the same person at each visit (EMPERIAL).
 
@@ -119,7 +85,7 @@ The instructions to the patient are part of the procedure. ATS 2002 warns agains
 | COSMoS | an instrument BC for C115789 with Category, Test Occurrence, Not-Done Reason, Collection Date Time and Assistive Device; no SDTM Dataset Specialization for it, but a draft CDASH CRF specialization (SIXMW10, COSMoS draft of 31 Jul 2026) asks "Was the Six Minute Walk Test performed?", the date and the assistive device |
 | Missing | the course length, the encouragement script, the practice walk and selection rule, oxygen device and flow, SpO2 monitoring and stop criteria |
 
-The instrument BC is the closest CDISC comes to the walk itself: it says the walk was or was not done, when, why not, and with which walking aid. It does not say how it was run. As for other assessments, the burden on patient and site comes from the procedure (two walks, rest, course, trained staff, oxygen), not from the BCs. The Activity Concept – the procedures at the patient, the site and any central service, together with the set of BCs they yield – is the unit that would carry this.
+The instrument BC is the closest CDISC comes to the walk itself: it says the walk was or was not done, when, why not, and with which walking aid. It does not say how it was run. The burden on patient and site comes from the procedure (two walks, rest, course, trained staff, oxygen), not from the BCs.
 
 ## What is captured: the 6MWT in CDISC standards
 
@@ -177,17 +143,17 @@ Source: [cdisc-for-all](https://kerfors.github.io/cdisc-for-all/), which links S
 
 ## Path 1 – decisions: who enters, and when someone has worsened
 
-In this path a 6MWD does not end up in the trial's main result. It feeds a rule, and the rule decides something about the participant. The decision is recorded; the rule, and which of two walks it used, often are not.
+The decision is recorded; the rule, and which of two walks it used, often are not.
 
 ### Eligibility
 
 Each disease sets its own window, and each protocol its own repeat rule:
 
-| Trial | Window | Repeat rule |
-| --- | --- | --- |
-| STELLAR, PAH (NCT04576988) | 150–500 m | two walks 4 h to 1 week apart, within 15% of each other (from the highest) |
-| EMPERIAL-Preserved, heart failure (NCT03448406) | at most 350 m at screening and baseline; under 100 m at baseline is a screen failure | one walk at screening; two walks at least 1 h apart at baseline and at week 12, largest kept |
-| ACT DMD, Duchenne (ataluren) | at least 150 m and at most 80% of predicted for age and height | two valid walks on separate days, second within 20% of the first; mean of the two as baseline |
+| Trial | Window (repeat rules: see the variants table) |
+| --- | --- |
+| STELLAR, PAH (NCT04576988) | 150–500 m; the 15% is counted from the highest walk |
+| EMPERIAL-Preserved, heart failure (NCT03448406) | at most 350 m at screening and baseline; under 100 m at baseline is a screen failure |
+| ACT DMD, Duchenne (ataluren) | at least 150 m and at most 80% of predicted for age and height |
 
 Our reading: the upper limit keeps out people with little room to improve; the lower limit keeps out people too ill to walk safely. The repeat rule exists because of the learning effect and day-to-day variation.
 
@@ -241,25 +207,15 @@ Most of how the walk is done is fixed by the two guidelines. What differs is the
 
 ## Other design considerations and variants
 
-The 6MWT is not one fixed thing. A protocol has to choose, and the data has to keep, each of these:
+Beyond the table above, a protocol also has to choose, and the data has to keep:
 
-- **Which version.** SDTM CT has two: the 2008 multiple sclerosis version with per-minute distances (SIXMW1) and the ATS 2002 version (SIXMW2). In ACT DMD the distance is also read against predicted values for age and height.
-- **Which walk counts.** Best of two (EMPERIAL, ATS 2002 practice walk), mean of two (ACT DMD), or two that must agree within a margin (STELLAR 15%, ACT DMD 20%). The same two walks give different baselines under different rules.
 - **Per-minute or total.** The per-minute distances show pacing and fatigue during the walk; most endpoints use only the total. A 2-minute walk can be read from the same walk: the NIEHS instruction sheet covers both tests and records laps at 2 and 6 minutes.
-- **Oxygen.** Same device and flow at every walk, not titrated during a distance test. A participant who starts oxygen during the trial changes the conditions of the measurement.
 - **Walking aids.** Allowed, and recorded: the CDISC BCs carry Assistive Device. A change of aid between visits can change the distance.
-- **Course.** At least 30 m; a shorter course or a treadmill lowers the distance. Multicentre trials need the same course length at every site.
-- **Staff and script.** Standard phrases only, every minute; trained staff, ideally the same person at each visit (EMPERIAL).
-- **Safety monitoring.** Continuous SpO2 adds the lowest SpO2 as a result and a stop rule (below 80%).
-- **Related tests.** ERS/ATS 2014 covers the incremental and endurance shuttle walk tests in the same standard; they are externally paced and give other results (distance to the limit, endurance time). Neither is in SDTM CT.
 
 ## What the 6MWT does not tell you
 
 - **It depends on effort and words.** Motivation, the encouragement script and the learning effect (about 26 m on the second walk in COPD) all move the distance without any change in the disease.
-- **It is not maximal exercise.** It is self-paced. It does not give peak oxygen uptake, and it cannot say whether heart, lungs or muscles limited the walk.
 - **It does not say why the person stopped.** That comes from the stop reason, the Borg ratings and the SpO2, which in CDISC sit apart from the distance.
-- **It does not travel across conditions.** Distances from a 10 m course, a treadmill or a different oxygen setting are not comparable with a standard 30 m walk.
-- **It does not separate the disease from the body.** Age, height, weight, sex, leg pain and walking aids all change the distance, which is why % predicted exists, and why the reference equation must be named.
 
 ## What this example shows
 
@@ -285,6 +241,7 @@ The 6MWT looks like one SoA cell and one number. Examined, it is one walk, often
 ## Check notes (29 Dec 2026)
 
 - v3 sections added (Why this example, steps table, variants, What is fixed). They use only facts already in this document; no new sources.
+- Shortened by cutting and merging only; no new facts.
 
 ## Sources
 
