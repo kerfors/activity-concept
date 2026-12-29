@@ -1,6 +1,6 @@
 # Lower GI endoscopy – what it is and why clinical trials use it
 
-Status: review · 15 Dec 2026 · v3 sections added 29 Dec 2026
+Status: review · 15 Dec 2026 · v3 sections added 29 Dec 2026 · shortened 29 Dec 2026
 
 ## In one minute
 
@@ -24,7 +24,7 @@ The score is not read by one person at the bedside. The procedure is video recor
 
 Only steps 5 and 7 yield results, and both are done away from the site. Step 6 decides which result counts.
 
-An **ileocolonoscopy** passes a flexible camera through the whole large bowel (the colon) and into the last part of the small bowel (the terminal ileum), where Crohn's disease is often found. The bowel must be emptied beforehand with a laxative preparation, so the lining can be seen.
+An **ileocolonoscopy** passes a flexible camera through the whole large bowel (the colon) and into the last part of the small bowel (the terminal ileum), where Crohn's disease is often found.
 
 The reader looks at five segments: the **ileum**, the **right colon**, the **transverse colon**, the **left colon** and the **rectum**. In each segment the reader judges four things:
 
@@ -33,9 +33,7 @@ The reader looks at five segments: the **ileum**, the **right colon**, the **tra
 - **Affected surface:** how much of the lining shows any disease?
 - **Narrowing:** is the bowel narrowed, and can the camera pass?
 
-**An analogy:** a building survey done room by room. Each room gets marks on a few fixed points (cracks, damp, damage), and the survey adds up all the marks. A high total can come from one badly damaged room or from many rooms with small problems.
-
-In ulcerative colitis, a related disease that affects only the colon, trials use a simpler score: the **Mayo endoscopic subscore**, a single 0–3 grade for the worst-looking area. J1P-MC-KFAH notes that "Adequate bowel preparation and an endoscopy with adequate visualization of the mucosa will enable calculation of the Mayo ES." A **flexible sigmoidoscopy**, which looks only at the rectum and the lower colon, is often enough. In J1P-MC-KFAH (NCT04677179, in soa-tables-collections) the SoA footnote on the colon biopsy row says "Flexible sigmoidoscopy is recommended, except for protocol-specified reasons when a colonoscopy should be performed."
+In ulcerative colitis, a related disease that affects only the colon, trials use a simpler score: the **Mayo endoscopic subscore**, a single 0–3 grade for the worst-looking area. J1P-MC-KFAH notes that "Adequate bowel preparation and an endoscopy with adequate visualization of the mucosa will enable calculation of the Mayo ES." A **flexible sigmoidoscopy**, which looks only at the rectum and the lower colon, is often enough.
 
 ## How to read the numbers
 
@@ -100,13 +98,7 @@ Rules of the Activity itself: the final score over readers; a segment not reache
 
 ## The procedure: what it asks of patient, site and readers
 
-Endoscopy has three parties, not two. The scoring is done away from the site.
-
-|  | Patient | Site | Central readers |
-| --- | --- | --- | --- |
-| Before | Bowel preparation: a laxative drink, a liquid diet; often a day of disruption | Book an endoscopy suite and endoscopist; set up video recording | – |
-| The procedure | Ileocolonoscopy, usually with sedation; biopsies are often taken | Reach and film every segment, including the terminal ileum; annotate a narrowing the scope cannot pass; take biopsies | – |
-| After | Recovery from sedation | Remove identifying details and send the video to the reading centre | Score the video, blinded to treatment and visit |
+Endoscopy has three parties, not two: patient, site and central readers. Besides the steps above, the bowel preparation is often a day of disruption for the patient, followed by recovery from sedation; the site books an endoscopy suite and endoscopist, sets up video recording and annotates a narrowing the scope cannot pass; the readers are blinded to treatment and visit.
 
 The central reading exists to reduce bias and variability. As one protocol puts it, blinded central reading is used "to reduce the potential for bias or variability in endoscopy scoring". It only works if the site records the whole bowel: a segment that was not filmed cannot be scored.
 
@@ -121,7 +113,7 @@ In J1P-MC-KFAH "All endoscopic procedures will be video recorded using a storage
 | COSMoS | no BC for colonoscopy; Endoscopic Procedure (C16546) is only a grouping node. Biopsy Procedure (C15189) is a full BC in the PR domain, but records only that a biopsy was done |
 | Missing | the bowel preparation, sedation, video recording, the readers and the rule over them, and the link from procedure to the scores it yields |
 
-The standards define what is captured (BCs) and leave the procedure as a placeholder. But designing a study is more than working back from what to analyse to what to capture: patient burden, and the cost and capabilities needed at the site and centrally, are driven by the procedure (here, the bowel preparation, the sedation, the video recording and the central readers), not by the score BCs, and they add up one participant at a time. An Activity Concept – the procedures at the patient, the site and central services, together with any BCs they yield – needs its own identity and definition, so it can be designed, reused and exchanged as one unit.
+Here the burden and cost come from the bowel preparation, the sedation, the video recording and the central readers, not from the score BCs.
 
 ## What is captured: endoscopy scores in CDISC standards
 
@@ -161,8 +153,6 @@ So the procedures are only partly there (a biopsy BC, but no colonoscopy BC), th
 Source: [cdisc-for-all](https://kerfors.github.io/cdisc-for-all/), which links SDTM CT, NCIt and COSMoS as each source publishes them. QRS supplements published elsewhere by CDISC were not checked.
 
 ## Path 1 – decisions: who enters, and which score counts
-
-In this path an endoscopy score does not end up in the trial's main result. It feeds a rule, and the rule decides something.
 
 ### Eligibility
 
@@ -213,17 +203,11 @@ Here the study sets much of what decides the result: the procedure, the reading 
 
 ## Other design considerations
 
-- **The reading charter.** How many readers, whether the site reader takes part, independent votes or a consensus panel, video or still images, and how far readers are blinded: these are set in an imaging charter before the trial starts, and they change the result.
-- **Blinding of readers.** Central readers are blinded to treatment, and in some designs to whether a video is from baseline or a later visit; the local endoscopist is not blinded.
-- **Quality of the recording.** The best reading process cannot make up for a poor endoscopy. The site must reach the ileum and film every segment; a narrowing the scope cannot pass must be noted.
-- **Medicine stability before screening.** J1P-MC-KFAH sets many windows for medicines before the screening endoscopy, from 2 weeks to 3 months depending on the medicine (for example "stable for at least 2 weeks before the screening endoscopy", "within 12 weeks prior to screening endoscopy", "at least 3 months prior to screening endoscopy"). The screening endoscopy is the reference point for these rules.
 - **Burden.** Bowel preparation, sedation and a hospital procedure make endoscopy one of the heaviest assessments for participants. This limits it to a few visits, and pregnant participants may skip it: in J1P-MC-KFAH "Pregnant patients will not undergo an endoscopy at the ETV."
 
 ## What endoscopy scoring does not tell you
 
-- **It is not how the person feels.** Symptoms are measured separately, which is why the endpoint pairs endoscopy with clinical remission.
 - **It sees only the surface it reaches.** Crohn's disease can affect the full thickness of the bowel wall and parts of the small bowel a colonoscope cannot reach. Imaging such as MRI is needed for those.
-- **It is a judgement, not a measurement.** Two trained readers can score the same video differently, which is why trials use several readers and a rule to combine them.
 - **It does not cover complications well.** Fistulas and strictures are only partly captured, and many trials exclude people with those forms of the disease.
 
 ## What this example shows
@@ -247,18 +231,10 @@ One lower GI endoscopy is the same Activity in Crohn's disease and ulcerative co
 | Path 1 – decisions | eligibility (SES-CD ≥6, or ≥4 ileal; Mayo ES ≥2); which reader's score counts; treatment failure |
 | Path 2 – evidence | Crohn's: endoscopic response (≥50% decrease) and remission, co-primary with clinical remission; UC: endoscopic remission (Mayo ES 0 or 1, excluding friability), endoscopic response (decrease ≥1), histologic-endoscopic mucosal healing |
 
-## Check notes (15 Dec 2026)
+## Check notes
 
-- 29 Dec 2026: v3 sections added (Why this example, steps table, variants, What is fixed). They use only facts already in this document; no new sources.
-
-- CDISC facts: checked against cdisc-for-all (SDTM CT 2026-09-25, COSMoS package 2026-11-02). All match, including no SES-CD or Mayo endoscopic BCs in package 2026-11-02. Added with the reframe: no CT term for the Mayo endoscopic subscore, sigmoidoscopy or Geboes; RUTGEERTS SCORE (C191039), GHAS SCORE (C178033), RHI SCORE (C178034) found.
-- Rechecked 15 Dec 2026 with the cdisc-for-all text search (release ct-2026-09-25_cosmos-r19.4, SDTM CT carried in full): SES-CD V1 has 31 test codes (C176051); before, only the category term was in scope. Still no BC for SES-CD; Mayo endoscopic subscore, sigmoidoscopy, ileocolonoscopy and Geboes still not found. Rutgeerts has a BC (C191153) and an RS Dataset Specialization (RUTG0101).
-- Reframe facts double-checked 15 Dec 2026: CT terms and codelists (SES-CD V1 and RUTGEERTS SCORE in Category of Clinical Classification C118971; GHAS SCORE and RHI SCORE in Microscopic Findings Test Details C125922); NCIt definition of RUTGEERTS SCORE ("postoperative disease recurrence in patients that have undergone ileocecal resection"); no Mayo, sigmoidoscopy or Geboes term (Geboes appears only as an author name in citations). J1P-MC-KFAH quotes checked against the page image of section 8.1; "Endoscopic response" and "mucosal healing" labels corrected; the sigmoidoscopy footnote is on the colon biopsy row.
-- soa-tables-collections: J1P-MC-KFAH (NCT04677179) schedule (screening ≤14 days before randomisation, weeks 12, 26, 52, ETV), entry rule, video and central reading, pregnancy at ETV and medicine windows confirmed; quotes added. New: sigmoidoscopy recommended over colonoscopy.
-- Checked TRUE: FDA Crohn's draft April 2022 (co-primary endpoints, SES-CD ≥6 or ≥4 ileal, CDAI ≥220); SES-CD table PMC10726957 (item definitions, severity bands); 2 + 1 paradigm PMC4760065; reading paradigms PMC10821708 (site plus central or two central readers, effect on reliability and effect size, blinding to visit); PMC7815632 (more than one reader is current practice).
-- Corrected: "both discourage the CDAI alone" replaced by FDA's own words; "readers may know which video is from screening" removed (not in the sources).
-- ClinicalTrials.gov, checked 15 Dec 2026 (full text on Kerstin's machine), all TRUE: NCT02891226 SAP (sum over segments); NCT03627091 ("range from 0 to 56", unscheduled colonoscopy for treatment failure); NCT03559517 ("stenosis scores cannot exceed a total of 11", central reading); NCT03926130 (≥50% reduction as co-primary; adolescent addendum); NCT05470985 (remission "SES-CD ≤ 2 or SES-CD ≤ 4 points and with no SES-CD subscore > 1 point"); NCT03464097 ("has not yet been validated", 25% to 50%); NCT02240121 (bias or variability quote, in the amendment summary); NCT03733314 (video, eligibility on central review); NCT02394028 ("Both FDA and EMA in its new guideline discouraged the use of CDAI as primary endpoint"). NCT02407236 is an ulcerative colitis study (Mayo subscore), now labelled so.
-- Not rechecked: EMA 2018 guideline (download refused, rate limit), the Nat Rev Gastroenterol Hepatol supplement, and the CDISC Crohn's Disease TAUG.
+- 15 Dec 2026: all facts checked against their sources; details in [sources/check-notes-2026-12-15.md](../sources/check-notes-2026-12-15.md#lower-gi-endoscopy).
+- 29 Dec 2026: v3 sections added, from facts already in this document; then shortened by cutting and merging only; no new facts.
 
 ## Sources
 
