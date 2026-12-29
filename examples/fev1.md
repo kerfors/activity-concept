@@ -1,12 +1,26 @@
 # FEV1 – what it is and why clinical trials measure it
 
-Status: review · 15 Dec 2026
+Status: review · 15 Dec 2026 · v3 sections added 29 Dec 2026
 
 ## In one minute
 
 FEV1 is the amount of air a person can blow out in the first second of a hard, fast breath out, after filling the lungs completely. It is measured with a spirometer and reported in litres. Narrowed airways, as in asthma and COPD, lower it. In a trial FEV1 is used in two ways. It drives **decisions**: who may enter, and whether a person's airways respond to a bronchodilator. And it is **evidence**: the change in FEV1 is the long-standing main endpoint for inhaled asthma and COPD drugs.
 
+**Why this example:** one session of several blows, often before and after a bronchodilator, with a quality rule that picks the result (the highest FEV1 from acceptable blows). Neither the pre/post design nor the rule is in the BC, and the reversibility criterion changed in 2022 under the same code.
+
 ## What FEV1 is
+
+| Step | What is done | Yields |
+| --- | --- | --- |
+| 1. Preparation | listed inhaled medicines withheld (washout); spirometer calibrated | none |
+| 2. Start gate | site checks that the withholding was kept | none |
+| 3. Blows | sit upright; deep breath in, maximal blast out until empty; coached; at least 3 acceptable blows, up to 8 | FEV1, FVC, FEV1/FVC, % predicted (RE) |
+| 4. Bronchodilator | for example "400µg" salbutamol, spirometry "approximately 10 to 15 minutes" later (NCT02555683) | not checked in this document |
+| 5. Repeat blows | the same blows and criteria | the same BCs again; FEV1 reversibility |
+| 6. Selection | highest FEV1 from acceptable blows, which may come from a different blow than the highest FVC | none; the rule is not in the BC |
+| 7. Central over-read | central vendor reviews each blow's quality | none; a session that fails review is a reason for a missing value |
+
+Steps 3 and 5 yield the BCs. Steps 6 and 7 decide which value becomes the result.
 
 In spirometry the person breathes in as deeply as possible, then blows out as hard and fast as possible until no more air comes out. The spirometer records the volume over time. Three numbers come out of one blow:
 
@@ -54,6 +68,17 @@ Spirometry sits at fixed visits in the Schedule of Activities, and often several
   - **Serial (post-dose):** at set times over the hours after a dose. It shows how fast and how strongly the drug works.
 
 Protocols ask for spirometry at about the same time of day at each visit, and before the study drug.
+
+Variants and the rules that pick them:
+
+| Variant | When | What it adds | Rule |
+| --- | --- | --- | --- |
+| Pre and post bronchodilator | screening | bronchodilator, wait, second set of blows | reversibility criterion: "12% and 200 mL" (ERS/ATS 2005) or "more than 10% of predicted" (ERS/ATS 2022) |
+| Trough (pre-dose) | on treatment, end of the dosing interval | – | one protocol: average of 23 h 15 min and 23 h 45 min after the dose |
+| Serial (post-dose) | on treatment, hours after a dose | repeated sessions | set times after the dose |
+| Retest | screening, when criteria are not met | a new session | one retest or a rescreen, as the protocol allows |
+
+Rules of the Activity itself: at least 3 acceptable blows, up to 8; the two largest FEV1 within 150 mL; the highest FEV1 kept.
 
 ## The procedure: what it asks of patient and site
 
@@ -156,6 +181,23 @@ EMA asks for more: FEV1 alone is not enough; the EMA comment in the 2019 overvie
 
 For disease progression, FDA prefers repeated FEV1 over time, with slopes that diverge in favour of the treatment.
 
+## What is fixed, and what each study sets
+
+Our reading:
+
+| | Common to the sources | Set by each study |
+| --- | --- | --- |
+| Equipment | spirometers to ATS/ERS 2019 (ISO 26782, accuracy within ±2.5%) | central spirometry vendor |
+| Blows | at least 3 acceptable, up to 8; two largest FEV1 within 150 mL; highest FEV1 kept | – |
+| Preparation | washout of inhaled medicines | which medicines are withheld |
+| Bronchodilator | – | drug, dose and wait |
+| Bronchodilator response | ERS/ATS 2022: more than 10% of predicted; ERS/ATS 2005: at least 12% and 200 mL | which criterion |
+| Reference equation | ERS/ATS 2022 recommends GLI | which equation |
+| Obstruction threshold | GOLD: post-bronchodilator FEV1/FVC below 0.7; ERS/ATS 2022: lower limit of normal | fixed ratio or lower limit of normal |
+| Timing | same time of day; before the study drug | trough and serial times |
+
+Here the sources do not agree with each other: GOLD and ERS/ATS 2022 differ on the ratio, and ERS/ATS 2005 and 2022 on reversibility. So "what is fixed" needs the source and its version, and the study's pick needs to be kept.
+
 ## Other design considerations
 
 - **Timing against the dose.** Trough and post-dose FEV1 measure different things. The protocol must fix the times, and the data must keep the actual time against the dose, not only a nominal label.
@@ -182,7 +224,7 @@ One spirometry session yields a set of BCs (FEV1, FVC, the ratio, % predicted, r
 | Steps, what they ask and what they yield | washout; at least 3 acceptable blows (up to 8); bronchodilator and wait; repeat blows; central over-read; only the blows yield BCs, washout and wait none |
 | Procedure in the standards | SPIROMETRY (C85397) only as Method; no BC for the session; Agent Administration (C70962) names "Bronchodilator" as example, no AG specialization |
 | Missing in the standards | washout, bronchodilator and wait, number of blows, quality criteria, which blow is kept |
-| Fixed, and set by the study | common: at least 3 acceptable blows, two largest FEV1 within 150 mL, highest FEV1 kept, spirometer to ATS/ERS 2019; set by the study: washout, bronchodilator dose and wait, trough and serial times (trough as mean of two); inner rule: repeat blows until acceptable, up to 8 |
+| Fixed, and set by the study | common: at least 3 acceptable blows, two largest FEV1 within 150 mL, highest FEV1 kept, spirometer to ATS/ERS 2019; set by the study: washout, bronchodilator dose and wait, trough and serial times (trough as mean of two); inner rules: at least 3 acceptable blows, up to 8; highest FEV1 kept; one retest |
 | **What is captured** | |
 | Set of BCs | FEV1, FVC, FEV1/FVC, FEV1PP, FVCPP, FEV1REV; parent C38081 is a classification, not the session |
 | Instrument and versions | reversibility criterion changed (2005 vs 2022) under one code FEV1REV, no unit |
@@ -193,6 +235,8 @@ One spirometry session yields a set of BCs (FEV1, FVC, the ratio, % predicted, r
 | Path 2 – evidence | change in trough or post-dose FEV1; responders (≥100 mL, 80 mL) |
 
 ## Check notes (15 Dec 2026)
+
+- 29 Dec 2026: v3 sections added (Why this example, steps table, variants, What is fixed). They use only facts already in this document; no new sources.
 
 - CDISC facts: checked against cdisc-for-all (SDTM CT 2026-09-25, COSMoS package 2026-11-02). All match; one BC name corrected (C111359). New: Agent Administration BC C70962 (package 2026-11-02) names "Bronchodilator" as an example agent; no AG specialization for it.
 - Checked TRUE: ATS/ERS 2019 (3 acceptable blows, 150 mL repeatability, ±2.5%, largest FEV1 and FVC may come from different blows); ERS/ATS 2022 (GLI, >10% of predicted, 0.70 discouraged); FDA COPD draft 2007 (post-dose vs pre-dose FEV1, 3 and 6 months, surrogate quote, reversibility, slopes); Beasley (2005 and 2021 criteria); CPT 2019 table 3 (EMA co-primary).

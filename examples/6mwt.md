@@ -1,6 +1,6 @@
 # 6MWT – what it is and why clinical trials measure it
 
-Status: review · 15 Dec 2026
+Status: review · 15 Dec 2026 · v3 sections added 29 Dec 2026
 
 ## In one minute
 
@@ -8,9 +8,23 @@ The six-minute walk test (6MWT) measures how far a person can walk at their own 
 
 The 6MWT is a harder case than a single lab test. One walk yields one distance, but CDISC models it as an instrument with six per-minute distances, and SDTM CT names two versions of which only one has test codes, and the test is surrounded by other measures (Borg ratings, SpO2, heart rate, oxygen flow, stops) that are not part of it in the standard. This is where "one BC observed six times" and "six BCs" meet.
 
+**Why this example:** a test that looks like one SoA cell and one number, but is often two walks with a selection rule that differs between protocols, under two guideline versions (ATS 2002 and ERS/ATS 2014), while the version most trials cite has no test codes in SDTM CT.
+
 The document follows four layers: the activity (what is done, and when), the procedure (what it asks of patient and site), what is captured in CDISC standards, and the study frame (the decisions and the evidence the result feeds).
 
 ## What the 6MWT is
+
+| Step | What is done | Yields |
+| --- | --- | --- |
+| 1. Preparation | usual medicines, walking aid, comfortable shoes; no vigorous exercise within 2 hours; rest seated at least 10 minutes | none |
+| 2. Start gate | contraindications checked (unstable angina or MI in the last month; resting heart rate above 120 and blood pressure above 180/100 are relative) | none |
+| 3. Before the walk | heart rate and blood pressure; Borg dyspnoea and fatigue at rest | heart rate (VS); Borg: no BC found |
+| 4. The walk | 6 minutes at own pace on a course of 30 m or more; standard phrases once a minute; SpO2 monitored (ERS/ATS 2014); stopped for the stop criteria | distance at minutes 1–6 (SIXMW101–106); SpO2 (VS); stops and stop reason: not found |
+| 5. After the walk | Borg again; what stopped them walking further; laps plus partial lap, lowest SpO2, end heart rate | 6MWD (SIXMW106); heart rate, SpO2 (VS); Borg: no BC found |
+| 6. Second walk | often a second walk, after rest | the same BCs again |
+| 7. Selection | which walk counts: larger, mean, or two that must agree | none (a derivation); not found in the standards |
+
+Only steps 3 to 6 yield BCs, and only the walk yields BCs in FT. Steps 6 and 7 are what turn one walk into the result a protocol uses.
 
 The person walks back and forth between two cones on a flat, indoor 30 m course, for six minutes, as far as they can at their own pace. They may slow down, stop and rest, but the clock keeps running. Running is not allowed, and the technician does not walk with them. One walk gives one main number:
 
@@ -69,6 +83,16 @@ The 6MWT sits at fixed visits in the Schedule of Activities, and is often done t
 The reason for the repeat is a learning effect. ERS/ATS 2014 reports a pooled 26.3 m longer distance on the second walk in COPD, and recommends two walks when change over time is measured. ATS 2002 says a practice walk "should be considered", at least 1 hour before the real one, with the higher distance as baseline. Both standards ask for the same time of day at each visit.
 
 So one SoA cell "6MWT" may stand for one walk or for two walks with a selection rule, and the rule differs between protocols. None of the 45 protocols in [soa-tables-collections](https://kerfors.github.io/soa-tables-collections/) has a 6MWT row, so the examples here come from public protocols on ClinicalTrials.gov.
+
+Variants and the rules that pick them:
+
+| Study | Walks | When | Rule |
+| --- | --- | --- | --- |
+| STELLAR (NCT04576988) | two | screening; again to confirm worsening | 4 hours to 1 week apart; both 150–500 m and within 15% of each other |
+| EMPERIAL-Preserved (NCT03448406) | one at screening; two at baseline and week 12 | screening, baseline, week 12 | at least 1 hour apart; larger distance kept |
+| ACT DMD | two | baseline | valid walks on separate days; second within 20% of the first; mean of the two |
+
+The number of walks and the selection rule are rules of the Activity: they decide what the result is before any rule about the participant uses it. The safety stop (see Path 1) is also a rule of the walk itself.
 
 ## The procedure: what it asks of patient and site
 
@@ -198,6 +222,23 @@ Some patterns:
 
 As with FEV1, the endpoint is a derived value: baseline is the best or the mean of two walks, depending on the protocol, and the change is taken at a set week.
 
+## What is fixed, and what each study sets
+
+Our reading:
+
+| | Common to the sources (ATS 2002, ERS/ATS 2014) | Set by each study |
+| --- | --- | --- |
+| Preparation | usual medicines; no vigorous exercise within 2 hours; rest at least 10 minutes | – |
+| Course | flat indoor course, 30 m or more, marked every 3 m | the same course length at every site |
+| Script | standard phrases only, once a minute | staff: qualified, where possible the same person at each visit (EMPERIAL) |
+| Oxygen | same device and flow at every walk, not titrated during the walk | – |
+| Safety | stop criteria, including SpO2 below 80%; continuous SpO2 is part of the test in ERS/ATS 2014 | – |
+| Repeat | ATS 2002: a practice walk "should be considered", at least 1 hour before, higher distance as baseline; ERS/ATS 2014: two walks when change over time is measured | number of walks, interval, which one counts |
+| Timing | same time of day at each visit | visits; before study drug (STELLAR) |
+| Version | SDTM CT: SIX MINUTE WALK (2008 MS version, SIXMW1) or SIX MINUTE WALK 2002 (ATS, SIXMW2) | which version; predicted values for age and height (ACT DMD) |
+
+Most of how the walk is done is fixed by the two guidelines. What differs is the repeat and the selection rule, and there the two guideline versions differ too: ATS 2002 says "should be considered", ERS/ATS 2014 recommends two walks.
+
 ## Other design considerations and variants
 
 The 6MWT is not one fixed thing. A protocol has to choose, and the data has to keep, each of these:
@@ -231,7 +272,7 @@ The 6MWT looks like one SoA cell and one number. Examined, it is one walk, often
 | Steps, what they ask and what they yield | often two walks with rest; 30 m course, standard phrases, SpO2 monitoring, oxygen kept the same; trained staff; the walk yields the distance BCs; rest and after yield SpO2, heart rate, Borg |
 | Procedure in the standards | FTCAT values only; no procedure term found; instrument BC C115789 without Dataset Specialization |
 | Missing in the standards | course length, script, practice walk and selection rule, oxygen, SpO2, stop criteria |
-| Fixed, and set by the study | common (ATS 2002, ERS/ATS 2014): course of 30 m or more, standard phrases, same oxygen, same time of day; set by the study: version (SIXMW1 or SIXMW2), which walk counts (best of two, mean of two, within 15% or 20%), timing to study drug; inner rule: second walk and selection rule |
+| Fixed, and set by the study | common (ATS 2002, ERS/ATS 2014): course of 30 m or more, standard phrases, same oxygen, same time of day; set by the study: version (SIXMW1 or SIXMW2), which walk counts (best of two, mean of two, within 15% or 20%), timing to study drug; inner rules: second walk and selection rule; stop criteria |
 | **What is captured** | |
 | Set of BCs | six distance BCs (C115800–C115805) plus instrument BC; SpO2, heart rate, Borg outside the instrument; nothing ties them |
 | Instrument and versions | C115789 (2008 MS version) has test codes; ATS 2002 (C225098) has none; distance BCs not linked to the instrument (BCD-91) |
@@ -240,6 +281,10 @@ The 6MWT looks like one SoA cell and one number. Examined, it is one walk, often
 | **The two paths** | |
 | Path 1 – decisions | eligibility range and stable repeat; worsening (fall of at least 15%, confirmed by two walks); safety stop; cannot walk |
 | Path 2 – evidence | change in 6MWD (PAH, heart failure, DMD); member of composite responder rules |
+
+## Check notes (29 Dec 2026)
+
+- v3 sections added (Why this example, steps table, variants, What is fixed). They use only facts already in this document; no new sources.
 
 ## Sources
 

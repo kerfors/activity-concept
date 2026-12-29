@@ -1,6 +1,6 @@
 # Lower GI endoscopy – what it is and why clinical trials use it
 
-Status: review · 15 Dec 2026
+Status: review · 15 Dec 2026 · v3 sections added 29 Dec 2026
 
 ## In one minute
 
@@ -8,7 +8,21 @@ In inflammatory bowel disease the gut lining becomes inflamed and ulcerated. Low
 
 The score is not read by one person at the bedside. The procedure is video recorded, and independent readers score it centrally. How their scores are combined is part of the design.
 
+**Why this example:** the same Activity across diseases, with a different score and often a different procedure; the result is made away from the site, by readers, and a rule over readers decides it. No BC was found for the scores or for the endoscopy itself.
+
 ## What it is
+
+| Step | What is done | Yields |
+| --- | --- | --- |
+| 1. Preparation | bowel preparation: a laxative drink, a liquid diet; medicine stability windows before the screening endoscopy | none |
+| 2. Procedure | ileocolonoscopy (Crohn's) or flexible sigmoidoscopy (UC), usually with sedation; every segment filmed, including the terminal ileum | none; COLONOSCOPY (C16450) is a CT term, no BC |
+| 3. Biopsies | taken at the same endoscopy | Biopsy Procedure BC (C15189) records that a biopsy was done |
+| 4. Transfer | identifying details removed; video sent to the reading centre | none |
+| 5. Central reading | readers score the video, blinded to treatment | per reader: SES-CD items, segment subtotals, total (31 test codes, no BCs); Mayo endoscopic subscore not found |
+| 6. Final score | a rule over readers, for example "2 + 1": two agree, else the median | none (a derivation) |
+| 7. Histology | biopsies scored by a blinded central pathologist | histology score: GHAS SCORE and RHI SCORE as test details; Geboes not found |
+
+Only steps 5 and 7 yield results, and both are done away from the site. Step 6 decides which result counts.
 
 An **ileocolonoscopy** passes a flexible camera through the whole large bowel (the colon) and into the last part of the small bowel (the terminal ileum), where Crohn's disease is often found. The bowel must be emptied beforehand with a laxative preparation, so the lining can be seen.
 
@@ -72,6 +86,17 @@ Endoscopy is a heavy procedure, so it is scheduled only a few times:
 - **Unscheduled:** some protocols allow an extra endoscopy to confirm treatment failure.
 
 One protocol in soa-tables-collections has endoscopy in its Schedule of Activities: an ulcerative colitis trial, J1P-MC-KFAH (NCT04677179). It schedules an endoscopy at screening (within 14 days before randomisation), weeks 12, 26 and 52, and early termination. It is the same kind of activity, scored with the Mayo endoscopic subscore instead of the SES-CD, and often a different procedure: the footnote on its colon biopsy row says "Flexible sigmoidoscopy is recommended, except for protocol-specified reasons when a colonoscopy should be performed." So the one SoA row "Endoscopy" can stand for two procedures.
+
+Variants and the rules that pick them:
+
+| Variant | Options | Rule |
+| --- | --- | --- |
+| Procedure | ileocolonoscopy or flexible sigmoidoscopy | J1P-MC-KFAH: "Flexible sigmoidoscopy is recommended, except for protocol-specified reasons when a colonoscopy should be performed." |
+| Score | SES-CD (Crohn's) or Mayo endoscopic subscore (UC) | by disease |
+| Reading | "2 + 1"; two central readers with a consensus step; video or still images | set in the imaging charter before the trial |
+| Unscheduled endoscopy | to confirm treatment failure | some protocols |
+
+Rules of the Activity itself: the final score over readers; a segment not reached is not a segment scored 0; the Mayo ES needs adequate bowel preparation and visualisation.
 
 ## The procedure: what it asks of patient, site and readers
 
@@ -170,6 +195,22 @@ In practice:
 
 The endpoint depends on two derivations: first the final score from several readers, then the change from baseline. Both rules must be fixed in advance.
 
+## What is fixed, and what each study sets
+
+Our reading:
+
+| | Common to the sources | Set by each study |
+| --- | --- | --- |
+| Preparation | bowel preparation | medicine stability windows before the screening endoscopy (J1P-MC-KFAH: 2 weeks to 3 months) |
+| Procedure | video recording of every segment | ileocolonoscopy or sigmoidoscopy |
+| Score | SES-CD: 4 variables × 5 segments, each 0–3, total 0–56; Mayo ES: 0–3 for the worst appearance | which score, by disease |
+| Entry | SES-CD 6 or more, 4 or more if only the ileum (FDA draft 2022) | Mayo ES 2 or more within 14 days before baseline (J1P-MC-KFAH) |
+| Response and remission | SES-CD response often a drop of 50% or more; "not fully settled" | the definitions, per protocol |
+| Reading | central reading, blinded to treatment, more than one reader | the imaging charter: number of readers, site reader in or out, votes or consensus, video or stills, blinding to visit |
+| Histology | biopsies scored by a blinded central pathologist | which histology score (Geboes in J1P-MC-KFAH) |
+
+Here the study sets much of what decides the result: the procedure, the reading design and the definitions of response and remission.
+
 ## Other design considerations
 
 - **The reading charter.** How many readers, whether the site reader takes part, independent votes or a consensus panel, video or still images, and how far readers are blinded: these are set in an imaging charter before the trial starts, and they change the result.
@@ -196,7 +237,7 @@ One lower GI endoscopy is the same Activity in Crohn's disease and ulcerative co
 | Steps, what they ask and what they yield | bowel preparation, sedation, ileocolonoscopy (Crohn's) or flexible sigmoidoscopy (UC) with video and biopsies; central readers off site; the scores come from the readers, not from the procedure |
 | Procedure in the standards | COLONOSCOPY (C16450) in CT, no BC; no sigmoidoscopy term found; Endoscopic Procedure (C16546) only a grouping node; Biopsy Procedure (C15189) |
 | Missing in the standards | bowel preparation, sedation, video, readers and the rule over them, link to the scores |
-| Fixed, and set by the study | common: bowel preparation, video, blinded central reading; set by the study (imaging charter): procedure (colonoscopy or sigmoidoscopy), readers and whether the site reader takes part; inner rule: final score over readers |
+| Fixed, and set by the study | common: bowel preparation, video, blinded central reading; set by the study (imaging charter): procedure (colonoscopy or sigmoidoscopy), readers and whether the site reader takes part; inner rules: final score over readers; a segment not reached is not a 0 |
 | **What is captured** | |
 | Set of BCs | Crohn's: item, subtotal and total scores per reader; UC: one item of the Mayo Score; histology in both; not found as BCs |
 | Instrument and versions | instrument depends on the disease: SES-CD V1 (C176060, category term and 31 test codes, no BC); Mayo endoscopic subscore not found; histology GHAS SCORE (C178033) and RHI SCORE (C178034) as test details, Geboes not found |
@@ -207,6 +248,8 @@ One lower GI endoscopy is the same Activity in Crohn's disease and ulcerative co
 | Path 2 – evidence | Crohn's: endoscopic response (≥50% decrease) and remission, co-primary with clinical remission; UC: endoscopic remission (Mayo ES 0 or 1, excluding friability), endoscopic response (decrease ≥1), histologic-endoscopic mucosal healing |
 
 ## Check notes (15 Dec 2026)
+
+- 29 Dec 2026: v3 sections added (Why this example, steps table, variants, What is fixed). They use only facts already in this document; no new sources.
 
 - CDISC facts: checked against cdisc-for-all (SDTM CT 2026-09-25, COSMoS package 2026-11-02). All match, including no SES-CD or Mayo endoscopic BCs in package 2026-11-02. Added with the reframe: no CT term for the Mayo endoscopic subscore, sigmoidoscopy or Geboes; RUTGEERTS SCORE (C191039), GHAS SCORE (C178033), RHI SCORE (C178034) found.
 - Rechecked 15 Dec 2026 with the cdisc-for-all text search (release ct-2026-09-25_cosmos-r19.4, SDTM CT carried in full): SES-CD V1 has 31 test codes (C176051); before, only the category term was in scope. Still no BC for SES-CD; Mayo endoscopic subscore, sigmoidoscopy, ileocolonoscopy and Geboes still not found. Rutgeerts has a BC (C191153) and an RS Dataset Specialization (RUTG0101).

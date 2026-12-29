@@ -1,12 +1,26 @@
 # OGTT – what it is and why clinical trials use it
 
-Status: review · 15 Dec 2026
+Status: review · 15 Dec 2026 · v3 sections added 29 Dec 2026
 
 ## In one minute
 
 An OGTT (oral glucose tolerance test) is a stress test for the body's sugar handling. After an overnight fast the person drinks a fixed dose of glucose, and blood is taken over the next two hours to see how fast the sugar comes down again. In a trial the OGTT is used in two ways. It drives **decisions**: who counts as having diabetes or prediabetes, and so who may enter and in which group they belong. And it is **evidence**: changes in glucose tolerance, and in the insulin and C-peptide response, show whether a treatment improves the body's own sugar control.
 
+**Why this example:** a drink and timed samples, after days of preparation. Since COSMoS package 2026-11-02 the glucose drink has its own AG specialization, but no LB specialization is timed from it: each piece is defined, and nothing defined connects them.
+
 ## What an OGTT is
+
+| Step | What is done | Yields |
+| --- | --- | --- |
+| 1. Preparation | at least 3 days of normal diet (more than 150 g carbohydrate a day) and activity; overnight fast, water allowed | only the flag LBFAST |
+| 2. Start gate | not found in the sources read | – |
+| 3. Access | venous cannula | none |
+| 4. Baseline | fasting blood sample (time 0) | glucose; in SURMOUNT-1 also insulin and C-peptide |
+| 5. Challenge | 75 g glucose in 250–300 mL water within 5 minutes; start of drinking is **time zero**; no smoking during the test | Agent Administration (AG_GLUCOSETOLERANCE) |
+| 6. Timed samples | at least at 2 hours; SURMOUNT-1: 30, 60, 90, 120 min | the same BCs as step 4 |
+| 7. Derivation | 2-hour value read as diagnostic; AUC and indices | none (outside the BC) |
+
+Steps 1 to 3 cost the most and yield nothing but a flag.
 
 The standard OGTT has three parts:
 
@@ -49,6 +63,8 @@ An OGTT is a few hours of one visit, repeated at a few points in the trial. In s
 Fasting glucose is measured more often, at most visits, as part of the chemistry panel. Its activity details add one rule that changes the schedule: "2-hour OGTT testing should be omitted at visits following a protocol-defined diabetes diagnosis."
 
 In type 1 diabetes prevention trials, OGTTs are generally done every 6 months.
+
+Variants and rules: only one protocol has an OGTT row, so there is no study table. SURMOUNT-1 has two rules of the Activity: the 2-hour OGTT is omitted at visits after a protocol-defined diabetes diagnosis, and the OGTT may be repeated to confirm a diagnosis. Both change the schedule, not a participant's group or treatment.
 
 ## The procedure: what it asks of patient and site
 
@@ -143,6 +159,21 @@ Unlike HbA1c, the OGTT is rarely the main endpoint of a diabetes drug trial. It 
 
 In SURMOUNT-1, the change in fasting glucose and fasting insulin are secondary endpoints; the OGTT itself feeds the glucose classification.
 
+## What is fixed, and what each study sets
+
+Our reading:
+
+| | Common to the sources | Set by each study |
+| --- | --- | --- |
+| Preparation | at least 3 days with 150 g carbohydrate a day; 8-hour fast (ADA 2026) | – |
+| Challenge | 75 g glucose (ADA 2026) in 250–300 mL water over 5 minutes, time zero at start of drinking (KDA) | – |
+| Samples | fasting and at 2 hours | further times (SURMOUNT-1: every 30 minutes), analytes (glucose, insulin, C-peptide) |
+| Thresholds | fasting and 2-hour glucose for prediabetes and diabetes (ADA); a diagnosis needs two abnormal results | how the result is used: eligibility, glucose status at baseline |
+| Derivation | – | AUC, indices |
+| Rules | – | omit after a diabetes diagnosis; repeat to confirm (SURMOUNT-1) |
+
+The test itself is fixed by the guideline. The study sets the extra samples, the analytes and the rules that change the schedule.
+
 ## Other design considerations
 
 - **Preparation decides the result.** A shortened fast or a low-carbohydrate diet in the days before changes the values. Protocols state the preparation, and the data should show whether it was kept, not only a fasting yes/no.
@@ -180,6 +211,8 @@ The OGTT is one Activity that yields one set: a glucose drink and glucose, insul
 | Path 2 – evidence | change in glucose status; glucose and insulin response; type 1 diabetes prediagnostic measures |
 
 ## Check notes (15 Dec 2026)
+
+- 29 Dec 2026: v3 sections added (Why this example, steps table, variants, What is fixed). They use only facts already in this document; no new sources.
 
 - CDISC facts: checked against cdisc-for-all (SDTM CT 2026-09-25, COSMoS package 2026-11-02). New since the draft: AG_GLUCOSETOLERANCE and AG_MEALTOLERANCE (package 2026-11-02); the procedure and set sections are updated. Insulin BC parent named. Unit and data type findings confirmed.
 - soa-tables-collections: SURMOUNT-1 row, visits (week −1, 72, early discontinuation, extension and follow-up), footnote "2-hour OGTT testing should be omitted ...", "For glycemic classification ..." and the 0–120 min sampling text confirmed.
