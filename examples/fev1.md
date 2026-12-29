@@ -15,7 +15,7 @@ FEV1 is the amount of air a person can blow out in the first second of a hard, f
 | 1. Preparation | listed inhaled medicines withheld (washout); spirometer calibrated | none |
 | 2. Start gate | site checks that the withholding was kept | none |
 | 3. Blows | sit upright; deep breath in, maximal blast out until empty; coached; at least 3 acceptable blows, up to 8 | FEV1, FVC, FEV1/FVC, % predicted (RE) |
-| 4. Bronchodilator | for example "400µg" salbutamol, spirometry "approximately 10 to 15 minutes" later (NCT02555683) | not checked in this document |
+| 4. Bronchodilator | for example "400µg" salbutamol, spirometry "approximately 10 to 15 minutes" later (NCT02555683) | none found: two protocols fix drug, dose and wait as procedure but do not say how they are recorded (NCT02555683, NCT05046795); a CDISC home would be AG, Agent Administration (C70962, example agent "Bronchodilator"), with no AG specialization for it |
 | 5. Repeat blows | the same blows and criteria | the same BCs again; FEV1 reversibility |
 | 6. Selection | highest FEV1 from acceptable blows, which may come from a different blow than the highest FVC | none; the rule is not in the BC |
 | 7. Central over-read | central vendor reviews each blow's quality | none; a session that fails review is a reason for a missing value |
@@ -223,6 +223,7 @@ One spirometry session yields a set of BCs (FEV1, FVC, the ratio, % predicted, r
 
 - 15 Dec 2026: all facts checked against their sources; details in [sources/check-notes-2026-12-15.md](../sources/check-notes-2026-12-15.md#fev1).
 - 29 Dec 2026: v3 sections added, from facts already in this document; then shortened by cutting and merging only; no new facts.
+- 29 Dec 2026: step 4 "Yields" checked in the full protocols NCT02555683 and NCT05046795 and in COSMoS (package 2026-12-16, via cdisc-for-all); the dose recording is not found in either protocol.
 
 ## Sources
 
