@@ -148,10 +148,6 @@ Measuring before and after a bronchodilator shows whether the narrowing can be r
 
 The criterion itself changed in 2021/2022, from "12% and 200 mL" to "more than 10% of predicted". A protocol must name which one it applies, and the data should keep which one was used.
 
-### Retest
-
-If a person does not meet the acceptability or repeatability criteria at screening, protocols may allow one retest or a rescreen. A session that fails quality review is a reason for a missing value, not a result.
-
 ### Rescue
 
 In asthma and COPD trials, rescue is a short-acting bronchodilator inhaler taken for symptoms. Its use is counted (for example rescue-free days and puffs per day) and is often a secondary endpoint. Because it also raises FEV1, protocols list the medicines to withhold before each spirometry session.
@@ -220,7 +216,7 @@ One spirometry session yields a set of BCs (FEV1, FVC, the ratio, % predicted, r
 | How it was done: timing and selection | pre/post bronchodilator and trough/post-dose not in the BC; best FEV1 from acceptable blows; trough as mean of two |
 | Across domains | RE only |
 | **The two paths** | |
-| Path 1 – decisions | eligibility (FEV1/FVC, % predicted); reversibility; retest; rescue medication |
+| Path 1 – decisions | eligibility (FEV1/FVC, % predicted); reversibility; rescue medication |
 | Path 2 – evidence | change in trough or post-dose FEV1; responders (≥100 mL, 80 mL) |
 
 ## Check notes
