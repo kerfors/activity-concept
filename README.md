@@ -37,7 +37,7 @@ See [examples/](examples/) for the list and status, and [findings.md](findings.m
 
 ## Sources and rules
 
-- Protocol examples come only from [soa-tables-collections](https://kerfors.github.io/soa-tables-collections/).
+- Protocol examples come first from [soa-tables-collections](https://kerfors.github.io/soa-tables-collections/). Where none of its protocols has the Activity, the example says "not found" there and uses public protocols read in full, for example from ClinicalTrials.gov.
 - CDISC facts come only from [cdisc-for-all](https://kerfors.github.io/cdisc-for-all/) or from CDISC. Where something is not there, the document says "not found".
 - Only real, public data. Nothing is simulated or made up.
 - Source checks with commits and dates are kept in [sources/](sources/).
