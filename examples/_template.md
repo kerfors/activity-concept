@@ -2,7 +2,7 @@
 
 Status: review · <date>
 
-> Template v3 (28 Dec 2026), from the lessons of the MMTT example. Changes against v2: a steps table, variants and the rule that picks them, "What is fixed, and what each study sets", a "Why this example" line, user guides in the standards table, and two findings rows. Sections marked optional can be left out. Aim for about 2,000 words.
+> Template v3 (28 Dec 2026), from the lessons of the MMTT example. Changes against v2: a steps table, variants and the rule that picks them, "What is fixed, and what each study sets", a "Why this example" line, user guides in the standards table, and two findings rows. Sections marked optional can be left out. Aim for about 2,000 words. Do not repeat the README's argument (why an Activity needs its own identity) or the Path 1 intro; say only what this example adds. Full check notes go to sources/, with a short note and a link here.
 
 ## In one minute
 
@@ -30,7 +30,7 @@ Variants and the rule that picks them: a study table when studies differ (study,
 
 ## The procedure: what it asks of patient and site
 
-What the Activity takes at the patient, the site and central services.
+What the Activity takes at the patient, the site and central services. When the steps table holds the steps, no Patient / Site table: one or two sentences on burden and cost.
 
 ### Procedure in the standards
 
