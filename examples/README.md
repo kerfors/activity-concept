@@ -8,6 +8,7 @@ Status: `draft` (working draft elsewhere), `review` (in this repo, for review), 
 | [FEV1](fev1.md) | very common | review | checked 15 Dec 2026 |
 | [OGTT](ogtt.md) | basic-looking, complex | review | checked 15 Dec 2026 |
 | [Mixed meal tolerance test (MMTT)](mmtt.md) | real but rarer | review | checked 27 Dec 2026; not in soa-tables-collections |
+| [FACT-O](fact-o.md) | real but rarer | review | checked 29 Dec 2026; one protocol in soa-tables-collections (NCT03402841) |
 | [Lower GI endoscopy](lower-gi-endoscopy.md) | basic-looking, complex | review | checked 15 Dec 2026; EMA not rechecked |
 | [6-minute walk test (6MWT)](6mwt.md) | basic-looking, complex | review | stand-alone document; facts checked against sources 15 Dec |
 | Blood pressure | very common | candidate | checked, see [sources](../sources/candidate-check-2026-12-15.md) |
