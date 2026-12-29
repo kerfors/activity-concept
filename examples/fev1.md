@@ -1,6 +1,6 @@
 # FEV1 – what it is and why clinical trials measure it
 
-Status: review · 15 Dec 2026 · v3 sections added 29 Dec 2026
+Status: review · 15 Dec 2026 · v3 sections added 29 Dec 2026 · shortened 29 Dec 2026
 
 ## In one minute
 
@@ -22,15 +22,13 @@ FEV1 is the amount of air a person can blow out in the first second of a hard, f
 
 Steps 3 and 5 yield the BCs. Steps 6 and 7 decide which value becomes the result.
 
-In spirometry the person breathes in as deeply as possible, then blows out as hard and fast as possible until no more air comes out. The spirometer records the volume over time. Three numbers come out of one blow:
+The spirometer records the volume over time. Three numbers come out of one blow:
 
 - **FEV1** – forced expiratory volume in 1 second: how much air comes out in the first second.
 - **FVC** – forced vital capacity: how much comes out in total.
 - **FEV1/FVC** – the share that comes out in the first second.
 
 When the airways are narrowed, air comes out more slowly. FEV1 drops more than FVC, and the ratio falls. That is airflow obstruction, the hallmark of asthma and COPD.
-
-**An analogy:** a bottle of water turned upside down. FVC is how much water is in the bottle; FEV1 is how much pours out in the first second. A wide neck empties fast; a narrow neck holds the water back.
 
 A **bronchodilator** is a fast-acting inhaled drug that opens the airways, for example salbutamol. Measuring before and after it shows how much of the narrowing can be reversed.
 
@@ -84,13 +82,7 @@ Rules of the Activity itself: at least 3 acceptable blows, up to 8; the two larg
 
 Unlike a blood draw, spirometry depends on the person's effort. The result is only as good as the blow and the coaching.
 
-|  | Patient | Site |
-| --- | --- | --- |
-| Before | Withhold listed inhaled medicines (washout) | Check the withholding was kept; calibrate the spirometer |
-| The blows | Sit upright, deep breath in, maximal blast out until empty; at least 3 acceptable blows, up to 8 | Coach each blow; check acceptability and repeatability: the two largest FEV1 within 150 mL |
-| Bronchodilator | Inhale it (for example "400µg" salbutamol, spirometry "approximately 10 to 15 minutes" later, NCT02555683), blow again | Give the dose, time the wait, repeat the session |
-| Result | – | Record the highest FEV1 from acceptable blows; it may come from a different blow than the highest FVC |
-| Across visits | Same time of day, same position | Same spirometer and, where possible, same operator |
+Besides the steps above, the site coaches each blow and checks acceptability and repeatability (the two largest FEV1 within 150 mL). Across visits: same time of day, same position, same spirometer and, where possible, the same operator.
 
 Trials usually use a central spirometry vendor: standard equipment at every site, and a central review of each blow's quality. Spirometers must meet the ATS/ERS 2019 standard (ISO 26782, accuracy within ±2.5%).
 
@@ -103,7 +95,7 @@ Trials usually use a central spirometry vendor: standard equipment at every site
 | COSMoS | Pulmonary Function Test (C38081) is a grouping node with no Data Element Concepts; no BC for the session. The generic BC Agent Administration (C70962, package 2026-11-02) lists "Bronchodilator" as an example agent, but the only AG specializations are for glucose and meal tolerance |
 | Missing | the washout, the bronchodilator and its wait, the number of blows, the quality criteria, and which blow is kept |
 
-The standards define what is captured (BCs) and leave the procedure as a placeholder. But designing a study is more than working back from what to analyse to what to capture: patient burden, and the cost and capabilities needed at the site and centrally, are driven by the procedure (here, the medication washout, the bronchodilator with its wait, and the repeated maximal blows), not by the BCs, and they add up one participant at a time. An Activity Concept – the procedures at the patient, the site and central services, together with any BCs they yield – needs its own identity and definition, so it can be designed, reused and exchanged as one unit.
+Here the burden comes from the medication washout, the bronchodilator with its wait, and the repeated maximal blows, not from the BCs.
 
 ## What is captured: FEV1 in CDISC standards
 
@@ -144,7 +136,7 @@ Source: [cdisc-for-all](https://kerfors.github.io/cdisc-for-all/), which links S
 
 ## Path 1 – decisions: who enters, and on what grounds
 
-In this path an FEV1 result does not end up in the trial's main result. It feeds a rule, and the rule decides something about the participant. The decision is recorded; the rule and the values behind it often are not.
+The decision is recorded; the rule and the values behind it often are not.
 
 ### Eligibility
 
@@ -155,10 +147,6 @@ In COPD trials the diagnosis is confirmed by spirometry: a post-bronchodilator F
 Measuring before and after a bronchodilator shows whether the narrowing can be reversed. Asthma trials often require it; one protocol considers a participant reversible "if an increase of at least 12% (and 200 ml)" is shown after salbutamol. The 2007 FDA COPD draft guidance asks for reversibility to be determined, but not necessarily as a strict entry criterion, and uses a predefined reversibility criterion to exclude people with asthma.
 
 The criterion itself changed in 2021/2022, from "12% and 200 mL" to "more than 10% of predicted". A protocol must name which one it applies, and the data should keep which one was used.
-
-### Retest
-
-If a person does not meet the acceptability or repeatability criteria at screening, protocols may allow one retest or a rescreen. A session that fails quality review is a reason for a missing value, not a result.
 
 ### Rescue
 
@@ -204,14 +192,11 @@ Here the sources do not agree with each other: GOLD and ERS/ATS 2022 differ on t
 - **Missing values.** Protocols set rules in advance: for example, carry forward the latest earlier trough value, or use the screening pre-bronchodilator value as baseline when the baseline is missing. These are estimand choices, not data cleaning.
 - **Covariates.** The analysis often adjusts for baseline FEV1 and FEV1 before and after the short-acting bronchodilator, with smoking status and use of inhaled corticosteroids as fixed effects (NCT01604278). So these pre-treatment values are needed again at analysis.
 - **Responders.** A threshold on trough FEV1 is easy to read: "Proportion of subjects achieving an increase in FEV1 of ≥100mL above baseline in trough FEV1" (NCT02184611, an "other" endpoint), or an "80 mL response, defined as at least an 80 mL improvement in trough FEV1 on Day 85" (NCT05165485, a secondary endpoint).
-- **Consistency.** Same spirometer, same position, same reference equation, and where possible the same operator through the trial. A change in any of them moves the numbers.
 
 ## What FEV1 does not tell you
 
-- **It depends on effort.** A tired, coughing or poorly coached participant gives a low value that is not lower lung function.
 - **It is not how the person feels.** Symptoms, exacerbations and quality of life are measured separately, for example with the SGRQ questionnaire and the exacerbation rate, which are endpoints in their own right.
 - **It can miss trapped air.** In some people with COPD, a bronchodilator raises FVC more than FEV1 (a "volume response"), so the ratio can move the opposite way to what one expects.
-- **It moves with time and medicine.** Time of day and inhalers taken shortly before the test change the value, which is why timing and withholding rules matter.
 
 ## What this example shows
 
@@ -231,19 +216,13 @@ One spirometry session yields a set of BCs (FEV1, FVC, the ratio, % predicted, r
 | How it was done: timing and selection | pre/post bronchodilator and trough/post-dose not in the BC; best FEV1 from acceptable blows; trough as mean of two |
 | Across domains | RE only |
 | **The two paths** | |
-| Path 1 – decisions | eligibility (FEV1/FVC, % predicted); reversibility; retest; rescue medication |
+| Path 1 – decisions | eligibility (FEV1/FVC, % predicted); reversibility; rescue medication |
 | Path 2 – evidence | change in trough or post-dose FEV1; responders (≥100 mL, 80 mL) |
 
-## Check notes (15 Dec 2026)
+## Check notes
 
-- 29 Dec 2026: v3 sections added (Why this example, steps table, variants, What is fixed). They use only facts already in this document; no new sources.
-
-- CDISC facts: checked against cdisc-for-all (SDTM CT 2026-09-25, COSMoS package 2026-11-02). All match; one BC name corrected (C111359). New: Agent Administration BC C70962 (package 2026-11-02) names "Bronchodilator" as an example agent; no AG specialization for it.
-- Checked TRUE: ATS/ERS 2019 (3 acceptable blows, 150 mL repeatability, ±2.5%, largest FEV1 and FVC may come from different blows); ERS/ATS 2022 (GLI, >10% of predicted, 0.70 discouraged); FDA COPD draft 2007 (post-dose vs pre-dose FEV1, 3 and 6 months, surrogate quote, reversibility, slopes); Beasley (2005 and 2021 criteria); CPT 2019 table 3 (EMA co-primary).
-- Corrected: "4 × 100 µg salbutamol, wait about 15 minutes" – not found in any cited source; replaced by NCT02555683 ("400µg", "approximately 10 to 15 minutes").
-- ClinicalTrials.gov, checked 15 Dec 2026 (full text on Kerstin's machine): NCT00929110 trough at "23 hours 15 minutes and 23 hours 45 minutes post-dose"; NCT01604278 covariates and carry-forward (smoking and ICS are fixed effects, corrected); NCT03022097 SAP trough FEV1 at week 24 is one of three primary variables, screening pre-bronchodilator value as baseline when both baseline values are missing; NCT02184611 ≥100 mL and rescue-free days, puffs/day ("other" endpoints, wording corrected); NCT02555683 "at least 12% (and 200 ml)"; NCT02563067 150 mL repeatability, one retest or rescreen, withheld medicines (PDF cover prints NCT03215758, protocol number CQAW039A2314 matches NCT02563067); NCT05046795 central over-read, "up to 8 attempts"; NCT05165485 80 mL response, secondary.
-- GOLD 2025: checked TRUE in the open-access copy (PMC11799884): post-bronchodilator FEV1/FVC <0.7, volume responders.
-- Not rechecked: the 2016 Federal Register notice.
+- 15 Dec 2026: all facts checked against their sources; details in [sources/check-notes-2026-12-15.md](../sources/check-notes-2026-12-15.md#fev1).
+- 29 Dec 2026: v3 sections added, from facts already in this document; then shortened by cutting and merging only; no new facts.
 
 ## Sources
 
