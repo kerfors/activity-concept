@@ -1,12 +1,23 @@
 # HbA1c – what it is and why clinical trials measure it
 
-Status: review · 15 Dec 2026
+Status: review · 15 Dec 2026 · v3 sections added 28 Dec 2026
 
 ## In one minute
 
 HbA1c is a blood test that shows a person's average blood sugar over the last two to three months. One number replaces hundreds of finger-prick readings. In a trial the same result is used in two ways. It drives **decisions** about each participant: who may enter, which stratum they are randomised in, and when they need rescue medication. And it is **evidence**: the change in HbA1c is the standard way to judge whether a diabetes treatment works. That is why it appears in almost every diabetes trial, and in many obesity, heart and kidney trials too.
 
+**Why this example:** it is the simple case, one blood draw, one result and one BC. Even so, the right BC is not the one the name matches (HBA1CHGB, not HBA1C), and the Activity carries more than the BC: the central laboratory, and the wait for the result before randomisation.
+
 ## What HbA1c is
+
+| Step | What is done | Yields |
+| --- | --- | --- |
+| 1. Preparation | none; no fasting needed | none |
+| 2. Draw | one venous blood sample | the sample |
+| 3. Central laboratory | sample shipped and analysed, with a certified method | HbA1c as % or mmol/mol: HBA1CHGB (C111207) |
+| 4. Result to site | back before randomisation, and checked against the rescue threshold on treatment | none |
+
+Only step 3 yields a BC. Steps 3 and 4 set the time and cost: shipping, lab turnaround and the wait before randomisation.
 
 Red blood cells carry a protein called haemoglobin, which transports oxygen. Sugar (glucose) in the blood slowly and permanently sticks to haemoglobin. The more sugar in the blood, the more haemoglobin gets "sugar-coated". HbA1c is the share of haemoglobin that carries this sugar coating.
 
@@ -51,6 +62,8 @@ In [soa-tables-collections](https://kerfors.github.io/soa-tables-collections/), 
 | NCT03548987 | endpoint | "Haemoglobin A1c (HbA1c) (%, mmol/mol)" (p. 20) |
 
 The protocols name both units in the endpoint, and one protocol (NCT03548935) names the central laboratory in the criterion.
+
+No variants of the Activity, and no inner rule, were found. The entry range, the stratification cut-off and the rescue threshold are set by each study, but they are rules about the participant (Path 1), not rules of the Activity.
 
 ## The procedure: what it asks of patient and site
 
@@ -154,6 +167,20 @@ So a trial result is usually reported as the difference between the groups in ho
 
 Outside diabetes drug trials, HbA1c is evidence in a smaller role: a secondary endpoint in obesity and prediabetes trials, and a background measure in heart and kidney outcome trials, to show that sugar control was comparable between the groups.
 
+## What is fixed, and what each study sets
+
+Our reading:
+
+| | Common to the sources | Set by each study |
+| --- | --- | --- |
+| Sample | venous blood, no fasting | – |
+| Laboratory | central laboratory, certified method (FDA draft, May 2023) | which laboratory |
+| Unit | % and mmol/mol (IFCC) describe the same thing | which units are reported; the protocols name both in the endpoint |
+| Timing | value that counts after at least 12 weeks of stable dosing; primary endpoint at 6 months (FDA draft, May 2023) | visits, often about 12 weeks apart; result back before randomisation |
+| Thresholds | diagnosis at 6.5% (48 mmol/mol) or higher (ADA 2026) | entry range, stratification cut-off, rescue threshold |
+
+Almost everything about how HbA1c is done is common. What each study sets is when it is done and the thresholds that use the result.
+
 ## Other design considerations
 
 Because HbA1c is slow, stable and easy to push down, a trial built on it needs a few extra rules.
@@ -178,10 +205,10 @@ HbA1c is the simple case: one blood draw, one result, one BC. Even so, the Activ
 | --- | --- |
 | **The Activity** | |
 | In the SoA (45 protocols in soa-tables-collections) | 21 protocols ("HbA1c", "Hemoglobin A1c") |
-| Steps, what they ask and what they yield | one blood draw; shipping to central lab; result back before randomisation; only the draw yields a BC |
+| Steps, what they ask and what they yield | one blood draw; shipping to central lab; result back before randomisation; only the laboratory analysis yields a BC |
 | Procedure in the standards | PHLEBOTOMY (C28221); no BC for the draw |
 | Missing in the standards | sample handling, shipping, wait before randomisation |
-| Fixed, and set by the study | common: one venous draw, no fasting; set by the study: central laboratory, visit spacing (about 12 weeks), entry range; inner rule: none found |
+| Fixed, and set by the study | common: one venous draw, no fasting, central laboratory with a certified method; set by the study: which laboratory, visits (often about 12 weeks apart), entry range, stratification cut-off, rescue threshold; inner rule: none found |
 | **What is captured** | |
 | Set of BCs | one BC: HBA1CHGB (C111207) for % or mmol/mol; HBA1C (C64849) is the g/dL one the name matches |
 | Instrument and versions | not applicable |
@@ -192,6 +219,8 @@ HbA1c is the simple case: one blood draw, one result, one BC. Even so, the Activ
 | Path 2 – evidence | change in HbA1c at 6 months (FDA); secondary in obesity trials |
 
 ## Check notes (15 Dec 2026)
+
+- 28 Dec 2026: v3 sections added (Why this example, steps table, variants, What is fixed). They use only facts already in this document; no new sources.
 
 - CDISC facts: checked against cdisc-for-all (SDTM CT 2026-09-25, COSMoS package 2026-11-02). All match.
 - Checked TRUE: ADA 2026 section 2 (thresholds, confirmatory testing) and section 6 (A1C below 7%, time in range above 70% with CGM); FDA draft May 2023 (6 months, 0.3% margin, central NGSP-certified lab, 12 weeks stable dosing, 12-month descriptive value, responders not primary, TIR not primary); RACGP (120 days, 50% in last 30 days); NIDDK (variants, liver failure); EMA covariates guideline (stratification factors in the model).
