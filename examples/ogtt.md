@@ -20,6 +20,8 @@ An OGTT (oral glucose tolerance test) is a stress test for the body's sugar hand
 | 6. Timed samples | at least at 2 hours; SURMOUNT-1: 30, 60, 90, 120 min | the same BCs as step 4 |
 | 7. Derivation | 2-hour value read as diagnostic; AUC and indices | none (outside the BC) |
 
+**What is observed:** how the body handles a glucose load: how fast blood glucose comes down after the drink, and the insulin and C-peptide response.
+
 Steps 1 to 3 cost the most and yield nothing but a flag.
 
 In a healthy body, the sugar rise triggers insulin, and glucose is back near its starting level within two hours. In diabetes and prediabetes the body cannot clear it as fast, so the 2-hour value stays high.
@@ -69,6 +71,7 @@ Besides the steps above, the site books an early morning slot, checks the fast w
 | USDM Procedure | a placeholder: a name, a type and a code |
 | SDTM CT | no term for an oral glucose tolerance test; PHLEBOTOMY (C28221) covers only the blood draws |
 | COSMoS | no BC for the OGTT as a whole. Since package 2026-11-02, the glucose drink has a Procedure Agents specialization, AG_GLUCOSETOLERANCE (AGCAT "GLUCOSE TOLERANCE TEST", AGTRT "GLUCOSE"), on the generic BC Agent Administration (C70962). The LB meal tolerance specializations carry a time-zero reference, but for a meal, not a glucose drink |
+| Public ontologies | OBI: glucose tolerance test (OBI_0000721); MAxO: glucose tolerance test (MAXO_0000858); SNOMED CT: Glucose tolerance test (113076002, synonym OGTT). None has the preparation, time zero or the sampling plan. BioPortal, by label, 30 Dec 2026 |
 | Missing | the preparation, the link from the drink (AG) to the timed samples (LB), the cannula, and the sampling plan that ties all samples together |
 
 Here the burden comes from the fasting, the more than 2 hours on site and the repeated blood samples, not from the glucose BCs.
@@ -176,7 +179,7 @@ The OGTT is one Activity that yields one set: a glucose drink and glucose, insul
 | **The Activity** | |
 | In the SoA (45 protocols in soa-tables-collections) | 1 protocol (SURMOUNT-1), one row with glucose, insulin, C-peptide at each timepoint |
 | Steps, what they ask and what they yield | 3 days of diet, overnight fast; 75 g glucose drink; cannula and five draws over 2 hours; only the drink and the draws yield BCs, the preparation only the flag LBFAST |
-| Procedure in the standards | no CT term; AG_GLUCOSETOLERANCE (C70962) for the drink; nothing links drink to draws |
+| Procedure in the standards | no CT term; AG_GLUCOSETOLERANCE (C70962) for the drink; nothing links drink to draws; named in OBI, MAxO and SNOMED CT, without steps |
 | Missing in the standards | preparation, link from drink (AG) to samples (LB), cannula, sampling plan |
 | Fixed, and set by the study | common (ADA 2026): 75 g glucose after an overnight fast, 2-hour value; set by the study: analytes, sampling times; inner rule: 2-hour OGTT omitted after a diabetes diagnosis (SURMOUNT-1) |
 | **What is captured** | |
