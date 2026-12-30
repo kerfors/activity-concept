@@ -48,6 +48,7 @@ See [examples/](examples/) for the list and status, and [findings.md](findings.m
 - [Sets of BCs in CDISC 360i and USDM tools](related/bc-groupings.md): what 360i and ClinLine presented at PHUSE EU Connect 2026.
 - [Activity Concept and USDM timelines](related/usdm-timelines.md): which parts USDM profile (sub-)timelines cover.
 - [Activity Concept and the OpenStudyBuilder Activity Concept](related/openstudybuilder.md): same name, different level; where they meet.
+- [Mid-level ontologies and the Activity Concept](related/mid-level-ontologies.md): what OGMS, OBI, MAxO and others cover, and the gap the Activity Concept sits in.
 - [soa-tables-collections](https://github.com/kerfors/soa-tables-collections): SoA Activities and their details, from public protocols.
 - [cdisc-for-all](https://github.com/kerfors/cdisc-for-all): CDISC and NCIt content as published, linked.
 
