@@ -2,7 +2,7 @@
 
 Status: review · <date>
 
-> Template v3 (28 Dec 2026), from the lessons of the MMTT example. Changes against v2: a steps table, variants and the rule that picks them, "What is fixed, and what each study sets", a "Why this example" line, user guides in the standards table, and two findings rows. Sections marked optional can be left out. Aim for about 2,000 words. Do not repeat the README's argument (why an Activity needs its own identity) or the Path 1 intro; say only what this example adds. Full check notes go to sources/, with a short note and a link here.
+> Template v3 (28 Dec 2026), from the lessons of the MMTT example. Changes against v2: a steps table, variants and the rule that picks them, "What is fixed, and what each study sets", a "Why this example" line, user guides in the standards table, and two findings rows. Update 30 Dec 2026: a "What is observed" line, a Public ontologies row in the standards table, and membership and sameness for instruments. Sections marked optional can be left out. Aim for about 2,000 words. Do not repeat the README's argument (why an Activity needs its own identity) or the Path 1 intro; say only what this example adds. Full check notes go to sources/, with a short note and a link here.
 
 ## In one minute
 
@@ -17,6 +17,8 @@ What the Activity is, in plain words, and why trials do it: the decisions it dri
 | 1. … | | BCs, a flag, or none |
 
 Leave the table out for a single-step Activity. Then short background, enough to follow the rest.
+
+**What is observed:** one sentence on the clinical reality the Activity observes (for example glucose regulation, walking capacity), apart from what it records. This is also what Path 1 and Path 2 use.
 
 ## How to read the number
 
@@ -34,7 +36,7 @@ What the Activity takes at the patient, the site and central services. When the 
 
 ### Procedure in the standards
 
-Table: NCIt, SDTM CT, COSMoS, CDISC user guide, Missing.
+Table: NCIt, SDTM CT, COSMoS, CDISC user guide, Public ontologies, Missing. Public ontologies: the act as found in OBI, MAxO and SNOMED CT (BioPortal, by label, with the date of the check), or "not found".
 
 ## What is captured: <example> in CDISC standards
 
@@ -43,6 +45,8 @@ SDTM CT terms, COSMoS BCs and Dataset Specializations, from cdisc-for-all or CDI
 ### The set and its BCs
 
 Member of the set, in CDISC, where, and which step it comes from.
+
+For an Activity with an instrument or questionnaire, name two relations apart: membership (an item or score BC belongs to the instrument BC) and sameness (the same item in other instruments or versions). Say how CDISC holds each, or "not found".
 
 ## Path 1 – decisions
 
