@@ -28,7 +28,7 @@ Optional. Units, ranges, what a change means.
 
 How the Activity appears in SoA rows and at which visits. Protocol examples from soa-tables-collections first, with protocol id and the row text as printed. Say "not found" where none of its protocols has the Activity, then use public protocols read in full.
 
-Variants and the rule that picks them: a study table when studies differ (study, variant, when, rule). An inner rule of the Activity goes here, not under Path 1. Name its kind: repeat and select, rule over readers, choice of variant, change to the schedule, or scoring owned by the instrument. A change to the schedule triggered by a participant event (for example a diagnosis) goes under Path 1, with a pointer from here.
+Variants and the rule that picks them: a study table when studies differ (study, variant, when, rule). An inner rule of the Activity goes here, not under Path 1. Name its kind: repeat and select, rule over readers, choice of variant, change to the schedule, or scoring owned by the instrument. A change to the schedule triggered by a participant event (for example a diagnosis) goes under Path 1, with a pointer from here. Inner rules cover only what happens inside the Activity: which variant, which repeat, which reader, and scoring fixed by the instrument owner. A value the study or analysis derives from the results (an AUC, a responder status, a change from baseline) is not an inner rule; name it under Path 2 as derived outside the Activity, without how it is derived.
 
 ## The procedure: what it asks of patient and site
 
@@ -56,7 +56,7 @@ Eligibility, stratification, rescue, worsening, safety stop: where a result deci
 
 ## Path 2 – evidence
 
-The Activity as endpoint.
+The Activity as endpoint. Name a derived value (an AUC, a responder status) as derived outside the Activity; how it is derived belongs to the analysis, not here.
 
 ## What is fixed, and what each study sets
 
