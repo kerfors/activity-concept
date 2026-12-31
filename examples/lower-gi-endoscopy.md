@@ -22,6 +22,8 @@ The score is not read by one person at the bedside. The procedure is video recor
 | 6. Final score | a rule over readers, for example "2 + 1": two agree, else the median | none (a derivation) |
 | 7. Histology | biopsies scored by a blinded central pathologist | histology score: GHAS SCORE and RHI SCORE as test details; Geboes not found |
 
+**What is observed:** inflammation and ulceration of the gut lining, as seen on video by the readers.
+
 Only steps 5 and 7 yield results, and both are done away from the site. Step 6 decides which result counts.
 
 An **ileocolonoscopy** passes a flexible camera through the whole large bowel (the colon) and into the last part of the small bowel (the terminal ileum), where Crohn's disease is often found.
@@ -111,6 +113,7 @@ In J1P-MC-KFAH "All endoscopic procedures will be video recorded using a storage
 | USDM Procedure | a placeholder: a name, a type and a code |
 | SDTM CT | COLONOSCOPY (C16450) in the Procedure codelist; ENDOSCOPY (C16546) in the Method codelist |
 | COSMoS | no BC for colonoscopy; Endoscopic Procedure (C16546) is only a grouping node. Biopsy Procedure (C15189) is a full BC in the PR domain, but records only that a biopsy was done |
+| Public ontologies | OBI: not found; MAxO: colonoscopy (MAXO_0001184); SNOMED CT: Colonoscopy (73761001), Sigmoidoscopy (24420007). None has bowel preparation, video, readers or the rule over them. BioPortal, by label, 30 Dec 2026 |
 | Missing | the bowel preparation, sedation, video recording, the readers and the rule over them, and the link from procedure to the scores it yields |
 
 Here the burden and cost come from the bowel preparation, the sedation, the video recording and the central readers, not from the score BCs.
@@ -151,6 +154,8 @@ One endoscopy yields a set: the SES-CD item scores from each reader, the total, 
 So the procedures are only partly there (a biopsy BC, but no colonoscopy BC), the endoscopic score is missing, and the clinical index has BCs. In the HBI, the total score sits among the items as a sibling under "Harvey-Bradshaw Index Clinical Classification Question" (C190943), with nothing marking it as the score: the pattern described in BCD-91.
 
 Source: [cdisc-for-all](https://kerfors.github.io/cdisc-for-all/), which links SDTM CT, NCIt and COSMoS as each source publishes them. QRS supplements published elsewhere by CDISC were not checked.
+
+**Membership and sameness.** Membership: the 31 SES-CD test codes belong to SES-CD V1 (C176060) by codelist only (C176051); there are no BCs, so no BC link. The Mayo endoscopic subscore is one item of the Mayo Score, beside stool frequency, rectal bleeding and the physician's global assessment; a search for "Mayo" and "endoscopic subscore" in cdisc-for-all (31 Dec 2026) finds no term for either. Sameness: not applicable for SES-CD (one version); for the Mayo endoscopic subscore, nothing coded to compare.
 
 ## Path 1 – decisions: who enters, and which score counts
 
@@ -219,12 +224,12 @@ One lower GI endoscopy is the same Activity in Crohn's disease and ulcerative co
 | **The Activity** | |
 | In the SoA (45 protocols in soa-tables-collections) | 1 protocol (J1P-MC-KFAH, ulcerative colitis); sigmoidoscopy recommended, colonoscopy for protocol reasons |
 | Steps, what they ask and what they yield | bowel preparation, sedation, ileocolonoscopy (Crohn's) or flexible sigmoidoscopy (UC) with video and biopsies; central readers off site; the scores come from the readers, not from the procedure |
-| Procedure in the standards | COLONOSCOPY (C16450) in CT, no BC; no sigmoidoscopy term found; Endoscopic Procedure (C16546) only a grouping node; Biopsy Procedure (C15189) |
+| Procedure in the standards | COLONOSCOPY (C16450) in CT, no BC; no sigmoidoscopy term found; Endoscopic Procedure (C16546) only a grouping node; Biopsy Procedure (C15189); colonoscopy in MAxO and SNOMED CT, sigmoidoscopy in SNOMED CT |
 | Missing in the standards | bowel preparation, sedation, video, readers and the rule over them, link to the scores |
 | Fixed, and set by the study | common: bowel preparation, video, blinded central reading; set by the study (imaging charter): procedure (colonoscopy or sigmoidoscopy), readers and whether the site reader takes part; inner rules: final score over readers; a segment not reached is not a 0 |
 | **What is captured** | |
 | Set of BCs | Crohn's: item, subtotal and total scores per reader; UC: one item of the Mayo Score; histology in both; not found as BCs |
-| Instrument and versions | instrument depends on the disease: SES-CD V1 (C176060, category term and 31 test codes, no BC); Mayo endoscopic subscore not found; histology GHAS SCORE (C178033) and RHI SCORE (C178034) as test details, Geboes not found |
+| Instrument and versions | instrument depends on the disease: SES-CD V1 (C176060, category term and 31 test codes, no BC); Mayo endoscopic subscore not found; membership of SES-CD items by codelist only; histology GHAS SCORE (C178033) and RHI SCORE (C178034) as test details, Geboes not found |
 | How it was done: timing and selection | final score over readers ("2 + 1": two agree, else median) |
 | Across domains | PR (biopsy), scores, histology |
 | **The two paths** | |
