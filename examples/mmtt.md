@@ -20,6 +20,8 @@ After a fast, the person drinks a standard liquid meal, and blood is taken over 
 | 6. Timed samples | blood at set offsets | the same BCs as step 4 |
 | 7. Derivation | AUC over the samples | none (a derivation) |
 
+**What is observed:** the body's own insulin production, seen as C-peptide after a standard meal.
+
 There is no standard test. Paglialunga et al.: "there is no operational standard regarding sampling interval, assay duration, or test meal composition." The OGTT ([ogtt.md](ogtt.md)) has the same shape with 75 g glucose; COSMoS gives it the AG drink (AG_GLUCOSETOLERANCE) but no lab specialization timed from it. Whether the two are one generic oral challenge Activity or two is open.
 
 ## The activity: what is done, and when
@@ -44,6 +46,7 @@ From the ViaCyte protocols: fast at least 8 hours (NCT03163511) or overnight (NC
 | SDTM CT | no term for the test |
 | COSMoS | no BC for the test; AG_MEALTOLERANCE (AGTRT "STANDARD MEAL", AGCAT "MEAL TOLERANCE TEST") on Agent Administration (C70962) |
 | CDISC user guide | TAUG-Diabetes v1.0 (provisional, 2014): a worked MMTT example, meal in AG, samples in LB, linked by RELREC |
+| Public ontologies | OBI: not found; MAxO: not found; SNOMED CT: Mixed meal tolerance test (1285367001), where NCIt has none. BioPortal, by label, 30 Dec 2026 |
 | Missing | preparation, start gate, cannula, sampling plan, variants and the rule that chooses them |
 
 ## What is captured: MMTT in CDISC standards
@@ -102,7 +105,7 @@ The MMTT is an Activity with seven steps, of which only the meal and the samples
 | **The Activity** | |
 | In the SoA (45 protocols in soa-tables-collections) | not found; examples from ClinicalTrials.gov (NCT03163511, NCT02239354) and CLOuD (NCT02871089) |
 | Steps, what they ask and what they yield | fast and insulin hold; glucose start gate; cannula; meal within 15 min; 2 or 4 hours of samples; only the meal and the samples yield BCs |
-| Procedure in the standards | no NCIt concept or CT term; AG_MEALTOLERANCE (C70962); RELREC link only in a user guide example |
+| Procedure in the standards | no NCIt concept or CT term; AG_MEALTOLERANCE (C70962); RELREC link only in a user guide example; SNOMED CT has the procedure (1285367001), OBI and MAxO not |
 | Missing in the standards | preparation, start gate, sampling plan, variants and the rule that chooses them |
 | Fixed, and set by the study | common: a fast, a mixed liquid meal (Boost, 6 mL/kg, max 360 mL), samples before and after, C-peptide AUC; set by the study: fast length, insulin hold, glucose start range, sampling times, analytes, AUC convention; inner rule: 2-hour variant only once C-peptide is measurable (NCT02239354) |
 | **What is captured** | |
