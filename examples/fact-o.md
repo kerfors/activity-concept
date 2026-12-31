@@ -22,6 +22,8 @@ FACIT: version 4, 39 items, past 7 days, five subscales (Physical, Social/Family
 | 6. TOI and total | TOI = physical (7 items) + functional (7) + ovarian subscale (11), 0–100; FACT-O 0–152 | TOI, total |
 | 7. Change | change from baseline in TOI per visit; 10-point deterioration | responder flags |
 
+**What is observed:** the patient's own view of health-related quality of life in ovarian cancer over the past 7 days.
+
 Steps 4 to 7 are derivations, but they come from the instrument's own scoring rules ("FACIT Administration and Scoring Guidelines", "FACT-O Scoring Manual"), not from the study.
 
 The protocol's list of reversed items is "GP1-7, GE1, GE3-6, O1-3, C2, and B5". These are FACIT's own item codes. Our reading: GP and GE are FACT-G items, O are ovarian items, and C2 and B5 carry the prefixes of FACT-C (colorectal) and FACT-B (breast), so the ovarian subscale reuses items from other FACIT instruments, under their FACIT codes. The R package FACTscorer (third-party, not FACIT) lists the 11 ovarian subscale items as O1, C2, C3, O2, B5, C6, C7, BMT5, B9, O3, BL4.
@@ -51,6 +53,7 @@ The patient fills in the questionnaire at the visit, before dosing on Day 1. The
 | SDTM CT | no FACT-O codelist and no FACT-O QSCAT term; FACT-G V4 (C127369) and FOSI (C129109) exist |
 | COSMoS | no FACIT BC of any kind; EQ-5D-5L has an instrument BC (C102117) and six item BCs |
 | CDISC user guide | not checked |
+| Public ontologies | OBI: not found; MAxO: not found; SNOMED CT: not found by label (FACT-Br exists as assessment scale, 868183002). BioPortal, by label, 30 Dec 2026 |
 | Missing | the instrument, its version, recall period, scoring rules, TOI |
 
 ## What is captured: FACT-O in CDISC standards
@@ -75,6 +78,8 @@ What to watch for:
 ### The set and its BCs
 
 For FACT-O: not found; no BC exists. For EQ-5D-5L: six item BCs under C101875, and C102117 for the instrument. In the hierarchy the item BCs sit under C101875, not under the instrument BC C102117; the instrument is named in their bc_categories and as the QSCAT value (C102117) of the specializations (see BCD-91). Our reading: a FACT-O set would need item BCs, five subscale scores, total and TOI, and the knowledge that some of its items are the same questions as in FACT-G, FACT-B, FACT-C and others.
+
+Membership: in CDISC, each FACIT item code is coded inside its instrument's codelist. Sameness: the same item ("I have a lack of energy", FACIT GP1) has 31 CDISC codes and one LOINC code (70405-6); nothing in CDISC links them.
 
 ## Path 1 – decisions
 
@@ -113,7 +118,7 @@ FACT-O is an Activity whose definition sits with its owner, FACIT: items, recall
 | **The Activity** | |
 | In the SoA (45 protocols in soa-tables-collections) | one protocol (NCT03402841), in a combined row "FACT-O and EQ-5D-5L questionnaires"; FOSI in NCT01847274, also combined |
 | Steps, what they ask and what they yield | self-report before dosing, 7-day recall, no proxy, reason if missing; reversal, proration, subscales, TOI, change; only the items yield data, the rest is the instrument's own scoring |
-| Procedure in the standards | NCIt C64712 only, no version, no CDISC subset; no SDTM CT codelist; no COSMoS BC |
+| Procedure in the standards | NCIt C64712 only, no version, no CDISC subset; no SDTM CT codelist; no COSMoS BC; not found in OBI, MAxO or SNOMED CT |
 | Missing in the standards | the whole instrument: items, ovarian subscale, TOI, recall, scoring rules |
 | Fixed, and set by the study | fixed by FACIT v4: items, 7-day recall, scale, scoring, TOI; set by the study: instrument, visits, no proxy, missing reason, responder definitions, MID only for deterioration |
 | **What is captured** | |
