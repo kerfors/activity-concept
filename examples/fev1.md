@@ -20,6 +20,8 @@ FEV1 is the amount of air a person can blow out in the first second of a hard, f
 | 6. Selection | highest FEV1 from acceptable blows, which may come from a different blow than the highest FVC | none; the rule is not in the BC |
 | 7. Central over-read | central vendor reviews each blow's quality | none; a session that fails review is a reason for a missing value |
 
+**What is observed:** narrowing of the airways: how much air can be blown out in the first second, and whether that changes after a bronchodilator.
+
 Steps 3 and 5 yield the BCs. Steps 6 and 7 decide which value becomes the result.
 
 The spirometer records the volume over time. Three numbers come out of one blow:
@@ -93,6 +95,7 @@ Trials usually use a central spirometry vendor: standard equipment at every site
 | USDM Procedure | a placeholder: a name, a type and a code |
 | SDTM CT | SPIROMETRY (C85397), but only in the Method codelist, as how a result was obtained |
 | COSMoS | Pulmonary Function Test (C38081) is a grouping node with no Data Element Concepts; no BC for the session. The generic BC Agent Administration (C70962, package 2026-11-02) lists "Bronchodilator" as an example agent, but the only AG specializations are for glucose and meal tolerance |
+| Public ontologies | OBI: not found; MAxO: not found; SNOMED CT: Spirometry (127783003), Spirometry reversibility test (314979004), Post bronchodilator spirometry (767906009). SNOMED CT names the pre/post design as concepts; none has the blow count or the selection rule. BioPortal, by label, 30 Dec 2026 |
 | Missing | the washout, the bronchodilator and its wait, the number of blows, the quality criteria, and which blow is kept |
 
 Here the burden comes from the medication washout, the bronchodilator with its wait, and the repeated maximal blows, not from the BCs.
@@ -207,7 +210,7 @@ One spirometry session yields a set of BCs (FEV1, FVC, the ratio, % predicted, r
 | **The Activity** | |
 | In the SoA (45 protocols in soa-tables-collections) | not found; examples from ClinicalTrials.gov |
 | Steps, what they ask and what they yield | washout; at least 3 acceptable blows (up to 8); bronchodilator and wait; repeat blows; central over-read; only the blows yield BCs, washout and wait none |
-| Procedure in the standards | SPIROMETRY (C85397) only as Method; no BC for the session; Agent Administration (C70962) names "Bronchodilator" as example, no AG specialization |
+| Procedure in the standards | SPIROMETRY (C85397) only as Method; no BC for the session; Agent Administration (C70962) names "Bronchodilator" as example, no AG specialization; SNOMED CT has spirometry and the reversibility test, OBI and MAxO not |
 | Missing in the standards | washout, bronchodilator and wait, number of blows, quality criteria, which blow is kept |
 | Fixed, and set by the study | common: at least 3 acceptable blows, two largest FEV1 within 150 mL, highest FEV1 kept, spirometer to ATS/ERS 2019; set by the study: washout, bronchodilator dose and wait, trough and serial times (trough as mean of two); inner rules: at least 3 acceptable blows, up to 8; highest FEV1 kept; one retest |
 | **What is captured** | |
