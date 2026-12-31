@@ -22,6 +22,8 @@ The 6MWT is a harder case than a single lab test. One walk yields one distance, 
 | 6. Second walk | often a second walk, after rest | the same BCs again |
 | 7. Selection | which walk counts: larger, mean, or two that must agree | none (a derivation); not found in the standards |
 
+**What is observed:** everyday functional capacity, as walking distance at the person's own pace, not maximal exercise.
+
 Only steps 3 to 6 yield BCs, and only the walk yields BCs in FT. Steps 6 and 7 are what turn one walk into the result a protocol uses.
 
 The person walks back and forth between two cones on a flat, indoor 30 m course, for six minutes, as far as they can at their own pace. They may slow down, stop and rest, but the clock keeps running. Running is not allowed, and the technician does not walk with them. One walk gives one main number:
@@ -83,6 +85,7 @@ The instructions to the patient are part of the procedure. ATS 2002 warns agains
 | USDM Procedure | a placeholder: a name, a type and a code |
 | SDTM CT | SIX MINUTE WALK (C115789) and SIX MINUTE WALK 2002 (C225098), as values of Category of Functional Test (FTCAT); no procedure term found |
 | COSMoS | an instrument BC for C115789 with Category, Test Occurrence, Not-Done Reason, Collection Date Time and Assistive Device; no SDTM Dataset Specialization for it, but a draft CDASH CRF specialization (SIXMW10, COSMoS draft of 31 Jul 2026) asks "Was the Six Minute Walk Test performed?", the date and the assistive device |
+| Public ontologies | OBI: not found; MAxO: not found; SNOMED CT: procedure (252478000), observable for the distance (1144649008), technique (1144763007). BioPortal, by label, 30 Dec 2026 |
 | Missing | the course length, the encouragement script, the practice walk and selection rule, oxygen device and flow, SpO2 monitoring and stop criteria |
 
 The instrument BC is the closest CDISC comes to the walk itself: it says the walk was or was not done, when, why not, and with which walking aid. It does not say how it was run. The burden on patient and site comes from the procedure (two walks, rest, course, trained staff, oxygen), not from the BCs.
@@ -129,6 +132,8 @@ One walk yields a set. CDISC covers part of it; the rest sits in other domains o
 | Course length | not found | – |
 
 The hierarchy does not join them either. The six distance BCs sit under 6MWT Functional Test Question (C115409), which has no Data Element Concepts, under CDISC QRS Instruments Questions (C211913). The instrument BC sits elsewhere, under Clinical or Research Functional Assessment Tool (C222260). No link in the BCs goes from a distance to the instrument it belongs to; only the shared FTCAT value and the label prefix "SIXMW1" tie them. This is the gap raised in CDISC Jira issue BCD-91 (instrument BC C115789 and its question BCs).
+
+**Membership and sameness.** Membership: the six distance BCs belong to the instrument SIX MINUTE WALK (C115789), but no BC link says so; only the FTCAT value and the label prefix tie them (BCD-91). Sameness: our reading is that the total distance in the 2008 version (SIXMW106) and the one item of ATS 2002 (C225098) are the same measure. CDISC holds no link between them, and C225098 has no test codes: not found.
 
 ### One BC observed six times, or six BCs?
 
@@ -226,12 +231,12 @@ The 6MWT looks like one SoA cell and one number. Examined, it is one walk, often
 | **The Activity** | |
 | In the SoA (45 protocols in soa-tables-collections) | not found; examples from ClinicalTrials.gov |
 | Steps, what they ask and what they yield | often two walks with rest; 30 m course, standard phrases, SpO2 monitoring, oxygen kept the same; trained staff; the walk yields the distance BCs; rest and after yield SpO2, heart rate, Borg |
-| Procedure in the standards | FTCAT values only; no procedure term found; instrument BC C115789 without Dataset Specialization |
+| Procedure in the standards | FTCAT values only; no procedure term found; instrument BC C115789 without Dataset Specialization; SNOMED CT has procedure, observable and technique, OBI and MAxO not |
 | Missing in the standards | course length, script, practice walk and selection rule, oxygen, SpO2, stop criteria |
 | Fixed, and set by the study | common (ATS 2002, ERS/ATS 2014): course of 30 m or more, standard phrases, same oxygen, same time of day; set by the study: version (SIXMW1 or SIXMW2), which walk counts (best of two, mean of two, within 15% or 20%), timing to study drug; inner rules: second walk and selection rule; stop criteria |
 | **What is captured** | |
 | Set of BCs | six distance BCs (C115800–C115805) plus instrument BC; SpO2, heart rate, Borg outside the instrument; nothing ties them |
-| Instrument and versions | C115789 (2008 MS version) has test codes; ATS 2002 (C225098) has none; distance BCs not linked to the instrument (BCD-91) |
+| Instrument and versions | C115789 (2008 MS version) has test codes; ATS 2002 (C225098) has none; membership: distance BCs not linked to the instrument (BCD-91); sameness: total distance across the two versions not linked |
 | How it was done: timing and selection | minute coded in the BC (SIXMW101–106); two walks, larger kept or within 15% |
 | Across domains | FT, VS, QS |
 | **The two paths** | |
