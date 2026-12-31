@@ -21,13 +21,13 @@ This repository does not propose a model. It collects the context and the reason
 
 ### How each example is written
 
-Each example follows the same [template](examples/_template.md): what the Activity is and when it is done, what it asks of patient, site and central services, what is captured in CDISC standards and the set of BCs, then Path 1 and Path 2, what is fixed and what each study sets, and at the end what the example shows, as one row in [findings.md](findings.md), and check notes on the sources.
+Each example follows the same [template](examples/_template.md): what the Activity is, its steps and what it observes, when it is done, what it asks of patient, site and central services, what is captured in CDISC standards and the set of BCs, then Path 1 and Path 2, and what a guideline or common practice fixes and what each study sets. It ends with what the example shows, as its own findings table, and check notes on the sources. [findings.md](findings.md) lists the tables and their rows.
 
 USDM has a Procedure class, but it holds only a name, a type and a code. This is the same for every example, so new examples do not repeat it (the first five still show it as a row).
 
 ## The examples
 
-10 to 15 examples, of three kinds:
+10 to 15 examples, seven so far, of three kinds:
 
 - **Very common**: in almost every protocol (for example blood pressure, weight and height).
 - **Basic-looking, but complex**: simple in the SoA, complex when examined (for example the 6-minute walk test, 12-lead ECG in triplicate).

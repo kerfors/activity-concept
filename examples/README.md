@@ -21,4 +21,4 @@ Status: `draft` (working draft elsewhere), `review` (in this repo, for review), 
 
 Kind and selection are proposals, to be decided.
 
-Each example uses [_template.md](_template.md), now v3 (28 Dec 2026, from the MMTT lessons). The first five examples have the v3 sections added (28–29 Dec 2026) but keep their longer v2 text and the USDM Procedure row; they have not been shortened. New examples use v3 in full.
+Each example uses [_template.md](_template.md), now v3 (28 Dec 2026, from the MMTT lessons; updated 30 and 31 Dec 2026). The first five examples have the v3 sections added (28–29 Dec 2026) and were shortened on 29 Dec 2026, but keep the USDM Procedure row. The 31 Dec update applies to new examples only; the seven stay as they are.
