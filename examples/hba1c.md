@@ -17,6 +17,8 @@ HbA1c is a blood test that shows a person's average blood sugar over the last tw
 | 3. Central laboratory | sample shipped and analysed, with a certified method | HbA1c as % or mmol/mol: HBA1CHGB (C111207) |
 | 4. Result to site | back before randomisation, and checked against the rescue threshold on treatment | none |
 
+**What is observed:** average blood glucose over the last two to three months (glycated haemoglobin).
+
 Only step 3 yields a BC. Steps 3 and 4 set the time and cost: shipping, lab turnaround and the wait before randomisation.
 
 HbA1c is the share of haemoglobin, the oxygen-carrying protein in red blood cells, that has glucose permanently attached.
@@ -72,6 +74,7 @@ The procedure is simple, which is part of why HbA1c is used so widely: a few dra
 | USDM Procedure | a placeholder: a name, a type and a code |
 | SDTM CT | PHLEBOTOMY (C28221) in the Procedure codelist |
 | COSMoS | no BC for the blood draw |
+| Public ontologies | OBI: venous blood hemoglobin A1c assay (OBI_2100116); MAxO: not found (only hemoglobin measurement, MAXO_0000824); SNOMED CT: Hemoglobin A1c measurement (43396009). BioPortal, by label, 30 Dec 2026 |
 | Missing | the sample handling, shipping and the wait for the result before randomisation |
 
 Here the cost and burden come from the shipping and the wait before randomisation, not from the BC.
@@ -178,7 +181,7 @@ HbA1c is the simple case: one blood draw, one result, one BC. Even so, the Activ
 | **The Activity** | |
 | In the SoA (45 protocols in soa-tables-collections) | 21 protocols ("HbA1c", "Hemoglobin A1c") |
 | Steps, what they ask and what they yield | one blood draw; shipping to central lab; result back before randomisation; only the laboratory analysis yields a BC |
-| Procedure in the standards | PHLEBOTOMY (C28221); no BC for the draw |
+| Procedure in the standards | PHLEBOTOMY (C28221); no BC for the draw; the measurement named in OBI and SNOMED CT, not in MAxO |
 | Missing in the standards | sample handling, shipping, wait before randomisation |
 | Fixed, and set by the study | common: one venous draw, no fasting, central laboratory with a certified method; set by the study: which laboratory, visits (often about 12 weeks apart), entry range, stratification cut-off, rescue threshold; inner rule: none found |
 | **What is captured** | |
