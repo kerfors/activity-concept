@@ -19,14 +19,14 @@ Each example has its own findings table, at the end of its document under "What 
 - **Steps, what they ask and what they yield**: the steps inside the Activity, what each asks of patient, site and central services, and which steps yield BCs.
 - **Procedure in the standards**: what SDTM CT and COSMoS hold for them, and the act in public ontologies (OBI, MAxO, SNOMED CT).
 - **Missing in the standards**: what the Activity needs that is not found there.
-- **Fixed, and set by the study**: what the sources have in common (a guideline or common practice, with its version), what each study picks, and the inner rules of the Activity, such as which variant is done. Our reading.
+- **Fixed, and set by the study**: what the sources have in common (a guideline or common practice, with its version), what each study picks, and the inner rules of the Activity, each named by its kind: repeat and select, rule over readers, choice of variant, change to the schedule, or scoring owned by the instrument. Our reading.
 
 **What is captured**
-- **Set of BCs**: the BCs the Activity yields, and whether anything in the standards ties them together.
-- **Instrument and versions**: a BC for the whole instrument or test, how question or score BCs link to it (membership), the same item in other instruments or versions (sameness), and versions.
-- **How it was done: timing and selection**: timing or repetition built into the BC, and rules such as best of two, mean of three, or a rule over readers.
+- **Set of BCs**: the BCs the Activity yields; what ties them in the standards (none, a codelist, a user guide example, or other); and whether Activity context is built into a code or a specialization, or not built in.
+- **Instrument and versions**: a BC for the whole instrument or test, how question or score BCs link to it (membership), the same item in other instruments or versions (sameness), and versions. "Not applicable" when the Activity has no instrument or questionnaire, and nothing else in this row.
+- **How it was done: timing and selection**: whether timing, repetition or selection is held in the BC or a specialization, or nowhere. The rules themselves (best of two, mean of three, a rule over readers) go under "Fixed, and set by the study".
 - **Across domains**: the SDTM domains the Activity's data land in.
 
 **The two paths**
-- **Path 1 – decisions**: rules that use the result to decide something about a participant.
+- **Path 1 – decisions**: rules that use the result to decide something about a participant. A change to the schedule triggered by a participant event (for example a test omitted after a diagnosis) goes here; the inner rules point to it.
 - **Path 2 – evidence**: the endpoints the result serves.

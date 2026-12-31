@@ -2,7 +2,7 @@
 
 Status: review · <date>
 
-> Template v3 (28 Dec 2026), from the lessons of the MMTT example. Changes against v2: a steps table, variants and the rule that picks them, "What is fixed, and what each study sets", a "Why this example" line, user guides in the standards table, and two findings rows. Update 30 Dec 2026: a "What is observed" line, a Public ontologies row in the standards table, and membership and sameness for instruments. Sections marked optional can be left out. Aim for about 2,000 words. Do not repeat the README's argument (why an Activity needs its own identity) or the Path 1 intro; say only what this example adds. Full check notes go to sources/, with a short note and a link here.
+> Template v3 (28 Dec 2026), from the lessons of the MMTT example. Changes against v2: a steps table, variants and the rule that picks them, "What is fixed, and what each study sets", a "Why this example" line, user guides in the standards table, and two findings rows. Update 30 Dec 2026: a "What is observed" line, a Public ontologies row in the standards table, and membership and sameness for instruments. Update 31 Dec 2026, from the review across the first seven examples: inner rules named by kind and kept in one place, what ties the set and whether context is built into a code, and a narrower instrument row. Sections marked optional can be left out. Aim for about 2,000 words. Do not repeat the README's argument (why an Activity needs its own identity) or the Path 1 intro; say only what this example adds. Full check notes go to sources/, with a short note and a link here.
 
 ## In one minute
 
@@ -28,7 +28,7 @@ Optional. Units, ranges, what a change means.
 
 How the Activity appears in SoA rows and at which visits. Protocol examples from soa-tables-collections first, with protocol id and the row text as printed. Say "not found" where none of its protocols has the Activity, then use public protocols read in full.
 
-Variants and the rule that picks them: a study table when studies differ (study, variant, when, rule). An inner rule of the Activity goes here, not under Path 1.
+Variants and the rule that picks them: a study table when studies differ (study, variant, when, rule). An inner rule of the Activity goes here, not under Path 1. Name its kind: repeat and select, rule over readers, choice of variant, change to the schedule, or scoring owned by the instrument. A change to the schedule triggered by a participant event (for example a diagnosis) goes under Path 1, with a pointer from here.
 
 ## The procedure: what it asks of patient and site
 
@@ -46,11 +46,13 @@ SDTM CT terms, COSMoS BCs and Dataset Specializations, from cdisc-for-all or CDI
 
 Member of the set, in CDISC, where, and which step it comes from.
 
+Then say what ties the set in the standards (none, a codelist, a user guide example, or other), and whether Activity context is built into a code or a specialization (for example the minute in a test code, or a lab specialization made for one test), or not built in.
+
 For an Activity with an instrument or questionnaire, name two relations apart: membership (an item or score BC belongs to the instrument BC) and sameness (the same item in other instruments or versions). Say how CDISC holds each, or "not found".
 
 ## Path 1 – decisions
 
-Eligibility, stratification, rescue, worsening, safety stop: where a result decides something about a participant.
+Eligibility, stratification, rescue, worsening, safety stop: where a result decides something about a participant. A change to the schedule triggered by a participant event (for example a test omitted after a diagnosis) goes here too.
 
 ## Path 2 – evidence
 
